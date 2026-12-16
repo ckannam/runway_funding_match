@@ -1,0 +1,6 @@
+# Never commit licensed database exports (PitchBook, Crunchbase, etc.)
+*.csv
+*.xlsx
+PitchBook*
+data/private/
+.DS_Store
