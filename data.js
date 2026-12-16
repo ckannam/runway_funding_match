@@ -48,12 +48,12 @@ const S=[
 const CO=[
  ['L2 Labs','Andrew Bell','2025','Startup Postdoc',['ai'],'Task-specific language models, data mapping and information reliability tools.'],
  ['Enhansys','Andrea Fusco, Domenico Gioffrè','2025','Startup Postdoc',['energy','ai'],"One platform for energy professionals' software tools, with an AI co-pilot for energy modeling and optimization."],
- ['Blockchain venture (name TBA)','Ming-Chang Chiu','2025','Startup Postdoc',['fin'],'Blockchain venture. Few public details yet.'],
- ['Budbreak Innovations','Ertai Liu','2025','Startup Postdoc',['ag','robot'],'Vineyard robots, starting with scouting for disease detection and yield estimation.'],
- ['Néa Fertility','','2025','Startup Postdoc',['women','dh'],'Fertility care.'],
- ['RemNeuro','','2025','Startup Postdoc',['neuro','dh'],'Remote neurology exams.'],
- ['Moon Wave','','2025','Startup Postdoc',['neuro','dh','consumer'],'A wearable for anxiety.'],
- ['SAIL','Chansam Kim, Olivia Mei, William J. Reid, Salik Tehami','2025','Spinout',['ai'],'AI trade compliance that automates tariff classification, duty optimization and regulatory monitoring.'],
+ ['Blockchain venture (name TBA)','Ming-Chang Chiu','2025','Startup Postdoc',['fin'],'Blockchain-based auditing protocol that lets autonomous agents from different parties transact on a verifiable, decentralized network.'],
+ ['Budbreak Innovations','Ertai Liu, Jonathan Moon','2025','Startup Postdoc',['ag','robot'],'Vineyard robots, starting with scouting for disease detection and yield estimation.'],
+ ['Néa Fertility','Olivia Mendivil Ramos','2025','Startup Postdoc',['women','dh'],'Reproductive-medicine platform that trains foundation AI models on omics, clinical history and lifestyle data to personalize fertility care.'],
+ ['RemNeuro','Nikolay Lukyanchikov','2025','Startup Postdoc',['neuro','dh'],'Compact chair-based hardware plus workflow software that standardizes neurological exams and tracks objective patient progress.'],
+ ['Moon Wave','Yiran Zhao','2025','Startup Postdoc',['neuro','dh','consumer'],'CalmingBeats: a wearable that detects anxiety through mobile sensing and delivers calming biofeedback vibrations on the wrist.'],
+ ['SAIL','Chansam Kim, Olivia Mei, William J. Reid, Salik Tehami, Ali Raza','2025','Spinout',['ai'],'AI trade compliance that automates tariff classification, duty optimization and regulatory monitoring.'],
  ['gymii.ai','Selina Li, Zach Zhong, Alex Taic','2025','Spinout',['consumer','dh'],'Nutrition tracking app that analyzes meals instantly, with a social feed and streaks.'],
  ['CreditQuant AI','Adam Liu','2025','Spinout',['fin','ai'],'Automated commercial credit underwriting that parses financials, calculates risk ratios and drafts credit memos.'],
  ['Reforma','Courtney Clapper','2025','Spinout',['consumer','ai'],'AI personal trainer that uses computer vision for form correction and performance tracking.'],
@@ -66,10 +66,10 @@ const CO=[
  ['Cradle','Mehrnaz Sabet','2026','Technology Founders Pilot',['robot','ai'],'Predictive AI that helps autonomous robots anticipate and recover from failures.'],
  ['Custos','Carlos Guerrero, Chloe Wang','2026','Spinout',['fin','cyber'],'Secure management of business-to-business payments made by AI agents.'],
  ['Lola','Bjorn Langer, Zane Mroue, Andrea Solano Abello','2026','Spinout',['ai'],'AI decision engine that turns expertise into repeatable workflows, starting with legal operations.'],
- ['Aiseptor','Sanjay Ram, Akshay Aggarwal, Divya Bhanushali','2026','Spinout',['cyber','ai'],'Temporary security layer that blocks unauthorized AI tools during remote assessments.'],
- ['Kindred Intelligence Inc.','Julia Klingberg','2026','Spinout',['bio','ai'],'Shared regulatory workspace for life sciences companies.'],
- ['MedComm Health Inc.','Royi Rozen, Rishabh Patel, Brock Daniels','2026','Spinout',['dh','ai'],'AI follow-up platform for heart failure patients after discharge.'],
- ['CoagHealth','Medi Tolou','2026','Spinout',['dh','ai'],'AI clinical decision support that flags patients at risk of blood clots, developed with Weill Cornell Medicine.']
+ ['Aiseptor','Sanjay Ram, Akshay Aggarwal, Divya Bhanushali, Sudhakar Padmanaban','2026','Spinout',['cyber','ai'],'Temporary security layer that blocks unauthorized AI tools during remote assessments.'],
+ ['Kindred Intelligence Inc.','Julia Klingberg, Aagam Bakliwal','2026','Spinout',['bio','ai'],'AI reasoning engine that turns thousands of pages of medical device regulation into structured, traceable checklists.'],
+ ['MedComm Health Inc.','Royi Rozen, Rishabh Patel, Brock Daniels','2026','Spinout',['dh','ai'],'Voice AI care agent that calls heart failure patients for 30 days after discharge and alerts clinicians when answers suggest deterioration.'],
+ ['CoagHealth','Medi Tolou','2026','Spinout',['dh','ai'],'Predicts blood clot risk in cancer patients up to nine days ahead using only routine lab work, developed with Weill Cornell Medicine.']
 ].map(([name,founders,cohort,track,doms,desc],i)=>({id:i,name,founders,cohort,track,doms,desc}));
 
 // Investors. check in $M (null = not published). port: [name, domains, stage|null, source#]
@@ -100,4 +100,29 @@ const GR=[
 
 
 // One-pagers in one-pagers/Startup One Pagers/ (filled in as they are written)
-const ONE_PAGERS={'MedComm Health Inc.':'MedComm_Health_One_Pager.docx'};
+const ONE_PAGERS={
+ "L2 Labs": "L2_Labs_One_Pager.docx",
+ "Enhansys": "Enhansys_One_Pager.docx",
+ "Blockchain venture (name TBA)": "Agent_Audit_Protocol_One_Pager.docx",
+ "Budbreak Innovations": "Budbreak_Innovations_One_Pager.docx",
+ "Néa Fertility": "Nea_Fertility_One_Pager.docx",
+ "RemNeuro": "RemNeuro_One_Pager.docx",
+ "Moon Wave": "Moon_Wave_One_Pager.docx",
+ "SAIL": "SAIL_One_Pager.docx",
+ "gymii.ai": "gymii_ai_One_Pager.docx",
+ "CreditQuant AI": "CreditQuant_AI_One_Pager.docx",
+ "Reforma": "Reforma_One_Pager.docx",
+ "Understood": "Understood_One_Pager.docx",
+ "Cool Labs Inc.": "Cool_Labs_One_Pager.docx",
+ "Instant Bio Inc.": "Instant_Bio_One_Pager.docx",
+ "Wrench Robotics": "Wrench_Robotics_One_Pager.docx",
+ "Chart-structure venture (name TBD)": "Chart_Structure_AI_One_Pager.docx",
+ "MedSimAI": "MedSimAI_One_Pager.docx",
+ "Cradle": "Cradle_One_Pager.docx",
+ "Custos": "Custos_One_Pager.docx",
+ "Lola": "Lola_One_Pager.docx",
+ "Aiseptor": "Aiseptor_One_Pager.docx",
+ "Kindred Intelligence Inc.": "Kindred_Intelligence_One_Pager.docx",
+ "CoagHealth": "CoagHealth_One_Pager.docx",
+ "MedComm Health Inc.": "MedComm_Health_One_Pager.docx"
+};
