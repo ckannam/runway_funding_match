@@ -1,0 +1,302 @@
+{
+ "_about": "IL state / regional programs",
+ "grants": [
+  {
+   "id": "il_invent",
+   "title": "Illinois Innovation Venture Fund (INVENT)",
+   "org": "Illinois DCEO",
+   "cat": "State: IL",
+   "scope": "IL",
+   "sectors": [
+    "ai",
+    "fin",
+    "dh",
+    "neuro",
+    "bio",
+    "robot",
+    "energy",
+    "ag",
+    "cyber",
+    "women",
+    "consumer"
+   ],
+   "amount": "Direct equity, matched 1:1 or more by private capital",
+   "deadline": "Rolling expression of interest",
+   "status": "open",
+   "applyUrl": "https://dceo.illinois.gov/illinoisinvent.html",
+   "sources": [
+    "https://dceo.illinois.gov/illinoisinvent/eligibility.html",
+    "https://dceo.illinois.gov/illinoisinvent/faq.html"
+   ],
+   "rules": [
+    {
+     "field": "stateBased",
+     "pass": [
+      "yes"
+     ],
+     "warn": [
+      "planning"
+     ],
+     "fail": [
+      "no"
+     ],
+     "blank": "warn",
+     "msg": {
+      "pass": "Illinois-based",
+      "fail": "Illinois-based startups only"
+     }
+    },
+    {
+     "field": "entityType",
+     "pass": [
+      "c_corp"
+     ],
+     "warn": [
+      "llc"
+     ],
+     "fail": [
+      "none",
+      "sole_prop",
+      "partnership"
+     ],
+     "blank": "warn",
+     "msg": {
+      "pass": "C-corporation",
+      "warn": "LLCs must be willing to convert to a C-corp"
+     }
+    },
+    {
+     "field": "teamSize",
+     "pass": [
+      "founders_only",
+      "1_5",
+      "6_15",
+      "16_50",
+      "over_50"
+     ],
+     "warn": [],
+     "fail": [],
+     "blank": "pass",
+     "msg": {}
+    }
+   ],
+   "notes": [
+    {
+     "t": "warn",
+     "x": "Must raise private capital at least equal to the INVENT amount to unlock it",
+     "downgrade": true
+    }
+   ],
+   "baseStatus": "eligible",
+   "lastVerified": "2026-12-17",
+   "hideInPreCo": false,
+   "internal": false
+  },
+  {
+   "id": "il_sbir_match",
+   "title": "Illinois SBIR/STTR Matching Program",
+   "org": "Illinois DCEO",
+   "cat": "State: IL",
+   "scope": "IL",
+   "sectors": [
+    "ai",
+    "fin",
+    "dh",
+    "neuro",
+    "bio",
+    "robot",
+    "energy",
+    "ag",
+    "cyber",
+    "women",
+    "consumer"
+   ],
+   "amount": "Up to $75K for Phase I awardees \u00b7 up to $250K for Phase II",
+   "deadline": "Application window extended to June 30, 2027",
+   "status": "open",
+   "applyUrl": "https://dceo.illinois.gov/whyillinois/sbir-sttr-phase1.html",
+   "sources": [
+    "https://dceo.illinois.gov/whyillinois/sbir-sttr-phase1.html",
+    "https://omb.illinois.gov/PUBLIC/GATA/CSFA/FileView.aspx?nofo=2419"
+   ],
+   "rules": [
+    {
+     "field": "stateBased",
+     "pass": [
+      "yes"
+     ],
+     "warn": [
+      "planning"
+     ],
+     "fail": [
+      "no"
+     ],
+     "blank": "warn",
+     "msg": {
+      "pass": "Illinois principal place of business",
+      "fail": "Illinois-based businesses only"
+     }
+    },
+    {
+     "field": "hasSbirPhaseI",
+     "pass": [
+      "yes"
+     ],
+     "warn": [],
+     "fail": [
+      "no"
+     ],
+     "blank": "warn",
+     "msg": {
+      "pass": "Holds a federal SBIR/STTR Phase I award",
+      "fail": "Requires a federal SBIR/STTR Phase I award",
+      "blank": "Requires a federal SBIR/STTR Phase I award"
+     }
+    }
+   ],
+   "notes": [],
+   "baseStatus": "eligible",
+   "lastVerified": "2026-12-17",
+   "hideInPreCo": false,
+   "internal": false
+  },
+  {
+   "id": "il_vouchers",
+   "title": "Illinois Innovation Vouchers",
+   "org": "Illinois DCEO / ISTC",
+   "cat": "State: IL",
+   "scope": "IL",
+   "sectors": [
+    "ai",
+    "dh",
+    "neuro",
+    "bio",
+    "robot",
+    "energy",
+    "ag",
+    "cyber",
+    "consumer"
+   ],
+   "amount": "Vouchers for R&D with Illinois universities (35 awards totaled $2.3M in a prior round)",
+   "deadline": "Last window Oct 7 \u2013 Nov 6, 2026",
+   "status": "closed-watch",
+   "applyUrl": "https://dceo.illinois.gov/aboutdceo/grantopportunities/3126-4346.html",
+   "sources": [
+    "https://dceo.illinois.gov/aboutdceo/grantopportunities/3126-4346.html",
+    "https://gov.illinois.gov/news/press-release.30942.html"
+   ],
+   "rules": [
+    {
+     "field": "stateBased",
+     "pass": [
+      "yes"
+     ],
+     "warn": [
+      "planning"
+     ],
+     "fail": [
+      "no"
+     ],
+     "blank": "warn",
+     "msg": {}
+    },
+    {
+     "field": "entityType",
+     "pass": [
+      "c_corp",
+      "llc",
+      "partnership"
+     ],
+     "warn": [],
+     "fail": [
+      "none"
+     ],
+     "blank": "warn",
+     "msg": {}
+    }
+   ],
+   "notes": [],
+   "baseStatus": "eligible",
+   "lastVerified": "2026-12-17",
+   "hideInPreCo": false,
+   "internal": false
+  },
+  {
+   "id": "il_cri",
+   "title": "Chain Reaction Innovations (DOE Lab-Embedded Entrepreneurship, Argonne)",
+   "org": "DOE / Argonne National Laboratory",
+   "cat": "Fellowship",
+   "scope": "IL",
+   "sectors": [
+    "energy",
+    "robot",
+    "ag"
+   ],
+   "amount": "$115K/yr stipend x 2 years + health, travel up to $12K/yr, R&D funding; no equity",
+   "deadline": "Annual fall call (closes ~late Oct\u2013Nov)",
+   "status": "cycle",
+   "applyUrl": "https://chainreaction.anl.gov/",
+   "sources": [
+    "https://acspss.org/2025/09/30/chain-reaction-innovations-cohort-2026-recruiting/",
+    "https://careerhub.students.duke.edu/blog/2026/10/12/chain-reaction-innovations-cri-is-looking-for-scientists-and-engineers-focused-on-commercializing-their-innovations-to-join-our-2-year-fellowship-with-the-u-s-department-of-energys-doe-a/"
+   ],
+   "rules": [
+    {
+     "field": "technologyType",
+     "pass": [
+      "energy_climate",
+      "materials_chem",
+      "quantum_semis",
+      "robotics_hardware",
+      "synbio"
+     ],
+     "warn": [],
+     "fail": [],
+     "blank": "warn",
+     "msg": {
+      "fail": "Energy and science hard-tech only"
+     },
+     "other": "fail"
+    },
+    {
+     "field": "founderUSPerson",
+     "pass": [
+      "yes"
+     ],
+     "warn": [],
+     "fail": [
+      "no"
+     ],
+     "blank": "warn",
+     "msg": {
+      "pass": "U.S. citizen / permanent resident",
+      "fail": "Innovators must be U.S. citizens or permanent residents"
+     }
+    },
+    {
+     "field": "dilutive",
+     "pass": [
+      "0",
+      "lt500k",
+      "lt1m",
+      "lt2m"
+     ],
+     "warn": [],
+     "fail": [
+      "lt5m",
+      "gt5m"
+     ],
+     "blank": "pass",
+     "msg": {
+      "fail": "Startups may not have more than $2M in private funding"
+     }
+    }
+   ],
+   "notes": [],
+   "baseStatus": "eligible",
+   "lastVerified": "2026-12-17",
+   "hideInPreCo": false,
+   "internal": false
+  }
+ ]
+}

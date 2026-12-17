@@ -1,0 +1,53 @@
+# NYU Technology Opportunities & Ventures.
+id: nyu-tov
+name: NYU Funder Match
+logo: NF
+institution: NYU Technology Opportunities & Ventures
+siteUrl: https://ckannam.github.io/runway_funding_match/nyu-tov/
+rubric: v2
+
+theme:
+  # NYU violet. #57068C is NYU's published primary color; the tints are derived, check them on screen.
+  primary: "#57068C"
+  primaryHover: "#3F0566"
+  accent: "#330662"         # deep violet: rules and badge text
+  accentBg: "#F2EAF8"       # light violet tint
+  accentBorder: "#D2B8E6"
+
+copy:
+  metaDescription: >-
+    A funder-matching tool for the startups NYU Technology Opportunities & Ventures launched in FY2024.
+    Browse by sector, open a startup to see ranked investors and grant programs with fit scores and
+    reasons, or open an investor to see which NYU startups it fits.
+  heroLabel: "NYU TECHNOLOGY OPPORTUNITIES & VENTURES · FY2024 STARTUPS"
+  heroTitle: "Which NYU startups fit your investor?"
+  heroSub: "Search a startup or a firm to see ranked investors and grant programs, and the reasons behind each match."
+  catalogTitle: "Browse NYU's FY2024 startups by sector"
+  allTitle: "All FY2024 NYU startups"
+  stageNote: "all FY2024 startups are scored as pre-seed"
+  anySectorReason: "invests across sectors"
+  footer: >-
+    Prepared by Cole Kannam, Duke '27, from NYU TOV's public annual report and public funding
+    announcements (see How it works). Independent project, not affiliated with or endorsed by
+    New York University or any firm listed. Fit scores are model outputs (0–1), not probabilities.
+    Confirm details before contacting anyone.
+
+badges:
+  # Covers NYU spinouts plus NYU-connected companies (Alto = NYU-licensed work, UltraSight = NYU invested); tooltip shows which.
+  homeDeal: "Backed an NYU-connected startup"
+  tags: {}
+
+popular:
+  - { label: "Neurotech", go: "#/domain/neuro" }
+  - { label: "SOSV", go: "#/vc/sosv" }
+  - { label: "Cara Systems", go: "#/startup/cara-systems" }
+
+features:
+  pitchbookUpload: true
+
+grants:
+  state: NY
+  stateName: New York
+  city: New York City
+  university: NYU
+  ttoName: NYU Technology Opportunities & Ventures

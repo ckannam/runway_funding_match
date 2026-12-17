@@ -3,6 +3,7 @@
 PitchBook*
 data/private/
 schools/*/data/private/
+research/*_confirmed_deals.json
 dist/
 node_modules/
 schools/*/onepager-src/out/

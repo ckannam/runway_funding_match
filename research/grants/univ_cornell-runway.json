@@ -1,0 +1,271 @@
+{
+ "_about": "cornell-runway university-run programs (flag internal:true)",
+ "grants": [
+  {
+   "id": "cu_ignite_ia",
+   "title": "Cornell Ignite: Innovation Acceleration",
+   "org": "Cornell Center for Technology Licensing",
+   "cat": "University",
+   "scope": "cornell-runway",
+   "internal": true,
+   "sectors": [
+    "ai",
+    "dh",
+    "neuro",
+    "bio",
+    "robot",
+    "energy",
+    "ag",
+    "cyber",
+    "consumer"
+   ],
+   "amount": "Up to $50K per lab",
+   "deadline": "Annual; 2026 cycle ran Sep 7 \u2013 Nov 6, 2026",
+   "status": "closed-watch",
+   "applyUrl": "https://ctl.cornell.edu/inventors/ignite-program/research-acceleration/",
+   "sources": [
+    "https://ctl.cornell.edu/inventors/ignite-program/research-acceleration/",
+    "https://ctl.cornell.edu/inventors/ignite-program/"
+   ],
+   "rules": [
+    {
+     "field": "affiliated",
+     "pass": [
+      "yes"
+     ],
+     "warn": [],
+     "fail": [
+      "no"
+     ],
+     "blank": "warn",
+     "msg": {
+      "fail": "Cornell labs only (Ithaca, Geneva, Cornell Tech)"
+     }
+    },
+    {
+     "field": "disclosed",
+     "pass": [
+      "yes"
+     ],
+     "warn": [],
+     "fail": [
+      "no"
+     ],
+     "blank": "warn",
+     "msg": {
+      "pass": "Disclosed to CTL",
+      "fail": "Invention must be disclosed to CTL"
+     }
+    }
+   ],
+   "notes": [],
+   "baseStatus": "eligible",
+   "lastVerified": "2026-12-17",
+   "hideInPreCo": false
+  },
+  {
+   "id": "cu_ignite_fnv",
+   "title": "Cornell Ignite: Fellow for New Ventures",
+   "org": "Cornell Center for Technology Licensing",
+   "cat": "University",
+   "scope": "cornell-runway",
+   "internal": true,
+   "sectors": [
+    "ai",
+    "dh",
+    "neuro",
+    "bio",
+    "robot",
+    "energy",
+    "ag",
+    "cyber",
+    "consumer"
+   ],
+   "amount": "Up to $120K/yr for fellow pay and experiments",
+   "deadline": "Annual; last cycle Nov 3, 2025 \u2013 Mar 3, 2026",
+   "status": "cycle",
+   "applyUrl": "https://career.cornell.edu/experiences/ignite-fellow-for-new-ventures/",
+   "sources": [
+    "https://ctl.cornell.edu/inventors/ignite-program/",
+    "https://career.cornell.edu/experiences/ignite-fellow-for-new-ventures/"
+   ],
+   "rules": [
+    {
+     "field": "affiliated",
+     "pass": [
+      "yes"
+     ],
+     "warn": [],
+     "fail": [
+      "no"
+     ],
+     "blank": "warn",
+     "msg": {}
+    },
+    {
+     "field": "disclosed",
+     "pass": [
+      "yes"
+     ],
+     "warn": [],
+     "fail": [
+      "no"
+     ],
+     "blank": "warn",
+     "msg": {
+      "fail": "Technology must be disclosed to CTL"
+     }
+    }
+   ],
+   "notes": [],
+   "baseStatus": "eligible",
+   "lastVerified": "2026-12-17",
+   "hideInPreCo": false
+  },
+  {
+   "id": "cu_ignite_sp",
+   "title": "Cornell Ignite: Startup Projects",
+   "org": "Cornell Center for Technology Licensing",
+   "cat": "University",
+   "scope": "cornell-runway",
+   "internal": true,
+   "sectors": [
+    "ai",
+    "dh",
+    "neuro",
+    "bio",
+    "robot",
+    "energy",
+    "ag",
+    "cyber",
+    "consumer"
+   ],
+   "amount": "Per current guidelines",
+   "deadline": "Annual call",
+   "status": "cycle",
+   "applyUrl": "https://ctl.cornell.edu/ignite/startup-projects",
+   "sources": [
+    "https://ctl.cornell.edu/startup-projects/",
+    "https://ctl.cornell.edu/ignite/startup-projects",
+    "https://ctl.cornell.edu/wp-content/uploads/2024/07/Ignite-Startup-Projects_Guideline_v3.pdf"
+   ],
+   "rules": [
+    {
+     "field": "entityType",
+     "pass": [
+      "c_corp"
+     ],
+     "warn": [
+      "llc"
+     ],
+     "fail": [
+      "none",
+      "sole_prop",
+      "partnership"
+     ],
+     "blank": "warn",
+     "msg": {
+      "pass": "C-corp",
+      "warn": "Must be an Inc., not an LLC",
+      "fail": "Must be an incorporated Inc."
+     }
+    },
+    {
+     "field": "licensing",
+     "pass": [
+      "lt12",
+      "gt12"
+     ],
+     "warn": [
+      "unlicensed",
+      "noip"
+     ],
+     "fail": [],
+     "blank": "warn",
+     "msg": {
+      "pass": "Licensed Cornell technology",
+      "warn": "Needs a Cornell license or membership in Runway / Praxis / CLSV / REV / Cornell Tech Studio"
+     }
+    },
+    {
+     "field": "ventureStage",
+     "pass": [
+      "pre_seed",
+      "seed",
+      "forming"
+     ],
+     "warn": [
+      "series_a",
+      "growth"
+     ],
+     "fail": [],
+     "blank": "pass",
+     "msg": {
+      "warn": "Expected to be pre-Series A"
+     }
+    }
+   ],
+   "notes": [],
+   "baseStatus": "eligible",
+   "lastVerified": "2026-12-17",
+   "hideInPreCo": false
+  },
+  {
+   "id": "cu_runway",
+   "title": "Runway Startup Postdoc Program (Jacobs Institute, Cornell Tech)",
+   "org": "Cornell Tech",
+   "cat": "Fellowship",
+   "scope": "cornell-runway",
+   "internal": true,
+   "sectors": [
+    "ai",
+    "dh",
+    "neuro",
+    "bio",
+    "robot",
+    "energy",
+    "cyber",
+    "consumer"
+   ],
+   "amount": "Fully funded postdoc salary + startup funding + space at Cornell Tech",
+   "deadline": "Applications Oct 15 \u2013 Feb 15 each year",
+   "status": "open",
+   "applyUrl": "https://tech.cornell.edu/programs/startup-postdocs/",
+   "sources": [
+    "https://tech.cornell.edu/news/cornell-tech-runway-spinouts",
+    "https://experience.cornell.edu/opportunities/runway-startup-postdoc-program-jacobs-institute/cost"
+   ],
+   "rules": [
+    {
+     "field": "leadRole",
+     "pass": [
+      "postdoc",
+      "phd_student"
+     ],
+     "warn": [
+      "faculty",
+      "staff",
+      "external",
+      "student"
+     ],
+     "fail": [],
+     "blank": "warn",
+     "msg": {
+      "pass": "PhD founder",
+      "warn": "For recent PhDs who will found the company"
+     }
+    }
+   ],
+   "notes": [
+    {
+     "t": "pass",
+     "x": "Open to PhD founders from any university, not only Cornell",
+     "downgrade": false
+    }
+   ],
+   "baseStatus": "eligible",
+   "lastVerified": "2026-12-17",
+   "hideInPreCo": false
+  }
+ ]
+}

@@ -1,0 +1,1461 @@
+{
+ "_about": "National programs shared by every school. Data entered from public sources; lastVerified per grant.",
+ "grants": [
+  {
+   "id": "nih_sbir",
+   "title": "NIH SBIR Phase I (R43)",
+   "org": "National Institutes of Health",
+   "cat": "Federal",
+   "scope": "national",
+   "sectors": [
+    "dh",
+    "neuro",
+    "bio",
+    "women"
+   ],
+   "amount": "Phase I ~$300K (check NOFO budget guidance) \u00b7 Phase II up to ~$2M",
+   "deadline": "Jan 5, 2027 \u00b7 Apr 5, 2027 \u00b7 Sep 5, 2027 (PA-27-100)",
+   "status": "open",
+   "applyUrl": "https://seed.nih.gov/small-business-funding/find-funding/sbir-sttr-funding-opportunities",
+   "sources": [
+    "https://www.sbir.gov/topics/12563",
+    "https://grants.nih.gov/grants/guide/notice-files/NOT-OD-26-090.html"
+   ],
+   "rules": [
+    {
+     "field": "entityType",
+     "pass": [
+      "c_corp",
+      "llc",
+      "partnership"
+     ],
+     "warn": [
+      "sole_prop"
+     ],
+     "fail": [
+      "none"
+     ],
+     "blank": "warn",
+     "msg": {
+      "pass": "Formal U.S. entity (corp / LLC / partnership)",
+      "warn": "Confirm your entity qualifies",
+      "fail": "Must incorporate before applying",
+      "blank": "Must be an incorporated U.S. small business"
+     }
+    },
+    {
+     "field": "usOwned",
+     "pass": [
+      "yes"
+     ],
+     "warn": [],
+     "fail": [
+      "no"
+     ],
+     "blank": "warn",
+     "msg": {
+      "pass": "Majority owned by U.S. citizens / permanent residents",
+      "fail": "SBIR/STTR requires majority U.S. ownership",
+      "blank": "SBIR/STTR requires >50% ownership by U.S. citizens or permanent residents"
+     }
+    },
+    {
+     "field": "technologyType",
+     "pass": [
+      "therapeutic",
+      "device",
+      "diagnostic",
+      "digital_health",
+      "life_tools",
+      "synbio"
+     ],
+     "warn": [
+      "ai_software",
+      "robotics_hardware"
+     ],
+     "fail": [],
+     "blank": "pass",
+     "msg": {
+      "pass": "Health / life-science technology fits NIH institute priorities",
+      "warn": "Needs a clear health application to fit an NIH institute",
+      "fail": "NIH funds health and life-science R&D"
+     },
+     "other": "fail"
+    }
+   ],
+   "notes": [
+    {
+     "t": "pass",
+     "x": "SBIR/STTR reauthorized April 13, 2026; NIH reissued the parent SBIR (PA-27-100)",
+     "downgrade": false
+    },
+    {
+     "t": "warn",
+     "x": "HHS caps each company at 9 new Phase I / Fast-Track / Direct-to-Phase II applications per fiscal year",
+     "downgrade": false
+    }
+   ],
+   "baseStatus": "eligible",
+   "lastVerified": "2026-12-17",
+   "hideInPreCo": false,
+   "internal": false
+  },
+  {
+   "id": "nih_sttr",
+   "title": "NIH STTR Phase I (R41)",
+   "org": "National Institutes of Health",
+   "cat": "Federal",
+   "scope": "national",
+   "sectors": [
+    "dh",
+    "neuro",
+    "bio",
+    "women"
+   ],
+   "amount": "Same budget scale as NIH SBIR",
+   "deadline": "Jan 5, 2027 \u00b7 Apr 5, 2027 \u00b7 Sep 5, 2027 (PA-27-102)",
+   "status": "open",
+   "applyUrl": "https://grants.nih.gov/funding/activity-codes/R41",
+   "sources": [
+    "https://sbir-prod-acsf.cancer.gov/small-business-funding/grants/omnibus-solicitation"
+   ],
+   "rules": [
+    {
+     "field": "entityType",
+     "pass": [
+      "c_corp",
+      "llc",
+      "partnership"
+     ],
+     "warn": [
+      "sole_prop"
+     ],
+     "fail": [
+      "none"
+     ],
+     "blank": "warn",
+     "msg": {
+      "pass": "Formal U.S. entity (corp / LLC / partnership)",
+      "warn": "Confirm your entity qualifies",
+      "fail": "Must incorporate before applying",
+      "blank": "Must be an incorporated U.S. small business"
+     }
+    },
+    {
+     "field": "usOwned",
+     "pass": [
+      "yes"
+     ],
+     "warn": [],
+     "fail": [
+      "no"
+     ],
+     "blank": "warn",
+     "msg": {
+      "pass": "Majority owned by U.S. citizens / permanent residents",
+      "fail": "SBIR/STTR requires majority U.S. ownership",
+      "blank": "SBIR/STTR requires >50% ownership by U.S. citizens or permanent residents"
+     }
+    },
+    {
+     "field": "technologyType",
+     "pass": [
+      "therapeutic",
+      "device",
+      "diagnostic",
+      "digital_health",
+      "life_tools",
+      "synbio"
+     ],
+     "warn": [
+      "ai_software",
+      "robotics_hardware"
+     ],
+     "fail": [],
+     "blank": "pass",
+     "msg": {
+      "pass": "Health / life-science technology fits NIH institute priorities",
+      "warn": "Needs a clear health application to fit an NIH institute",
+      "fail": "NIH funds health and life-science R&D"
+     },
+     "other": "fail"
+    },
+    {
+     "field": "affiliated",
+     "pass": [
+      "yes"
+     ],
+     "warn": [
+      "no"
+     ],
+     "fail": [],
+     "blank": "warn",
+     "msg": {
+      "pass": "{UNIVERSITY} can serve as the required research-institution partner",
+      "warn": "STTR requires a formal subcontract with a university or other nonprofit research institution"
+     }
+    },
+    {
+     "field": "licensing",
+     "pass": [
+      "lt12",
+      "gt12"
+     ],
+     "warn": [
+      "unlicensed"
+     ],
+     "fail": [],
+     "blank": "pass",
+     "msg": {
+      "pass": "Licensed {UNIVERSITY} IP gives a clean IP chain",
+      "warn": "Finish licensing from {UNIVERSITY} before submitting"
+     },
+     "other": "pass"
+    }
+   ],
+   "notes": [],
+   "baseStatus": "eligible",
+   "lastVerified": "2026-12-17",
+   "hideInPreCo": false,
+   "internal": false
+  },
+  {
+   "id": "fda_cdc",
+   "title": "FDA / CDC SBIR (in the NIH omnibus)",
+   "org": "FDA + CDC via NIH",
+   "cat": "Federal",
+   "scope": "national",
+   "sectors": [
+    "dh",
+    "bio"
+   ],
+   "hideInPreCo": true,
+   "amount": "Phase I / II under the NIH omnibus budget rules",
+   "deadline": "Same receipt dates as PA-27-100",
+   "status": "open",
+   "applyUrl": "https://seed.nih.gov/small-business-funding/find-funding/sbir-sttr-funding-opportunities",
+   "sources": [
+    "https://sbir.cancer.gov/funding/opportunities/omnibussolicitation"
+   ],
+   "rules": [
+    {
+     "field": "entityType",
+     "pass": [
+      "c_corp",
+      "llc",
+      "partnership"
+     ],
+     "warn": [
+      "sole_prop"
+     ],
+     "fail": [
+      "none"
+     ],
+     "blank": "warn",
+     "msg": {
+      "pass": "Formal U.S. entity (corp / LLC / partnership)",
+      "warn": "Confirm your entity qualifies",
+      "fail": "Must incorporate before applying",
+      "blank": "Must be an incorporated U.S. small business"
+     }
+    },
+    {
+     "field": "technologyType",
+     "pass": [
+      "therapeutic",
+      "device",
+      "diagnostic",
+      "digital_health"
+     ],
+     "warn": [],
+     "fail": [],
+     "blank": "warn",
+     "msg": {
+      "fail": "FDA/CDC topics are for regulated health products",
+      "pass": "Regulated health product within FDA/CDC scope",
+      "warn": "FDA/CDC topics focus on regulated health products and public health"
+     },
+     "other": "fail"
+    }
+   ],
+   "notes": [],
+   "baseStatus": "eligible",
+   "lastVerified": "2026-12-17",
+   "internal": false
+  },
+  {
+   "id": "nsf_sbir",
+   "title": "NSF SBIR / STTR Phase I (America's Seed Fund)",
+   "org": "National Science Foundation",
+   "cat": "Federal",
+   "scope": "national",
+   "sectors": [
+    "ai",
+    "fin",
+    "dh",
+    "neuro",
+    "bio",
+    "robot",
+    "energy",
+    "ag",
+    "cyber",
+    "women",
+    "consumer"
+   ],
+   "amount": "Up to $305K Phase I \u00b7 up to $1.25M Phase II \u00b7 Fast-Track up to $1.555M",
+   "deadline": "Project Pitch first, then full proposal; next deadline Mar 4, 2027, then first Wednesday of each November",
+   "status": "open",
+   "applyUrl": "https://seedfund.nsf.gov/apply/project-pitch/",
+   "sources": [
+    "https://www.nsf.gov/funding/opportunities/small-business-innovation-research-small-business-technology-0/nsf26-511/solicitation",
+    "https://research.njit.edu/node/19031",
+    "https://seedfund.nsf.gov/assets/files/press/overview.pdf"
+   ],
+   "rules": [
+    {
+     "field": "entityType",
+     "pass": [
+      "c_corp",
+      "llc",
+      "partnership"
+     ],
+     "warn": [
+      "sole_prop"
+     ],
+     "fail": [
+      "none"
+     ],
+     "blank": "warn",
+     "msg": {
+      "pass": "Formal U.S. entity (corp / LLC / partnership)",
+      "warn": "Confirm your entity qualifies",
+      "fail": "Must incorporate before applying",
+      "blank": "Must be an incorporated U.S. small business"
+     }
+    },
+    {
+     "field": "usOwned",
+     "pass": [
+      "yes"
+     ],
+     "warn": [],
+     "fail": [
+      "no"
+     ],
+     "blank": "warn",
+     "msg": {
+      "pass": "Majority owned by U.S. citizens / permanent residents",
+      "fail": "SBIR/STTR requires majority U.S. ownership",
+      "blank": "SBIR/STTR requires >50% ownership by U.S. citizens or permanent residents"
+     }
+    },
+    {
+     "field": "vcMajority",
+     "pass": [
+      "no"
+     ],
+     "warn": [],
+     "fail": [
+      "yes"
+     ],
+     "blank": "pass",
+     "msg": {
+      "pass": "Not majority VC/PE-owned",
+      "fail": "NSF does not fund companies majority-owned by VC / PE funds"
+     }
+    },
+    {
+     "field": "technologyType",
+     "pass": [
+      "energy_climate",
+      "materials_chem",
+      "quantum_semis",
+      "robotics_hardware",
+      "synbio",
+      "ai_software",
+      "cyber",
+      "life_tools",
+      "device",
+      "diagnostic",
+      "digital_health"
+     ],
+     "warn": [
+      "therapeutic"
+     ],
+     "fail": [],
+     "blank": "pass",
+     "msg": {
+      "pass": "Deep-tech topic area NSF funds",
+      "warn": "NSF rarely funds drug development: route therapeutics to NIH"
+     },
+     "other": "pass"
+    }
+   ],
+   "notes": [
+    {
+     "t": "warn",
+     "x": "Requires an NSF invitation from a Project Pitch before a full proposal; invitations cover the next two deadlines",
+     "downgrade": true
+    }
+   ],
+   "baseStatus": "eligible",
+   "lastVerified": "2026-12-17",
+   "hideInPreCo": false,
+   "internal": false
+  },
+  {
+   "id": "arpah",
+   "title": "ARPA-H SBIR / STTR",
+   "org": "Advanced Research Projects Agency for Health",
+   "cat": "Federal",
+   "scope": "national",
+   "sectors": [
+    "dh",
+    "neuro",
+    "bio",
+    "women"
+   ],
+   "hideInPreCo": true,
+   "amount": "Contracts up to $600K Phase I \u00b7 $3.5M Phase II",
+   "deadline": "FY2026 topics closed July 10, 2026; next solicitation not yet posted",
+   "status": "closed-watch",
+   "applyUrl": "https://arpa-h.gov/explore-funding/sbir",
+   "sources": [
+    "https://arpa-h.gov/explore-funding/sbir?page=0",
+    "https://grantedai.com/grants/small-business-innovation-research-sbir-small-business-technology-transf-advanced-research-projects-agency-for-he-ea0bd5c0"
+   ],
+   "rules": [
+    {
+     "field": "entityType",
+     "pass": [
+      "c_corp",
+      "llc",
+      "partnership"
+     ],
+     "warn": [
+      "sole_prop"
+     ],
+     "fail": [
+      "none"
+     ],
+     "blank": "warn",
+     "msg": {
+      "pass": "Formal U.S. entity (corp / LLC / partnership)",
+      "warn": "Confirm your entity qualifies",
+      "fail": "Must incorporate before applying",
+      "blank": "Must be an incorporated U.S. small business"
+     }
+    },
+    {
+     "field": "usOwned",
+     "pass": [
+      "yes"
+     ],
+     "warn": [],
+     "fail": [
+      "no"
+     ],
+     "blank": "warn",
+     "msg": {
+      "pass": "Majority owned by U.S. citizens / permanent residents",
+      "fail": "SBIR/STTR requires majority U.S. ownership",
+      "blank": "SBIR/STTR requires >50% ownership by U.S. citizens or permanent residents"
+     }
+    },
+    {
+     "field": "technologyType",
+     "pass": [
+      "therapeutic",
+      "device",
+      "diagnostic",
+      "digital_health"
+     ],
+     "warn": [],
+     "fail": [],
+     "blank": "warn",
+     "msg": {
+      "pass": "Health technology fits ARPA-H's mission",
+      "fail": "ARPA-H funds health technology only"
+     },
+     "other": "fail"
+    }
+   ],
+   "notes": [
+    {
+     "t": "warn",
+     "x": "ARPA-H publishes named topics (FY26: fertility testing, autoimmune diagnostics, neurosurgical robotics and others); fit depends on the next topic list",
+     "downgrade": true
+    }
+   ],
+   "baseStatus": "eligible",
+   "lastVerified": "2026-12-17",
+   "internal": false
+  },
+  {
+   "id": "dod_sbir",
+   "title": "DoD SBIR / STTR",
+   "org": "U.S. Department of Defense",
+   "cat": "Federal",
+   "scope": "national",
+   "sectors": [
+    "ai",
+    "robot",
+    "energy",
+    "cyber",
+    "bio",
+    "dh",
+    "neuro"
+   ],
+   "amount": "Component-specific (Phase I typically ~$150K\u2013$275K)",
+   "deadline": "Component release windows \u00b7 dodsbirsttr.mil",
+   "status": "open",
+   "applyUrl": "https://www.dodsbirsttr.mil/",
+   "sources": [],
+   "rules": [
+    {
+     "field": "entityType",
+     "pass": [
+      "c_corp",
+      "llc",
+      "partnership"
+     ],
+     "warn": [
+      "sole_prop"
+     ],
+     "fail": [
+      "none"
+     ],
+     "blank": "warn",
+     "msg": {
+      "pass": "Formal U.S. entity (corp / LLC / partnership)",
+      "warn": "Confirm your entity qualifies",
+      "fail": "Must incorporate before applying",
+      "blank": "Must be an incorporated U.S. small business"
+     }
+    },
+    {
+     "field": "usOwned",
+     "pass": [
+      "yes"
+     ],
+     "warn": [],
+     "fail": [
+      "no"
+     ],
+     "blank": "warn",
+     "msg": {
+      "pass": "Majority owned by U.S. citizens / permanent residents",
+      "fail": "SBIR/STTR requires majority U.S. ownership",
+      "blank": "SBIR/STTR requires >50% ownership by U.S. citizens or permanent residents"
+     }
+    },
+    {
+     "field": "technologyType",
+     "pass": [
+      "robotics_hardware",
+      "ai_software",
+      "cyber",
+      "energy_climate",
+      "materials_chem",
+      "quantum_semis",
+      "device"
+     ],
+     "warn": [],
+     "fail": [],
+     "blank": "pass",
+     "msg": {
+      "pass": "Defense-relevant technology area",
+      "warn": "Check component topics for a defense use case"
+     },
+     "other": "warn"
+    }
+   ],
+   "notes": [
+    {
+     "t": "info",
+     "x": "Largest SBIR funder; topics are agency-specific (Army, Navy, Air Force/AFWERX, DTRA, CDMRP-adjacent)",
+     "downgrade": false
+    }
+   ],
+   "baseStatus": "eligible",
+   "lastVerified": "2026-12-17",
+   "hideInPreCo": false,
+   "internal": false
+  },
+  {
+   "id": "darpa",
+   "title": "DARPA SBIR / STTR topics",
+   "org": "DARPA",
+   "cat": "Federal",
+   "scope": "national",
+   "sectors": [
+    "bio",
+    "robot",
+    "ai",
+    "cyber"
+   ],
+   "hideInPreCo": true,
+   "amount": "Topic-dependent",
+   "deadline": "Topic-specific",
+   "status": "open",
+   "applyUrl": "https://www.darpa.mil/work-with-us/communities/small-business/sbir-sttr-topics",
+   "sources": [],
+   "rules": [
+    {
+     "field": "entityType",
+     "pass": [
+      "c_corp",
+      "llc",
+      "partnership"
+     ],
+     "warn": [
+      "sole_prop"
+     ],
+     "fail": [
+      "none"
+     ],
+     "blank": "warn",
+     "msg": {
+      "pass": "Formal U.S. entity (corp / LLC / partnership)",
+      "warn": "Confirm your entity qualifies",
+      "fail": "Must incorporate before applying",
+      "blank": "Must be an incorporated U.S. small business"
+     }
+    },
+    {
+     "field": "usOwned",
+     "pass": [
+      "yes"
+     ],
+     "warn": [],
+     "fail": [
+      "no"
+     ],
+     "blank": "warn",
+     "msg": {
+      "pass": "Majority owned by U.S. citizens / permanent residents",
+      "fail": "SBIR/STTR requires majority U.S. ownership",
+      "blank": "SBIR/STTR requires >50% ownership by U.S. citizens or permanent residents"
+     }
+    }
+   ],
+   "notes": [
+    {
+     "t": "warn",
+     "x": "Needs clear defense relevance and breakthrough-level ambition",
+     "downgrade": true
+    }
+   ],
+   "baseStatus": "eligible",
+   "lastVerified": "2026-12-17",
+   "internal": false
+  },
+  {
+   "id": "doe_sbir",
+   "title": "DOE SBIR / STTR",
+   "org": "U.S. Department of Energy",
+   "cat": "Federal",
+   "scope": "national",
+   "sectors": [
+    "energy",
+    "ag",
+    "ai"
+   ],
+   "amount": "Phase I ~$200K\u2013$323K by topic",
+   "deadline": "Annual topic releases",
+   "status": "open",
+   "applyUrl": "https://www.energy.gov/technologycommercialization/doe-small-business-innovation-research-sbir-and-small-business",
+   "sources": [],
+   "rules": [
+    {
+     "field": "entityType",
+     "pass": [
+      "c_corp",
+      "llc",
+      "partnership"
+     ],
+     "warn": [
+      "sole_prop"
+     ],
+     "fail": [
+      "none"
+     ],
+     "blank": "warn",
+     "msg": {
+      "pass": "Formal U.S. entity (corp / LLC / partnership)",
+      "warn": "Confirm your entity qualifies",
+      "fail": "Must incorporate before applying",
+      "blank": "Must be an incorporated U.S. small business"
+     }
+    },
+    {
+     "field": "usOwned",
+     "pass": [
+      "yes"
+     ],
+     "warn": [],
+     "fail": [
+      "no"
+     ],
+     "blank": "warn",
+     "msg": {
+      "pass": "Majority owned by U.S. citizens / permanent residents",
+      "fail": "SBIR/STTR requires majority U.S. ownership",
+      "blank": "SBIR/STTR requires >50% ownership by U.S. citizens or permanent residents"
+     }
+    },
+    {
+     "field": "technologyType",
+     "pass": [
+      "energy_climate",
+      "materials_chem",
+      "quantum_semis",
+      "synbio",
+      "ai_software"
+     ],
+     "warn": [],
+     "fail": [],
+     "blank": "pass",
+     "msg": {
+      "pass": "Energy, materials, quantum or computing topic fits DOE",
+      "warn": "Medical-only technology is a weak DOE fit"
+     },
+     "other": "warn"
+    }
+   ],
+   "notes": [],
+   "baseStatus": "eligible",
+   "lastVerified": "2026-12-17",
+   "hideInPreCo": false,
+   "internal": false
+  },
+  {
+   "id": "arpae",
+   "title": "ARPA-E (OPEN, focused programs, SCALEUP Ready)",
+   "org": "ARPA-E / U.S. Department of Energy",
+   "cat": "Federal",
+   "scope": "national",
+   "sectors": [
+    "energy"
+   ],
+   "amount": "Program-dependent (Phase I SBIR-style up to ~$323K; SCALEUP Ready much larger)",
+   "deadline": "Program NOFOs on ARPA-E eXCHANGE; SCALEUP Ready rolling (prior ARPA-E awardees only)",
+   "status": "open",
+   "applyUrl": "https://arpa-e-foa.energy.gov/",
+   "sources": [
+    "https://arpa-e-foa.energy.gov/default.aspx",
+    "https://simpler.grants.gov/opportunity/fd281670-a13c-4cd9-a526-7bb67a98d227"
+   ],
+   "rules": [
+    {
+     "field": "technologyType",
+     "pass": [
+      "energy_climate",
+      "materials_chem"
+     ],
+     "warn": [],
+     "fail": [],
+     "blank": "warn",
+     "msg": {
+      "pass": "Energy technology in ARPA-E scope",
+      "fail": "ARPA-E funds energy technology only"
+     },
+     "other": "fail"
+    }
+   ],
+   "notes": [
+    {
+     "t": "info",
+     "x": "FY27 plans include an OPEN solicitation and new focused programs",
+     "downgrade": false
+    }
+   ],
+   "baseStatus": "eligible",
+   "lastVerified": "2026-12-17",
+   "hideInPreCo": false,
+   "internal": false
+  },
+  {
+   "id": "barda",
+   "title": "BARDA / BARDA DRIVe",
+   "org": "HHS / BARDA",
+   "cat": "Federal",
+   "scope": "national",
+   "sectors": [
+    "bio",
+    "dh"
+   ],
+   "hideInPreCo": true,
+   "amount": "Contracts $1M\u2013$100M+ by stage",
+   "deadline": "Rolling BAAs",
+   "status": "open",
+   "applyUrl": "https://medicalcountermeasures.gov/barda/barda-baa",
+   "sources": [],
+   "rules": [
+    {
+     "field": "entityType",
+     "pass": [],
+     "warn": [],
+     "fail": [
+      "none"
+     ],
+     "blank": "pass",
+     "msg": {
+      "fail": "Need a legal entity to contract with BARDA"
+     },
+     "other": "pass"
+    },
+    {
+     "field": "diseaseArea",
+     "pass": [
+      "infectious",
+      "amr"
+     ],
+     "warn": [],
+     "fail": [],
+     "blank": "warn",
+     "msg": {
+      "pass": "Infectious disease / biodefense is BARDA's core mandate",
+      "fail": "BARDA funds medical countermeasures (infectious disease, CBRN, pandemic)"
+     },
+     "other": "fail"
+    }
+   ],
+   "notes": [],
+   "baseStatus": "eligible",
+   "lastVerified": "2026-12-17",
+   "internal": false
+  },
+  {
+   "id": "carbx",
+   "title": "CARB-X",
+   "org": "CARB-X (BARDA, Wellcome and partners)",
+   "cat": "Private",
+   "scope": "national",
+   "sectors": [
+    "bio"
+   ],
+   "hideInPreCo": true,
+   "amount": "Up to ~$2M early phase",
+   "deadline": "Funding rounds announced on carb-x.org",
+   "status": "cycle",
+   "applyUrl": "https://carb-x.org/apply/",
+   "sources": [],
+   "rules": [
+    {
+     "field": "diseaseArea",
+     "pass": [
+      "amr"
+     ],
+     "warn": [],
+     "fail": [],
+     "blank": "warn",
+     "msg": {
+      "pass": "Antimicrobial resistance: CARB-X's only focus",
+      "fail": "CARB-X funds antibacterial / antifungal products only"
+     },
+     "other": "fail"
+    }
+   ],
+   "notes": [],
+   "baseStatus": "eligible",
+   "lastVerified": "2026-12-17",
+   "internal": false
+  },
+  {
+   "id": "va_sbir",
+   "title": "VA SBIR / STTR",
+   "org": "U.S. Department of Veterans Affairs",
+   "cat": "Federal",
+   "scope": "national",
+   "sectors": [
+    "dh",
+    "neuro"
+   ],
+   "hideInPreCo": true,
+   "amount": "Phase I ~$275K",
+   "deadline": "sbir.gov/agencies/VA",
+   "status": "cycle",
+   "applyUrl": "https://www.sbir.gov",
+   "sources": [],
+   "rules": [
+    {
+     "field": "entityType",
+     "pass": [
+      "c_corp",
+      "llc",
+      "partnership"
+     ],
+     "warn": [
+      "sole_prop"
+     ],
+     "fail": [
+      "none"
+     ],
+     "blank": "warn",
+     "msg": {
+      "pass": "Formal U.S. entity (corp / LLC / partnership)",
+      "warn": "Confirm your entity qualifies",
+      "fail": "Must incorporate before applying",
+      "blank": "Must be an incorporated U.S. small business"
+     }
+    },
+    {
+     "field": "diseaseArea",
+     "pass": [
+      "veterans"
+     ],
+     "warn": [
+      "neuro_other",
+      "pain_addiction"
+     ],
+     "fail": [],
+     "blank": "warn",
+     "msg": {
+      "pass": "Veteran health focus",
+      "warn": "Needs a veteran-relevant use (TBI, PTSD, pain, mobility)",
+      "fail": "VA SBIR is limited to veteran-relevant health tech"
+     },
+     "other": "fail"
+    }
+   ],
+   "notes": [],
+   "baseStatus": "eligible",
+   "lastVerified": "2026-12-17",
+   "internal": false
+  },
+  {
+   "id": "nih_brain",
+   "title": "NIH BRAIN Initiative device translation (UG3/UH3, U18)",
+   "org": "NIH BRAIN Initiative / NINDS",
+   "cat": "Federal",
+   "scope": "national",
+   "sectors": [
+    "neuro",
+    "dh"
+   ],
+   "amount": "Multi-year cooperative agreements",
+   "deadline": "Multiple NOFOs; check braininitiative.nih.gov/funding",
+   "status": "open",
+   "applyUrl": "https://www.braininitiative.nih.gov/funding/index.htm",
+   "sources": [
+    "https://grants.nih.gov/grants/guide/rfa-files/RFA-NS-25-021.html",
+    "https://grants.nih.gov/funding/find-a-fit-for-your-research/highlighted-topics/19"
+   ],
+   "rules": [
+    {
+     "field": "technologyType",
+     "pass": [
+      "device",
+      "diagnostic",
+      "digital_health"
+     ],
+     "warn": [],
+     "fail": [],
+     "blank": "warn",
+     "msg": {
+      "pass": "Recording / stimulating device or neurotech tool fits BRAIN translational NOFOs",
+      "warn": "BRAIN translational NOFOs target CNS devices and tools"
+     },
+     "other": "warn"
+    },
+    {
+     "field": "diseaseArea",
+     "pass": [
+      "neuro_degen",
+      "neuro_other",
+      "ms",
+      "pain_addiction"
+     ],
+     "warn": [],
+     "fail": [],
+     "blank": "warn",
+     "msg": {
+      "pass": "Nervous-system indication",
+      "fail": "BRAIN Initiative funds nervous-system work only"
+     },
+     "other": "fail"
+    }
+   ],
+   "notes": [
+    {
+     "t": "info",
+     "x": "Open to universities and companies; academic PIs usually lead",
+     "downgrade": false
+    }
+   ],
+   "baseStatus": "eligible",
+   "lastVerified": "2026-12-17",
+   "hideInPreCo": false,
+   "internal": false
+  },
+  {
+   "id": "aha",
+   "title": "American Heart Association research awards",
+   "org": "American Heart Association",
+   "cat": "Disease Foundation",
+   "scope": "national",
+   "sectors": [
+    "dh",
+    "bio"
+   ],
+   "amount": "$77K\u2013$770K by mechanism",
+   "deadline": "Annual cycles",
+   "status": "cycle",
+   "applyUrl": "https://professional.heart.org/en/research-programs/aha-funding-opportunities",
+   "sources": [],
+   "rules": [
+    {
+     "field": "diseaseArea",
+     "pass": [
+      "cardio"
+     ],
+     "warn": [
+      "neuro_other"
+     ],
+     "fail": [],
+     "blank": "warn",
+     "msg": {
+      "pass": "Cardiovascular / stroke focus",
+      "warn": "Stroke and cerebrovascular work can qualify",
+      "fail": "AHA funds cardiovascular and cerebrovascular science"
+     },
+     "other": "fail"
+    },
+    {
+     "field": "affiliated",
+     "pass": [
+      "yes"
+     ],
+     "warn": [
+      "no"
+     ],
+     "fail": [],
+     "blank": "pass",
+     "msg": {
+      "warn": "Most AHA awards go to academic investigators"
+     }
+    }
+   ],
+   "notes": [],
+   "baseStatus": "eligible",
+   "lastVerified": "2026-12-17",
+   "hideInPreCo": false,
+   "internal": false
+  },
+  {
+   "id": "alz",
+   "title": "Alzheimer's Association grants (incl. Part the Cloud)",
+   "org": "Alzheimer's Association",
+   "cat": "Disease Foundation",
+   "scope": "national",
+   "sectors": [
+    "neuro"
+   ],
+   "amount": "$200K\u2013$600K by mechanism",
+   "deadline": "Annual cycles",
+   "status": "cycle",
+   "applyUrl": "https://www.alz.org/research/for_researchers/grants",
+   "sources": [],
+   "rules": [
+    {
+     "field": "diseaseArea",
+     "pass": [
+      "neuro_degen"
+     ],
+     "warn": [],
+     "fail": [],
+     "blank": "warn",
+     "msg": {
+      "pass": "Neurodegeneration / dementia in scope",
+      "fail": "Limited to Alzheimer's and related dementias"
+     },
+     "other": "fail"
+    }
+   ],
+   "notes": [],
+   "baseStatus": "eligible",
+   "lastVerified": "2026-12-17",
+   "hideInPreCo": false,
+   "internal": false
+  },
+  {
+   "id": "mjff",
+   "title": "Michael J. Fox Foundation funding programs",
+   "org": "Michael J. Fox Foundation",
+   "cat": "Disease Foundation",
+   "scope": "national",
+   "sectors": [
+    "neuro"
+   ],
+   "amount": "$250K\u2013$2M+",
+   "deadline": "Rolling pre-proposals",
+   "status": "open",
+   "applyUrl": "https://www.michaeljfox.org/funding-opportunities",
+   "sources": [],
+   "rules": [
+    {
+     "field": "diseaseArea",
+     "pass": [
+      "neuro_degen"
+     ],
+     "warn": [],
+     "fail": [],
+     "blank": "warn",
+     "msg": {
+      "pass": "Neurodegeneration focus; confirm Parkinson's relevance",
+      "fail": "MJFF funds Parkinson's disease work only"
+     },
+     "other": "fail"
+    }
+   ],
+   "notes": [
+    {
+     "t": "warn",
+     "x": "Parkinson's specifically: confirm the indication",
+     "downgrade": true
+    }
+   ],
+   "baseStatus": "eligible",
+   "lastVerified": "2026-12-17",
+   "hideInPreCo": false,
+   "internal": false
+  },
+  {
+   "id": "cfft",
+   "title": "Cystic Fibrosis Foundation therapeutics funding",
+   "org": "Cystic Fibrosis Foundation",
+   "cat": "Disease Foundation",
+   "scope": "national",
+   "sectors": [
+    "bio"
+   ],
+   "amount": "$1M\u2013$25M+ milestone contracts",
+   "deadline": "Rolling",
+   "status": "open",
+   "applyUrl": "https://www.cff.org/researchers/how-we-fund-research",
+   "sources": [],
+   "rules": [
+    {
+     "field": "diseaseArea",
+     "pass": [
+      "cf"
+     ],
+     "warn": [],
+     "fail": [],
+     "blank": "fail",
+     "msg": {
+      "pass": "Cystic fibrosis focus",
+      "fail": "CF Foundation funds cystic fibrosis work only"
+     },
+     "other": "fail"
+    }
+   ],
+   "notes": [],
+   "baseStatus": "eligible",
+   "lastVerified": "2026-12-17",
+   "hideInPreCo": false,
+   "internal": false
+  },
+  {
+   "id": "nmss",
+   "title": "National MS Society commercial research funding (Fast Forward)",
+   "org": "National Multiple Sclerosis Society",
+   "cat": "Disease Foundation",
+   "scope": "national",
+   "sectors": [
+    "neuro",
+    "bio",
+    "dh"
+   ],
+   "amount": "Up to $800K direct costs per project; separate screening-tech RFA up to $5M",
+   "deadline": "Annual; pre-application expected Jan 2027 (talk to Fast Forward staff first)",
+   "status": "cycle",
+   "applyUrl": "https://www.nationalmssociety.org/research/for-researchers",
+   "sources": [
+    "https://atomgrants.com/grant/commercial-research-funding-opportunity-national-multiple-sclerosis-society",
+    "https://www.healio.com/news/neurology/20261209/national-ms-society-seeking-applications-for-concepts-to-speed-up-time-to-diagnosis"
+   ],
+   "rules": [
+    {
+     "field": "diseaseArea",
+     "pass": [
+      "ms"
+     ],
+     "warn": [],
+     "fail": [],
+     "blank": "warn",
+     "msg": {
+      "pass": "Multiple sclerosis focus",
+      "fail": "Limited to multiple sclerosis therapies and diagnostics"
+     },
+     "other": "fail"
+    }
+   ],
+   "notes": [
+    {
+     "t": "pass",
+     "x": "Open to for-profit companies and nonprofit institutions",
+     "downgrade": false
+    }
+   ],
+   "baseStatus": "eligible",
+   "lastVerified": "2026-12-17",
+   "hideInPreCo": false,
+   "internal": false
+  },
+  {
+   "id": "bcu_tap",
+   "title": "Blood Cancer United Therapy Acceleration Program (formerly LLS TAP)",
+   "org": "Blood Cancer United (formerly The Leukemia & Lymphoma Society)",
+   "cat": "Disease Foundation",
+   "scope": "national",
+   "sectors": [
+    "bio"
+   ],
+   "hideInPreCo": true,
+   "amount": "Venture-philanthropy investments (historically up to ~$10M)",
+   "deadline": "Rolling partnership discussions",
+   "status": "open",
+   "applyUrl": "https://bloodcancerunited.org/research",
+   "sources": [
+    "https://bloodcancerunited.org/resources/newsroom/blood-cancer-united-announces-75-million-gift-royalty-pharma",
+    "https://cm.healio.com/news/hematology-oncology/20210424/leukemia-lymphoma-society-investments-support-immunotherapy-for-blood-cancers"
+   ],
+   "rules": [
+    {
+     "field": "diseaseArea",
+     "pass": [
+      "blood_cancer"
+     ],
+     "warn": [],
+     "fail": [],
+     "blank": "warn",
+     "msg": {
+      "pass": "Blood cancer focus",
+      "fail": "TAP funds blood cancer therapies only"
+     },
+     "other": "fail"
+    },
+    {
+     "field": "technologyType",
+     "pass": [
+      "therapeutic"
+     ],
+     "warn": [],
+     "fail": [],
+     "blank": "warn",
+     "msg": {
+      "pass": "Therapeutic program",
+      "warn": "TAP backs therapies; diagnostics rarely fit"
+     },
+     "other": "warn"
+    },
+    {
+     "field": "entityType",
+     "pass": [
+      "c_corp",
+      "llc",
+      "partnership"
+     ],
+     "warn": [],
+     "fail": [
+      "none"
+     ],
+     "blank": "warn",
+     "msg": {
+      "fail": "TAP partners with companies"
+     }
+    }
+   ],
+   "notes": [],
+   "baseStatus": "eligible",
+   "lastVerified": "2026-12-17",
+   "internal": false
+  },
+  {
+   "id": "wellcome_leap",
+   "title": "Wellcome Leap programs",
+   "org": "Wellcome Leap",
+   "cat": "Private Foundation",
+   "scope": "national",
+   "sectors": [
+    "dh",
+    "neuro",
+    "bio",
+    "women"
+   ],
+   "amount": "Program-dependent ($1M\u2013$50M+ scale)",
+   "deadline": "Program-specific calls",
+   "status": "cycle",
+   "applyUrl": "https://wellcomeleap.org",
+   "sources": [],
+   "rules": [
+    {
+     "field": "technologyType",
+     "pass": [
+      "therapeutic",
+      "device",
+      "diagnostic",
+      "digital_health",
+      "life_tools"
+     ],
+     "warn": [],
+     "fail": [],
+     "blank": "warn",
+     "msg": {
+      "pass": "Health technology",
+      "fail": "Wellcome Leap funds health programs"
+     },
+     "other": "fail"
+    }
+   ],
+   "notes": [
+    {
+     "t": "warn",
+     "x": "Only funds work that fits a currently open program",
+     "downgrade": true
+    }
+   ],
+   "baseStatus": "eligible",
+   "lastVerified": "2026-12-17",
+   "hideInPreCo": false,
+   "internal": false
+  },
+  {
+   "id": "bwf",
+   "title": "Burroughs Wellcome Fund awards",
+   "org": "Burroughs Wellcome Fund",
+   "cat": "Private Foundation",
+   "scope": "national",
+   "sectors": [
+    "bio",
+    "neuro",
+    "dh"
+   ],
+   "amount": "$500K\u2013$2M by mechanism",
+   "deadline": "Annual cycles",
+   "status": "cycle",
+   "applyUrl": "https://www.bwfund.org/funding-opportunities/",
+   "sources": [],
+   "rules": [
+    {
+     "field": "leadRole",
+     "pass": [
+      "faculty",
+      "postdoc"
+     ],
+     "warn": [
+      "phd_student",
+      "staff"
+     ],
+     "fail": [
+      "external"
+     ],
+     "blank": "warn",
+     "msg": {
+      "pass": "Academic investigator",
+      "warn": "Most awards need a faculty- or postdoc-level PI",
+      "fail": "Tied to an academic appointment"
+     }
+    },
+    {
+     "field": "technologyType",
+     "pass": [
+      "therapeutic",
+      "device",
+      "diagnostic",
+      "digital_health",
+      "life_tools",
+      "synbio"
+     ],
+     "warn": [],
+     "fail": [],
+     "blank": "warn",
+     "msg": {
+      "fail": "Biomedical science only"
+     },
+     "other": "fail"
+    }
+   ],
+   "notes": [],
+   "baseStatus": "eligible",
+   "lastVerified": "2026-12-17",
+   "hideInPreCo": false,
+   "internal": false
+  },
+  {
+   "id": "activate",
+   "title": "Activate Fellowship",
+   "org": "Activate",
+   "cat": "Fellowship",
+   "scope": "national",
+   "sectors": [
+    "energy",
+    "robot",
+    "ag",
+    "ai"
+   ],
+   "amount": "$100K/yr living stipend + $100K R&D + travel, health, relocation (2 years, no equity)",
+   "deadline": "Cohort 2027 closed Oct 30, 2026; next call expected ~Oct 2027",
+   "status": "closed-watch",
+   "applyUrl": "https://www.activate.org/apply",
+   "sources": [
+    "https://www.afterschoolafrica.com/121544/activate-fellowship-u-s-cohort-2027-call-for-applications/",
+    "https://activate.org/faq"
+   ],
+   "rules": [
+    {
+     "field": "technologyType",
+     "pass": [
+      "energy_climate",
+      "materials_chem",
+      "quantum_semis",
+      "robotics_hardware",
+      "synbio"
+     ],
+     "warn": [
+      "device",
+      "diagnostic",
+      "life_tools"
+     ],
+     "fail": [
+      "therapeutic",
+      "digital_health"
+     ],
+     "blank": "warn",
+     "msg": {
+      "pass": "Hardware / hard-tech innovation",
+      "warn": "Health uses fit only if not purely FDA-path mammalian health",
+      "fail": "Activate does not support technology whose only use is mammalian health"
+     },
+     "other": "warn"
+    },
+    {
+     "field": "dilutive",
+     "pass": [
+      "0",
+      "lt500k",
+      "lt1m",
+      "lt2m"
+     ],
+     "warn": [],
+     "fail": [
+      "lt5m",
+      "gt5m"
+     ],
+     "blank": "pass",
+     "msg": {
+      "pass": "Under the $2M non-government funding cap",
+      "fail": "Over the $2M non-government funding cap"
+     }
+    }
+   ],
+   "notes": [],
+   "baseStatus": "eligible",
+   "lastVerified": "2026-12-17",
+   "hideInPreCo": false,
+   "internal": false
+  }
+ ]
+}

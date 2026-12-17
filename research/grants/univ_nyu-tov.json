@@ -1,0 +1,371 @@
+{
+ "_about": "nyu-tov university-run programs (flag internal:true)",
+ "grants": [
+  {
+   "id": "nyu_tvp",
+   "title": "NYU Tech Venture Program (Workshop \u2192 Launchpad \u2192 Accelerator)",
+   "org": "NYU Entrepreneurial Institute",
+   "cat": "University",
+   "scope": "nyu-tov",
+   "internal": true,
+   "sectors": [
+    "ai",
+    "dh",
+    "neuro",
+    "bio",
+    "robot",
+    "energy",
+    "cyber",
+    "consumer"
+   ],
+   "amount": "Up to $102K in grants across the three parts ($50K at the Tech Venture Accelerator)",
+   "deadline": "Accelerator next runs Winter '27",
+   "status": "open",
+   "applyUrl": "https://entrepreneur.nyu.edu/resource/tech-venture-program/",
+   "sources": [
+    "https://entrepreneur.nyu.edu/resource/tech-venture-program/",
+    "https://entrepreneur.nyu.edu/?p=5607185"
+   ],
+   "rules": [
+    {
+     "field": "affiliated",
+     "pass": [
+      "yes"
+     ],
+     "warn": [],
+     "fail": [
+      "no"
+     ],
+     "blank": "warn",
+     "msg": {
+      "pass": "NYU research team",
+      "fail": "NYU faculty / researcher-led teams only"
+     }
+    }
+   ],
+   "notes": [],
+   "baseStatus": "eligible",
+   "lastVerified": "2026-12-17",
+   "hideInPreCo": false
+  },
+  {
+   "id": "nyu_tac",
+   "title": "NYU Technology Acceleration & Commercialization (TAC) Awards",
+   "org": "NYU Research Development + TOV",
+   "cat": "University",
+   "scope": "nyu-tov",
+   "internal": true,
+   "sectors": [
+    "ai",
+    "dh",
+    "neuro",
+    "bio",
+    "robot",
+    "energy",
+    "cyber",
+    "consumer"
+   ],
+   "amount": "Proof-of-concept / prototype grants",
+   "deadline": "Annual",
+   "status": "cycle",
+   "applyUrl": "https://tov.med.nyu.edu/for-innovators/funding-programs/technology-acceleration-commercialization-awards/",
+   "sources": [
+    "https://tov.med.nyu.edu/for-innovators/funding-programs/technology-acceleration-commercialization-awards/"
+   ],
+   "rules": [
+    {
+     "field": "leadRole",
+     "pass": [
+      "faculty"
+     ],
+     "warn": [],
+     "fail": [
+      "postdoc",
+      "phd_student",
+      "student",
+      "staff",
+      "external"
+     ],
+     "blank": "warn",
+     "msg": {
+      "pass": "Full-time tenured / tenure-track faculty",
+      "fail": "Full-time tenured or tenure-track faculty only"
+     }
+    },
+    {
+     "field": "nyuCampus",
+     "pass": [
+      "wsq",
+      "abudhabi",
+      "shanghai"
+     ],
+     "warn": [],
+     "fail": [
+      "grossman"
+     ],
+     "blank": "warn",
+     "msg": {
+      "pass": "Washington Square / Abu Dhabi / Shanghai faculty",
+      "fail": "Grossman School of Medicine faculty are not eligible (use Langone programs)"
+     }
+    }
+   ],
+   "notes": [],
+   "baseStatus": "eligible",
+   "lastVerified": "2026-12-17",
+   "hideInPreCo": false
+  },
+  {
+   "id": "nyu_thei",
+   "title": "NYU Translational Healthcare Initiative (THEI)",
+   "org": "NYU Tandon Future Labs + NYU Langone",
+   "cat": "University",
+   "scope": "nyu-tov",
+   "internal": true,
+   "sectors": [
+    "dh",
+    "neuro",
+    "bio"
+   ],
+   "amount": "Up to $120K for prototyping + 1 year of coaching",
+   "deadline": "Annual call",
+   "status": "cycle",
+   "applyUrl": "https://engineering.nyu.edu/life-tandon/entrepreneurship/translational-healthcare-initiative",
+   "sources": [
+    "https://engineering.nyu.edu/life-tandon/entrepreneurship/translational-healthcare-initiative"
+   ],
+   "rules": [
+    {
+     "field": "affiliated",
+     "pass": [
+      "yes"
+     ],
+     "warn": [],
+     "fail": [
+      "no"
+     ],
+     "blank": "warn",
+     "msg": {}
+    },
+    {
+     "field": "technologyType",
+     "pass": [
+      "device",
+      "diagnostic",
+      "digital_health"
+     ],
+     "warn": [
+      "therapeutic",
+      "life_tools"
+     ],
+     "fail": [],
+     "blank": "warn",
+     "msg": {
+      "pass": "Translational health technology",
+      "fail": "Clinical translation projects only; basic discovery is not funded"
+     },
+     "other": "fail"
+    }
+   ],
+   "notes": [],
+   "baseStatus": "eligible",
+   "lastVerified": "2026-12-17",
+   "hideInPreCo": false
+  },
+  {
+   "id": "nyu_ta",
+   "title": "NYU Langone Therapeutics Alliances translational grants",
+   "org": "NYU Langone / TOV",
+   "cat": "University",
+   "scope": "nyu-tov",
+   "internal": true,
+   "sectors": [
+    "bio",
+    "neuro"
+   ],
+   "amount": "Up to 15 one-year grants",
+   "deadline": "Annual RFP",
+   "status": "cycle",
+   "applyUrl": "https://tov.med.nyu.edu/for-innovators/funding-programs/therapeutics-alliances-innovators/therapeutics-alliances-request-for-proposals/",
+   "sources": [
+    "https://tov.med.nyu.edu/for-innovators/funding-programs/therapeutics-alliances-innovators/therapeutics-alliances-request-for-proposals/"
+   ],
+   "rules": [
+    {
+     "field": "affiliated",
+     "pass": [
+      "yes"
+     ],
+     "warn": [],
+     "fail": [
+      "no"
+     ],
+     "blank": "warn",
+     "msg": {}
+    },
+    {
+     "field": "technologyType",
+     "pass": [
+      "therapeutic"
+     ],
+     "warn": [],
+     "fail": [],
+     "blank": "warn",
+     "msg": {
+      "pass": "Early drug target selection / validation",
+      "fail": "Therapeutics only"
+     },
+     "other": "fail"
+    },
+    {
+     "field": "disclosed",
+     "pass": [
+      "yes"
+     ],
+     "warn": [
+      "no"
+     ],
+     "fail": [],
+     "blank": "warn",
+     "msg": {
+      "warn": "Must disclose inventions to TOV before any public disclosure"
+     }
+    }
+   ],
+   "notes": [],
+   "baseStatus": "eligible",
+   "lastVerified": "2026-12-17",
+   "hideInPreCo": false
+  },
+  {
+   "id": "nyu_medtech",
+   "title": "NYU MedTech Venture Prototyping",
+   "org": "NYU Technology Opportunities & Ventures",
+   "cat": "University",
+   "scope": "nyu-tov",
+   "internal": true,
+   "sectors": [
+    "dh",
+    "neuro"
+   ],
+   "amount": "Prototype funding with TOV-managed contractors",
+   "deadline": "Annual call",
+   "status": "cycle",
+   "applyUrl": "https://tov.med.nyu.edu/for-innovators/funding-programs/medtech-venture-prototyping/",
+   "sources": [
+    "https://tov.med.nyu.edu/for-innovators/funding-programs/medtech-venture-prototyping/"
+   ],
+   "rules": [
+    {
+     "field": "affiliated",
+     "pass": [
+      "yes"
+     ],
+     "warn": [],
+     "fail": [
+      "no"
+     ],
+     "blank": "warn",
+     "msg": {}
+    },
+    {
+     "field": "technologyType",
+     "pass": [
+      "device",
+      "diagnostic",
+      "digital_health"
+     ],
+     "warn": [],
+     "fail": [],
+     "blank": "warn",
+     "msg": {},
+     "other": "fail"
+    }
+   ],
+   "notes": [],
+   "baseStatus": "eligible",
+   "lastVerified": "2026-12-17",
+   "hideInPreCo": false
+  },
+  {
+   "id": "nyu_ivf",
+   "title": "NYU Innovation Venture Fund",
+   "org": "NYU Entrepreneurial Institute",
+   "cat": "University",
+   "scope": "nyu-tov",
+   "internal": true,
+   "sectors": [
+    "ai",
+    "dh",
+    "neuro",
+    "bio",
+    "robot",
+    "energy",
+    "cyber",
+    "consumer"
+   ],
+   "amount": "Equity investment",
+   "deadline": "Rolling",
+   "status": "open",
+   "applyUrl": "https://entrepreneur.nyu.edu/?p=5609120",
+   "sources": [
+    "https://entrepreneur.nyu.edu/?p=5609120"
+   ],
+   "rules": [
+    {
+     "field": "affiliated",
+     "pass": [
+      "yes"
+     ],
+     "warn": [],
+     "fail": [
+      "no"
+     ],
+     "blank": "warn",
+     "msg": {
+      "pass": "Invention developed at NYU",
+      "fail": "Must be developed in whole or part at NYU"
+     }
+    },
+    {
+     "field": "hasPrototype",
+     "pass": [
+      "yes"
+     ],
+     "warn": [
+      "no"
+     ],
+     "fail": [],
+     "blank": "warn",
+     "msg": {
+      "warn": "Needs proof of concept or a prototype"
+     }
+    },
+    {
+     "field": "entityType",
+     "pass": [
+      "c_corp",
+      "llc",
+      "partnership"
+     ],
+     "warn": [],
+     "fail": [
+      "none"
+     ],
+     "blank": "warn",
+     "msg": {}
+    }
+   ],
+   "notes": [
+    {
+     "t": "info",
+     "x": "Equity investment, not a grant",
+     "downgrade": false
+    }
+   ],
+   "baseStatus": "eligible",
+   "lastVerified": "2026-12-17",
+   "hideInPreCo": false
+  }
+ ]
+}

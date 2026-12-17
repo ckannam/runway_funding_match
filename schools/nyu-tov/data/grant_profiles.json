@@ -1,0 +1,182 @@
+{
+  "Adraxe": {
+    "technologyType": "device",
+    "diseaseArea": "neuro_other",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "pre_seed",
+    "disclosed": "yes"
+  },
+  "Anzor Pharmaceuticals": {
+    "technologyType": "therapeutic",
+    "diseaseArea": "kidney",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "pre_seed",
+    "disclosed": "yes"
+  },
+  "Autotune Me": {
+    "technologyType": "digital_health",
+    "diseaseArea": "neuro_degen",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "pre_seed",
+    "disclosed": "yes"
+  },
+  "Cara Systems": {
+    "technologyType": "digital_health",
+    "diseaseArea": "neuro_other",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "pre_seed",
+    "disclosed": "yes"
+  },
+  "CareTuner": {
+    "technologyType": "digital_health",
+    "diseaseArea": "neuro_other",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "pre_seed",
+    "disclosed": "yes"
+  },
+  "E4Life": {
+    "technologyType": "device",
+    "diseaseArea": "infectious",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "pre_seed",
+    "disclosed": "yes"
+  },
+  "Heliotrope Photonics": {
+    "technologyType": "energy_climate",
+    "diseaseArea": "none",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "pre_seed",
+    "disclosed": "yes"
+  },
+  "Imagenomix": {
+    "technologyType": "diagnostic",
+    "diseaseArea": "cancer",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "pre_seed",
+    "disclosed": "yes"
+  },
+  "KaryoVerse": {
+    "technologyType": "life_tools",
+    "diseaseArea": "other",
+    "regenMed": "gene_therapy",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "pre_seed",
+    "disclosed": "yes"
+  },
+  "nOhm": {
+    "technologyType": "quantum_semis",
+    "diseaseArea": "none",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "pre_seed",
+    "disclosed": "yes"
+  },
+  "OverT Bio": {
+    "technologyType": "therapeutic",
+    "diseaseArea": "cancer",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "pre_seed",
+    "disclosed": "yes"
+  },
+  "Remunix": {
+    "technologyType": "therapeutic",
+    "diseaseArea": "autoimmune",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "pre_seed",
+    "disclosed": "yes"
+  },
+  "SC2 Technology": {
+    "technologyType": "cyber",
+    "diseaseArea": "none",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "pre_seed",
+    "disclosed": "yes"
+  },
+  "SonoVoice": {
+    "technologyType": "digital_health",
+    "diseaseArea": "other",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "pre_seed",
+    "disclosed": "yes"
+  },
+  "Synko Pharma": {
+    "technologyType": "therapeutic",
+    "diseaseArea": "infectious",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "pre_seed",
+    "disclosed": "yes"
+  },
+  "Unco Therapeutics": {
+    "technologyType": "therapeutic",
+    "diseaseArea": "pain_addiction",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "pre_seed",
+    "disclosed": "yes"
+  },
+  "UnMute Enterprises": {
+    "technologyType": "digital_health",
+    "diseaseArea": "neuro_other",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "pre_seed",
+    "disclosed": "yes"
+  },
+  "Wonder Galleries": {
+    "technologyType": "consumer",
+    "diseaseArea": "none",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "pre_seed",
+    "disclosed": "yes"
+  }
+}

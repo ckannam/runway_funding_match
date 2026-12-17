@@ -1,0 +1,25 @@
+{
+ "_about": "UCSF Catalyst 2025-26 final awardees (19 faculty projects, most not yet companies). Stage = 'pre-seed' for all; matching should lean on grants, angels and pre-seed bio funds. Some PI first names were not in the source: fill from the awardee announcement.",
+ "source": "https://innovation.ucsf.edu/catalyst",
+ "startups": [
+  {"name": "Nexocura", "description": "RNA nanotherapeutic to speed fracture healing", "founders": "Chelsea Bahney", "domains": ["bio"], "stage": "pre-seed", "track": "Therapeutics"},
+  {"name": "Reciprocal Therapeutics", "description": "Therapeutic for Alport syndrome (kidney)", "founders": "Gale-Day; Jason Gestwicki", "domains": ["bio"], "stage": "pre-seed", "track": "Therapeutics"},
+  {"name": "AngioMind BioSciences", "description": "Oral neuroprotective drug for Parkinson's", "founders": "Su Guo", "domains": ["bio", "neuro"], "stage": "pre-seed", "track": "Therapeutics (Weill)"},
+  {"name": "Omneo Therapeutics", "description": "Neoantigen vaccine for glioblastoma", "founders": "Hideho Okada; Joseph Costello", "domains": ["bio", "neuro"], "stage": "pre-seed", "track": "Therapeutics (Weill)"},
+  {"name": "TREK-1 agonists for glaucoma", "description": "Small-molecule TREK-1 agonists to treat glaucoma", "founders": "Adam Renslo; Daniel Minor", "domains": ["bio"], "stage": "pre-seed", "track": "Therapeutics"},
+  {"name": "PNRx Bio", "description": "Oral pill for retinal degeneration", "founders": "Pamela England", "domains": ["bio"], "stage": "pre-seed", "track": "Therapeutics"},
+  {"name": "DetruSense", "description": "Wearable bladder sensor", "founders": "Subramanian", "domains": ["dh", "women"], "stage": "pre-seed", "track": "Device (Weill)"},
+  {"name": "EpiFUS", "description": "Focused ultrasound to treat epilepsy", "founders": "Fan", "domains": ["neuro", "dh"], "stage": "pre-seed", "track": "Device (Weill)"},
+  {"name": "ICHx System", "description": "Device for intracerebral hemorrhage", "founders": "Savastano; Leong", "domains": ["neuro", "dh"], "stage": "pre-seed", "track": "Device (Weill)"},
+  {"name": "VenoSense", "description": "Automated ultrasound for DVT screening", "founders": "Aarabi; Kohn", "domains": ["dh", "ai"], "stage": "pre-seed", "track": "Digital/AI"},
+  {"name": "FaceShift", "description": "AI-guided pediatric face shaping", "founders": "Lin", "domains": ["dh", "ai"], "stage": "pre-seed", "track": "Digital/AI"},
+  {"name": "SpectraHub", "description": "AI annotation of metabolomics data", "founders": "Marina Sirota; Jeon", "domains": ["ai", "bio"], "stage": "pre-seed", "track": "Digital/AI"},
+  {"name": "GlioSense", "description": "AI mapping of speech cortex for brain-tumor surgery", "founders": "Shawn Hervey-Jumper", "domains": ["neuro", "ai"], "stage": "pre-seed", "track": "Digital/AI (Weill)"},
+  {"name": "TumorTrace AI", "description": "AI tracking of meningioma growth on MRI", "founders": "Andreas Rauschecker", "domains": ["neuro", "ai", "dh"], "stage": "pre-seed", "track": "Digital/AI (Weill)"},
+  {"name": "AirCode", "description": "Host biomarkers to diagnose respiratory infections", "founders": "Charles Langelier; Lydon", "domains": ["dh", "bio"], "stage": "pre-seed", "track": "Diagnostics"},
+  {"name": "InformaDerm", "description": "AI skin-cancer classifier", "founders": "Wei", "domains": ["dh", "ai"], "stage": "pre-seed", "track": "Diagnostics"},
+  {"name": "iMET", "description": "Gene test for triple-negative breast cancer metastasis risk", "founders": "Terumi Kohwi-Shigematsu", "domains": ["dh", "women", "bio"], "stage": "pre-seed", "track": "Diagnostics"},
+  {"name": "Immunectra", "description": "Blood test for prodromal multiple sclerosis", "founders": "Joseph DeRisi; Michael Wilson; Vissers", "domains": ["neuro", "dh"], "stage": "pre-seed", "track": "Diagnostics (Weill)"},
+  {"name": "RespondRT", "description": "Biomarker for glioblastoma re-irradiation response", "founders": "Braman; David Raleigh", "domains": ["neuro", "dh"], "stage": "pre-seed", "track": "Diagnostics (Weill)"}
+ ]
+}

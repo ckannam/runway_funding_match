@@ -1,0 +1,53 @@
+# Columbia Technology Ventures.
+id: columbia-ctv
+name: Columbia Funder Match
+logo: CF
+institution: Columbia Technology Ventures
+siteUrl: https://ckannam.github.io/runway_funding_match/columbia-ctv/
+rubric: v2
+
+theme:
+  # Columbia blue family. VERIFY against Columbia's brand page before sending; these are close, not confirmed.
+  primary: "#1D4F91"        # dark Columbia blue: masthead, headings, buttons
+  primaryHover: "#163D70"
+  accent: "#0B2A4A"         # navy: rules and badge text (must stay dark enough to read)
+  accentBg: "#EAF3F9"       # light Columbia blue tint
+  accentBorder: "#B9D9EB"   # Columbia Blue
+
+copy:
+  metaDescription: >-
+    A funder-matching tool for the startups Columbia Technology Ventures is presenting to investors.
+    Browse by sector, open a startup to see ranked investors and grant programs with fit scores and
+    reasons, or open an investor to see which Columbia startups it fits.
+  heroLabel: "COLUMBIA TECHNOLOGY VENTURES · 2025–26 FEATURED STARTUPS"
+  heroTitle: "Which Columbia startups fit your investor?"
+  heroSub: "Search a startup or a firm to see ranked investors and grant programs, and the reasons behind each match."
+  catalogTitle: "Browse the featured startups by sector"
+  allTitle: "All featured Columbia startups"
+  stageNote: "each startup is scored at the round it is raising now"
+  anySectorReason: "invests across sectors"
+  footer: >-
+    Prepared by Cole Kannam, Duke '27, from Columbia Technology Ventures' public startup lists and
+    public funding announcements (see How it works). Independent project, not affiliated with or
+    endorsed by Columbia University or any firm listed. Fit scores are model outputs (0–1), not
+    probabilities. Confirm details before contacting anyone.
+
+badges:
+  # Covers both Columbia spinouts and Columbia-run accelerator alums (HacWare, Geopipe); the tooltip shows which.
+  homeDeal: "Backed a Columbia-connected startup"
+  tags: {}
+
+popular:
+  - { label: "Pathway Labs", go: "#/startup/pathway-labs-pathwai" }
+  - { label: "Lux Capital", go: "#/vc/lux-capital" }
+  - { label: "Neurotech", go: "#/domain/neuro" }
+
+features:
+  pitchbookUpload: true
+
+grants:
+  state: NY
+  stateName: New York
+  city: New York City
+  university: Columbia
+  ttoName: Columbia Technology Ventures

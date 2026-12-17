@@ -1,0 +1,54 @@
+# Querrey InQbation Lab (Northwestern).
+id: querrey
+name: Northwestern Funder Match
+logo: NM
+institution: Querrey InQbation Lab · Northwestern University
+siteUrl: https://ckannam.github.io/runway_funding_match/querrey/
+rubric: v2
+
+theme:
+  # Northwestern Purple #4E2A84 is Northwestern's published primary; tints derived, check on screen.
+  primary: "#4E2A84"
+  primaryHover: "#3A1F63"
+  accent: "#401F68"
+  accentBg: "#F1ECF7"
+  accentBorder: "#CBBEDC"
+
+copy:
+  metaDescription: >-
+    A funder-matching tool for startups from Northwestern's Querrey InQbation Lab. Browse by sector,
+    open a startup to see ranked investors and grant programs with fit scores and reasons, or open an
+    investor to see which Northwestern startups it fits.
+  heroLabel: "QUERREY INQBATION LAB · NORTHWESTERN RESIDENT & ALUMNI STARTUPS"
+  heroTitle: "Which Northwestern startups fit your investor?"
+  heroSub: "Search a startup or a firm to see ranked investors and grant programs, and the reasons behind each match."
+  catalogTitle: "Browse Querrey startups by sector"
+  allTitle: "All Querrey resident and graduate startups"
+  stageNote: "each startup is scored at its current stage"
+  anySectorReason: "invests across sectors"
+  footer: >-
+    Prepared by Cole Kannam, Duke '27, from the Querrey InQbation Lab's public startup list and public
+    funding announcements (see How it works). Independent project, not affiliated with or endorsed by
+    Northwestern University or any firm listed. Fit scores are model outputs (0–1), not probabilities.
+    Confirm details before contacting anyone.
+
+badges:
+  homeDeal: "Backed a Northwestern startup"
+  tags:
+    current: "Current resident"
+    graduate: "Querrey graduate"
+
+popular:
+  - { label: "N.XT Fund", go: "#/vc/n-xt-fund" }
+  - { label: "Rhaeos", go: "#/startup/rhaeos" }
+  - { label: "Clean energy", go: "#/domain/energy" }
+
+features:
+  pitchbookUpload: true
+
+grants:
+  state: IL
+  stateName: Illinois
+  city: Chicago
+  university: Northwestern
+  ttoName: Northwestern INVO

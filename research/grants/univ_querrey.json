@@ -1,0 +1,282 @@
+{
+ "_about": "querrey university-run programs (flag internal:true)",
+ "grants": [
+  {
+   "id": "nu_nxt",
+   "title": "Northwestern N.XT Fund",
+   "org": "Northwestern INVO",
+   "cat": "University",
+   "scope": "querrey",
+   "internal": true,
+   "sectors": [
+    "ai",
+    "fin",
+    "dh",
+    "neuro",
+    "bio",
+    "robot",
+    "energy",
+    "ag",
+    "cyber",
+    "consumer"
+   ],
+   "amount": "Up to $150K via SAFE (discount only, no cap)",
+   "deadline": "Annual spring call (2026: Mar 2 \u2013 Apr 3)",
+   "status": "cycle",
+   "applyUrl": "https://nxt.northwestern.edu/details-and-application/index.html",
+   "sources": [
+    "https://nxt.northwestern.edu/details-and-application/index.html",
+    "https://inqbationlab.northwestern.edu/resources/n.xt-fund.html"
+   ],
+   "rules": [
+    {
+     "field": "affiliated",
+     "pass": [
+      "yes"
+     ],
+     "warn": [],
+     "fail": [
+      "no"
+     ],
+     "blank": "warn",
+     "msg": {}
+    },
+    {
+     "field": "licensing",
+     "pass": [
+      "lt12",
+      "gt12",
+      "unlicensed"
+     ],
+     "warn": [],
+     "fail": [
+      "noip"
+     ],
+     "blank": "warn",
+     "msg": {
+      "pass": "Northwestern-owned IP",
+      "fail": "IP must be owned by Northwestern"
+     }
+    },
+    {
+     "field": "dilutive",
+     "pass": [
+      "0",
+      "lt500k",
+      "lt1m"
+     ],
+     "warn": [],
+     "fail": [
+      "lt2m",
+      "lt5m",
+      "gt5m"
+     ],
+     "blank": "warn",
+     "msg": {
+      "pass": "Under $1M equity raised",
+      "fail": "Companies that raised over $1M in equity are not eligible"
+     }
+    },
+    {
+     "field": "entityType",
+     "pass": [
+      "c_corp",
+      "llc",
+      "partnership"
+     ],
+     "warn": [],
+     "fail": [
+      "none"
+     ],
+     "blank": "warn",
+     "msg": {
+      "fail": "Invests via SAFE in a company"
+     }
+    }
+   ],
+   "notes": [
+    {
+     "t": "info",
+     "x": "Funds cannot pay Northwestern employee salaries",
+     "downgrade": false
+    }
+   ],
+   "baseStatus": "eligible",
+   "lastVerified": "2026-12-17",
+   "hideInPreCo": false
+  },
+  {
+   "id": "nu_ryan",
+   "title": "Pat & Shirley Ryan Family Research Acceleration Fund",
+   "org": "Northwestern University",
+   "cat": "University",
+   "scope": "querrey",
+   "internal": true,
+   "sectors": [
+    "bio",
+    "dh",
+    "neuro"
+   ],
+   "amount": "Project awards (2026 round: $2.1M across 8 projects)",
+   "deadline": "Annual round",
+   "status": "cycle",
+   "applyUrl": "https://news.giving.northwestern.edu/2026/08/ryan-family-research-acceleration-fund-advances-promising-biomedical-discoveries.html",
+   "sources": [
+    "https://news.giving.northwestern.edu/2026/08/ryan-family-research-acceleration-fund-advances-promising-biomedical-discoveries.html"
+   ],
+   "rules": [
+    {
+     "field": "affiliated",
+     "pass": [
+      "yes"
+     ],
+     "warn": [],
+     "fail": [
+      "no"
+     ],
+     "blank": "warn",
+     "msg": {}
+    },
+    {
+     "field": "technologyType",
+     "pass": [
+      "therapeutic",
+      "device",
+      "diagnostic",
+      "digital_health",
+      "life_tools"
+     ],
+     "warn": [],
+     "fail": [],
+     "blank": "warn",
+     "msg": {
+      "fail": "Biomedical projects only"
+     },
+     "other": "fail"
+    }
+   ],
+   "notes": [],
+   "baseStatus": "eligible",
+   "lastVerified": "2026-12-17",
+   "hideInPreCo": false
+  },
+  {
+   "id": "nu_nucats",
+   "title": "NUCATS pilot & seed grants",
+   "org": "Northwestern University Clinical and Translational Sciences Institute",
+   "cat": "University",
+   "scope": "querrey",
+   "internal": true,
+   "sectors": [
+    "bio",
+    "dh",
+    "neuro"
+   ],
+   "amount": "Pilot grants",
+   "deadline": "Multiple calls per year",
+   "status": "cycle",
+   "applyUrl": "https://nucats.northwestern.edu/research-resources/entrepreneurship.html",
+   "sources": [
+    "https://nucats.northwestern.edu/research-resources/entrepreneurship.html"
+   ],
+   "rules": [
+    {
+     "field": "affiliated",
+     "pass": [
+      "yes"
+     ],
+     "warn": [],
+     "fail": [
+      "no"
+     ],
+     "blank": "warn",
+     "msg": {}
+    },
+    {
+     "field": "technologyType",
+     "pass": [
+      "therapeutic",
+      "device",
+      "diagnostic",
+      "digital_health",
+      "life_tools"
+     ],
+     "warn": [],
+     "fail": [],
+     "blank": "warn",
+     "msg": {},
+     "other": "fail"
+    }
+   ],
+   "notes": [],
+   "baseStatus": "eligible",
+   "lastVerified": "2026-12-17",
+   "hideInPreCo": false
+  },
+  {
+   "id": "nu_ai4health",
+   "title": "Querrey AI4Health Pitch Challenge",
+   "org": "Querrey InQbation Lab",
+   "cat": "University",
+   "scope": "querrey",
+   "internal": true,
+   "sectors": [
+    "ai",
+    "dh"
+   ],
+   "amount": "$50K translational funding pool",
+   "deadline": "Annual",
+   "status": "cycle",
+   "applyUrl": "https://inqbationlab.northwestern.edu",
+   "sources": [
+    "https://inqbationlab.northwestern.edu/docs/fy25-annual-report-q-2-page-spread.pdf"
+   ],
+   "rules": [
+    {
+     "field": "affiliated",
+     "pass": [
+      "yes"
+     ],
+     "warn": [],
+     "fail": [
+      "no"
+     ],
+     "blank": "warn",
+     "msg": {}
+    },
+    {
+     "field": "technologyType",
+     "pass": [
+      "digital_health",
+      "diagnostic",
+      "ai_software"
+     ],
+     "warn": [],
+     "fail": [],
+     "blank": "warn",
+     "msg": {
+      "fail": "AI-enabled health tech only"
+     },
+     "other": "fail"
+    },
+    {
+     "field": "diseaseArea",
+     "pass": [],
+     "warn": [],
+     "fail": [
+      "none"
+     ],
+     "blank": "warn",
+     "msg": {
+      "fail": "Needs a health application"
+     },
+     "other": "pass"
+    }
+   ],
+   "notes": [],
+   "baseStatus": "eligible",
+   "lastVerified": "2026-12-17",
+   "hideInPreCo": false
+  }
+ ]
+}

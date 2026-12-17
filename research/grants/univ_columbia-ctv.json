@@ -1,0 +1,380 @@
+{
+ "_about": "columbia-ctv university-run programs (flag internal:true)",
+ "grants": [
+  {
+   "id": "co_biomedx",
+   "title": "Columbia Biomedical Engineering Technology Accelerator (BiomedX)",
+   "org": "Columbia Lab-to-Market",
+   "cat": "University",
+   "scope": "columbia-ctv",
+   "internal": true,
+   "sectors": [
+    "dh",
+    "neuro",
+    "bio"
+   ],
+   "amount": "Pilot awards (Life Science Accelerators gave $755K to 12 teams in 2024)",
+   "deadline": "Annual RFA (2025\u201326 RFA posted)",
+   "status": "cycle",
+   "applyUrl": "https://labtomarket.columbia.edu/sites/labtomarket.columbia.edu/files/content/BiomedX%202025-2026%20RFA.pdf",
+   "sources": [
+    "https://provost.columbia.edu/sites/default/files/content/Faculty%20Advancement/Faculty%20Development/2025-02-26%20-%20Research%20Resources/CTV_Overview_Feb2025.pdf",
+    "https://labtomarket.columbia.edu/sites/default/files/content/L2M%202024%20Annual%20Report_FINAL_1.pdf"
+   ],
+   "rules": [
+    {
+     "field": "affiliated",
+     "pass": [
+      "yes"
+     ],
+     "warn": [],
+     "fail": [
+      "no"
+     ],
+     "blank": "warn",
+     "msg": {
+      "fail": "Columbia faculty only"
+     }
+    },
+    {
+     "field": "technologyType",
+     "pass": [
+      "device",
+      "diagnostic",
+      "digital_health",
+      "life_tools"
+     ],
+     "warn": [
+      "therapeutic"
+     ],
+     "fail": [],
+     "blank": "warn",
+     "msg": {
+      "pass": "Device / diagnostic / biomedical tech",
+      "warn": "Therapeutics go to TRx or ACT"
+     },
+     "other": "fail"
+    }
+   ],
+   "notes": [],
+   "baseStatus": "eligible",
+   "lastVerified": "2026-12-17",
+   "hideInPreCo": false
+  },
+  {
+   "id": "co_trx",
+   "title": "Translational Therapeutics Accelerator (TRx)",
+   "org": "Columbia Irving Institute / Lab-to-Market",
+   "cat": "University",
+   "scope": "columbia-ctv",
+   "internal": true,
+   "sectors": [
+    "bio",
+    "neuro"
+   ],
+   "amount": "Pilot awards",
+   "deadline": "Annual call",
+   "status": "cycle",
+   "applyUrl": "https://www.irvinginstitute.columbia.edu/about-us/resources-and-cores/translational-therapeutics-accelerator-trx",
+   "sources": [
+    "https://cancer.columbia.edu/pushing-scientific-innovation-lab-market",
+    "https://labtomarket.columbia.edu/sites/labtomarket.columbia.edu/files/content/L2M%20Program%20Briefs_FINAL.pdf"
+   ],
+   "rules": [
+    {
+     "field": "affiliated",
+     "pass": [
+      "yes"
+     ],
+     "warn": [],
+     "fail": [
+      "no"
+     ],
+     "blank": "warn",
+     "msg": {
+      "fail": "Columbia faculty only"
+     }
+    },
+    {
+     "field": "technologyType",
+     "pass": [
+      "therapeutic"
+     ],
+     "warn": [],
+     "fail": [],
+     "blank": "warn",
+     "msg": {
+      "pass": "Therapeutic project",
+      "fail": "Therapeutics only"
+     },
+     "other": "fail"
+    }
+   ],
+   "notes": [],
+   "baseStatus": "eligible",
+   "lastVerified": "2026-12-17",
+   "hideInPreCo": false
+  },
+  {
+   "id": "co_act",
+   "title": "Accelerating Cancer Therapeutics (ACT)",
+   "org": "Herbert Irving Comprehensive Cancer Center / Lab-to-Market",
+   "cat": "University",
+   "scope": "columbia-ctv",
+   "internal": true,
+   "sectors": [
+    "bio"
+   ],
+   "amount": "Pilot awards",
+   "deadline": "Annual call",
+   "status": "cycle",
+   "applyUrl": "https://labtomarket.columbia.edu/act",
+   "sources": [
+    "https://labtomarket.columbia.edu/sites/default/files/content/L2M%20Program%20Briefs%20%281%29_0.pdf"
+   ],
+   "rules": [
+    {
+     "field": "affiliated",
+     "pass": [
+      "yes"
+     ],
+     "warn": [],
+     "fail": [
+      "no"
+     ],
+     "blank": "warn",
+     "msg": {}
+    },
+    {
+     "field": "diseaseArea",
+     "pass": [
+      "cancer",
+      "blood_cancer"
+     ],
+     "warn": [],
+     "fail": [],
+     "blank": "warn",
+     "msg": {
+      "pass": "Cancer indication",
+      "fail": "Cancer therapeutics only"
+     },
+     "other": "fail"
+    },
+    {
+     "field": "technologyType",
+     "pass": [
+      "therapeutic"
+     ],
+     "warn": [],
+     "fail": [],
+     "blank": "warn",
+     "msg": {},
+     "other": "fail"
+    }
+   ],
+   "notes": [],
+   "baseStatus": "eligible",
+   "lastVerified": "2026-12-17",
+   "hideInPreCo": false
+  },
+  {
+   "id": "co_hhi",
+   "title": "Hudson Heights Innovations (Columbia\u2013Deerfield)",
+   "org": "Deerfield Management + Columbia",
+   "cat": "University",
+   "scope": "columbia-ctv",
+   "internal": true,
+   "sectors": [
+    "bio"
+   ],
+   "amount": "Deerfield-funded therapeutics development",
+   "deadline": "Rolling via CTV",
+   "status": "open",
+   "applyUrl": "https://labtomarket.columbia.edu/",
+   "sources": [
+    "https://provost.columbia.edu/sites/default/files/content/Faculty%20Advancement/Faculty%20Development/2025-02-26%20-%20Research%20Resources/CTV_Overview_Feb2025.pdf"
+   ],
+   "rules": [
+    {
+     "field": "affiliated",
+     "pass": [
+      "yes"
+     ],
+     "warn": [],
+     "fail": [
+      "no"
+     ],
+     "blank": "warn",
+     "msg": {}
+    },
+    {
+     "field": "technologyType",
+     "pass": [
+      "therapeutic"
+     ],
+     "warn": [],
+     "fail": [],
+     "blank": "warn",
+     "msg": {},
+     "other": "fail"
+    }
+   ],
+   "notes": [],
+   "baseStatus": "eligible",
+   "lastVerified": "2026-12-17",
+   "hideInPreCo": false
+  },
+  {
+   "id": "co_materialize",
+   "title": "Materialize New York (Material Impact)",
+   "org": "Material Impact + Columbia",
+   "cat": "University",
+   "scope": "columbia-ctv",
+   "internal": true,
+   "sectors": [
+    "energy",
+    "robot"
+   ],
+   "amount": "Private accelerator funding (advanced materials)",
+   "deadline": "Program calls",
+   "status": "verify",
+   "applyUrl": "https://labtomarket.columbia.edu/",
+   "sources": [
+    "https://provost.columbia.edu/sites/default/files/content/Faculty%20Advancement/Faculty%20Development/2025-02-26%20-%20Research%20Resources/CTV_Overview_Feb2025.pdf"
+   ],
+   "rules": [
+    {
+     "field": "technologyType",
+     "pass": [
+      "materials_chem",
+      "energy_climate",
+      "quantum_semis"
+     ],
+     "warn": [],
+     "fail": [],
+     "blank": "warn",
+     "msg": {
+      "fail": "Advanced materials only"
+     },
+     "other": "fail"
+    },
+    {
+     "field": "cityBased",
+     "pass": [
+      "yes"
+     ],
+     "warn": [
+      "no"
+     ],
+     "fail": [],
+     "blank": "warn",
+     "msg": {
+      "warn": "Scoped to New York City"
+     }
+    }
+   ],
+   "notes": [],
+   "baseStatus": "eligible",
+   "lastVerified": "2026-12-17",
+   "hideInPreCo": false
+  },
+  {
+   "id": "co_portent",
+   "title": "PORTENT point-of-care diagnostics accelerator",
+   "org": "NIBIB POCTRN / Columbia",
+   "cat": "University",
+   "scope": "columbia-ctv",
+   "sectors": [
+    "dh",
+    "bio"
+   ],
+   "amount": "Pilot funding",
+   "deadline": "Program calls",
+   "status": "verify",
+   "applyUrl": "https://labtomarket.columbia.edu/",
+   "sources": [
+    "https://labtomarket.columbia.edu/sites/default/files/content/L2M%202024%20Annual%20Report_FINAL_1.pdf"
+   ],
+   "rules": [
+    {
+     "field": "technologyType",
+     "pass": [
+      "diagnostic",
+      "device"
+     ],
+     "warn": [],
+     "fail": [],
+     "blank": "warn",
+     "msg": {
+      "pass": "Point-of-care diagnostic",
+      "fail": "Point-of-care diagnostics only"
+     },
+     "other": "fail"
+    }
+   ],
+   "notes": [],
+   "baseStatus": "eligible",
+   "lastVerified": "2026-12-17",
+   "hideInPreCo": false,
+   "internal": false
+  },
+  {
+   "id": "co_star",
+   "title": "SEAS Translational Acceleration Research (STAR) seed funding",
+   "org": "Columbia Engineering",
+   "cat": "University",
+   "scope": "columbia-ctv",
+   "internal": true,
+   "sectors": [
+    "ai",
+    "robot",
+    "energy",
+    "cyber",
+    "dh"
+   ],
+   "amount": "Seed funding",
+   "deadline": "Annual",
+   "status": "cycle",
+   "applyUrl": "https://entrepreneurship.engineering.columbia.edu/discover/for-faculty",
+   "sources": [
+    "https://entrepreneurship.engineering.columbia.edu/discover/for-faculty"
+   ],
+   "rules": [
+    {
+     "field": "affiliated",
+     "pass": [
+      "yes"
+     ],
+     "warn": [],
+     "fail": [
+      "no"
+     ],
+     "blank": "warn",
+     "msg": {
+      "fail": "Columbia Engineering faculty only"
+     }
+    },
+    {
+     "field": "leadRole",
+     "pass": [
+      "faculty"
+     ],
+     "warn": [
+      "postdoc",
+      "phd_student",
+      "staff"
+     ],
+     "fail": [
+      "external"
+     ],
+     "blank": "warn",
+     "msg": {}
+    }
+   ],
+   "notes": [],
+   "baseStatus": "eligible",
+   "lastVerified": "2026-12-17",
+   "hideInPreCo": false
+  }
+ ]
+}

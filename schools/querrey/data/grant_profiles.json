@@ -1,0 +1,218 @@
+{
+  "Amino Cosmetic Peptides": {
+    "technologyType": "consumer",
+    "diseaseArea": "none",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "no",
+    "ventureStage": "pre_seed"
+  },
+  "Atrellx": {
+    "technologyType": "life_tools",
+    "diseaseArea": "womens",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "no",
+    "ventureStage": "pre_seed"
+  },
+  "HIDENN-AI": {
+    "technologyType": "ai_software",
+    "diseaseArea": "none",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "no",
+    "ventureStage": "seed"
+  },
+  "ImmPro": {
+    "technologyType": "life_tools",
+    "diseaseArea": "other",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "no",
+    "ventureStage": "pre_seed"
+  },
+  "Laborecom Therapeutics": {
+    "technologyType": "therapeutic",
+    "diseaseArea": "cardio",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "no",
+    "ventureStage": "pre_seed"
+  },
+  "Mattiq": {
+    "technologyType": "materials_chem",
+    "diseaseArea": "none",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "no",
+    "ventureStage": "seed"
+  },
+  "Melanyze": {
+    "technologyType": "therapeutic",
+    "diseaseArea": "other",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "no",
+    "ventureStage": "pre_seed"
+  },
+  "NylaNova": {
+    "technologyType": "materials_chem",
+    "diseaseArea": "none",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "no",
+    "ventureStage": "pre_seed"
+  },
+  "Third Coast Dynamics": {
+    "technologyType": "digital_health",
+    "diseaseArea": "cardio",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "no",
+    "ventureStage": "pre_seed"
+  },
+  "Actinia": {
+    "technologyType": "materials_chem",
+    "diseaseArea": "none",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "no",
+    "ventureStage": "seed"
+  },
+  "Aplexis": {
+    "technologyType": "therapeutic",
+    "diseaseArea": "blood_cancer",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "no",
+    "ventureStage": "pre_seed"
+  },
+  "ARMA Biosciences": {
+    "technologyType": "device",
+    "diseaseArea": "other",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "no",
+    "ventureStage": "seed"
+  },
+  "Flashpoint Therapeutics": {
+    "technologyType": "therapeutic",
+    "diseaseArea": "cancer",
+    "regenMed": "gene_therapy",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "no",
+    "ventureStage": "seed"
+  },
+  "GO-Eco": {
+    "technologyType": "materials_chem",
+    "diseaseArea": "none",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "no",
+    "ventureStage": "pre_seed"
+  },
+  "Coral Innovations": {
+    "technologyType": "materials_chem",
+    "diseaseArea": "none",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "no",
+    "ventureStage": "seed"
+  },
+  "HemoRhythmics": {
+    "technologyType": "device",
+    "diseaseArea": "cardio",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "no",
+    "ventureStage": "pre_seed"
+  },
+  "Opera Bioscience": {
+    "technologyType": "synbio",
+    "diseaseArea": "none",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "no",
+    "ventureStage": "pre_seed"
+  },
+  "PreDx Imaging": {
+    "technologyType": "diagnostic",
+    "diseaseArea": "other",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "no",
+    "ventureStage": "pre_seed"
+  },
+  "Rhaeos": {
+    "technologyType": "device",
+    "diseaseArea": "neuro_other",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "no",
+    "ventureStage": "series_a"
+  },
+  "Skyway Biosciences": {
+    "technologyType": "diagnostic",
+    "diseaseArea": "other",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "no",
+    "ventureStage": "pre_seed"
+  },
+  "SNC Therapeutics": {
+    "technologyType": "therapeutic",
+    "diseaseArea": "autoimmune",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "no",
+    "ventureStage": "seed"
+  },
+  "Syenex": {
+    "technologyType": "synbio",
+    "diseaseArea": "other",
+    "regenMed": "gene_therapy",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "no",
+    "ventureStage": "seed"
+  },
+  "Temprian Oncology": {
+    "technologyType": "therapeutic",
+    "diseaseArea": "cancer",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "no",
+    "ventureStage": "seed"
+  },
+  "Volexion": {
+    "technologyType": "energy_climate",
+    "diseaseArea": "none",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "no",
+    "ventureStage": "seed"
+  }
+}

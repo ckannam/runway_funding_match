@@ -1,0 +1,24 @@
+{
+ "_about": "NYU TOV cohort for startups.json: the FY2024 new startups from TOV's FY24 annual report (18 listed; Precision Neuroscience left out as far later-stage). Descriptions are short paraphrases of the report; sectors are Claude's read. All set to pre-seed (new in FY24). Check the FY25 list if TOV posts it.",
+ "source": "https://tov.med.nyu.edu/wp-content/uploads/2025/09/TOV-FY24-Annual-Report.pdf",
+ "startups": [
+  {"name": "Adraxe", "description": "Minimally invasive neuromodulation medical devices", "school": "Grossman School of Medicine", "founders": "", "domains": ["neuro", "dh"], "stage": "pre-seed"},
+  {"name": "Anzor Pharmaceuticals", "description": "FGF-based drug for chronic kidney disease", "school": "Grossman School of Medicine", "founders": "", "domains": ["bio"], "stage": "pre-seed"},
+  {"name": "Autotune Me", "description": "Music-based app for adults with memory loss", "school": "Tandon School of Engineering", "founders": "", "domains": ["neuro", "consumer"], "stage": "pre-seed"},
+  {"name": "Cara Systems", "description": "AI telehealth for stroke survivors", "school": "Tandon School of Engineering", "founders": "", "domains": ["dh", "neuro"], "stage": "pre-seed"},
+  {"name": "CareTuner", "description": "Remote monitoring system for neurology clinics", "school": "Grossman School of Medicine", "founders": "", "domains": ["dh", "neuro"], "stage": "pre-seed"},
+  {"name": "E4Life", "description": "Devices against respiratory viruses", "school": "Tandon School of Engineering", "founders": "", "domains": ["dh"], "stage": "pre-seed"},
+  {"name": "Heliotrope Photonics", "description": "Light-shifting thin-film coating that boosts solar output", "school": "Tandon School of Engineering", "founders": "", "domains": ["energy"], "stage": "pre-seed"},
+  {"name": "Imagenomix", "description": "AI cancer prediction for diagnostics", "school": "Grossman School of Medicine", "founders": "", "domains": ["dh", "ai"], "stage": "pre-seed"},
+  {"name": "KaryoVerse", "description": "CRISPR-engineered aneuploidy technology", "school": "Grossman School of Medicine", "founders": "", "domains": ["bio"], "stage": "pre-seed"},
+  {"name": "nOhm", "description": "Cryogenic electronics for quantum computing", "school": "Arts & Science", "founders": "", "domains": ["robot", "ai"], "stage": "pre-seed"},
+  {"name": "OverT Bio", "description": "Cell therapies for solid tumors", "school": "Arts & Science", "founders": "", "domains": ["bio"], "stage": "pre-seed"},
+  {"name": "Remunix", "description": "Therapeutics for autoimmune disease", "school": "Grossman School of Medicine", "founders": "", "domains": ["bio"], "stage": "pre-seed"},
+  {"name": "SC2 Technology", "description": "Supply-chain cybersecurity (I-SCRAM)", "school": "Tandon School of Engineering", "founders": "", "domains": ["cyber"], "stage": "pre-seed"},
+  {"name": "SonoVoice", "description": "Voice evaluation and training", "school": "Grossman School of Medicine", "founders": "", "domains": ["dh", "neuro"], "stage": "pre-seed"},
+  {"name": "Synko Pharma", "description": "Antiviral compounds", "school": "Arts & Science", "founders": "", "domains": ["bio"], "stage": "pre-seed"},
+  {"name": "Unco Therapeutics", "description": "Non-opioid pain therapeutics", "school": "College of Dentistry", "founders": "", "domains": ["bio", "neuro"], "stage": "pre-seed"},
+  {"name": "UnMute Enterprises", "description": "Mental health care model for BIPOC communities", "school": "Silver School of Social Work", "founders": "", "domains": ["neuro", "dh"], "stage": "pre-seed"},
+  {"name": "Wonder Galleries", "description": "Multi-person mixed reality", "school": "Courant Institute", "founders": "", "domains": ["consumer", "ai"], "stage": "pre-seed"}
+ ]
+}

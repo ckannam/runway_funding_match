@@ -1,0 +1,218 @@
+{
+  "L2 Labs": {
+    "technologyType": "ai_software",
+    "diseaseArea": "none",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "pre_seed"
+  },
+  "Enhansys": {
+    "technologyType": "energy_climate",
+    "diseaseArea": "none",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "pre_seed"
+  },
+  "Blockchain venture (name TBA)": {
+    "technologyType": "cyber",
+    "diseaseArea": "none",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "pre_seed"
+  },
+  "Budbreak Innovations": {
+    "technologyType": "robotics_hardware",
+    "diseaseArea": "none",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "pre_seed"
+  },
+  "N\u00e9a Fertility": {
+    "technologyType": "digital_health",
+    "diseaseArea": "womens",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "pre_seed"
+  },
+  "RemNeuro": {
+    "technologyType": "device",
+    "diseaseArea": "neuro_other",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "pre_seed"
+  },
+  "Moon Wave": {
+    "technologyType": "digital_health",
+    "diseaseArea": "neuro_other",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "pre_seed"
+  },
+  "SAIL": {
+    "technologyType": "ai_software",
+    "diseaseArea": "none",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "pre_seed"
+  },
+  "gymii.ai": {
+    "technologyType": "consumer",
+    "diseaseArea": "none",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "pre_seed"
+  },
+  "CreditQuant AI": {
+    "technologyType": "ai_software",
+    "diseaseArea": "none",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "pre_seed"
+  },
+  "Reforma": {
+    "technologyType": "consumer",
+    "diseaseArea": "none",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "pre_seed"
+  },
+  "Understood": {
+    "technologyType": "digital_health",
+    "diseaseArea": "neuro_other",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "pre_seed"
+  },
+  "Cool Labs Inc.": {
+    "technologyType": "ai_software",
+    "diseaseArea": "other",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "pre_seed"
+  },
+  "Instant Bio Inc.": {
+    "technologyType": "life_tools",
+    "diseaseArea": "other",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "pre_seed"
+  },
+  "Wrench Robotics": {
+    "technologyType": "robotics_hardware",
+    "diseaseArea": "none",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "pre_seed"
+  },
+  "Chart-structure venture (name TBD)": {
+    "technologyType": "ai_software",
+    "diseaseArea": "none",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "pre_seed"
+  },
+  "MedSimAI": {
+    "technologyType": "digital_health",
+    "diseaseArea": "other",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "pre_seed"
+  },
+  "Cradle": {
+    "technologyType": "robotics_hardware",
+    "diseaseArea": "none",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "pre_seed"
+  },
+  "Custos": {
+    "technologyType": "cyber",
+    "diseaseArea": "none",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "pre_seed"
+  },
+  "Lola": {
+    "technologyType": "ai_software",
+    "diseaseArea": "none",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "pre_seed"
+  },
+  "Aiseptor": {
+    "technologyType": "cyber",
+    "diseaseArea": "none",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "pre_seed"
+  },
+  "Kindred Intelligence Inc.": {
+    "technologyType": "ai_software",
+    "diseaseArea": "other",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "pre_seed"
+  },
+  "MedComm Health Inc.": {
+    "technologyType": "digital_health",
+    "diseaseArea": "cardio",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "pre_seed"
+  },
+  "CoagHealth": {
+    "technologyType": "digital_health",
+    "diseaseArea": "cancer",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "pre_seed"
+  }
+}

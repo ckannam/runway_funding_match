@@ -1,0 +1,192 @@
+{
+ "_about": "ucsf-catalyst university-run programs (flag internal:true)",
+ "grants": [
+  {
+   "id": "ucsf_catalyst",
+   "title": "UCSF Catalyst Accelerator Awards",
+   "org": "UCSF Innovation Ventures",
+   "cat": "University",
+   "scope": "ucsf-catalyst",
+   "internal": true,
+   "sectors": [
+    "dh",
+    "neuro",
+    "bio"
+   ],
+   "amount": "Up to $100K + industry advisors",
+   "deadline": "2026\u201327 cycle: consultation phase Nov 2026\u2013Mar 2027, final awards Apr 2027",
+   "status": "cycle",
+   "applyUrl": "https://rap.ucsf.edu/catalyst-accelerator-awards-for-the-development-of-therapeutics-diagnostics-medical-devices-and",
+   "sources": [
+    "https://rap.ucsf.edu/catalyst-accelerator-awards-for-the-development-of-therapeutics-diagnostics-medical-devices-and",
+    "https://innovation.ucsf.edu/services/innovation-ventures-fund/invent-fund-application"
+   ],
+   "rules": [
+    {
+     "field": "affiliated",
+     "pass": [
+      "yes"
+     ],
+     "warn": [],
+     "fail": [
+      "no"
+     ],
+     "blank": "warn",
+     "msg": {
+      "fail": "UCSF principal investigators only"
+     }
+    },
+    {
+     "field": "leadRole",
+     "pass": [
+      "faculty"
+     ],
+     "warn": [
+      "postdoc",
+      "phd_student",
+      "staff"
+     ],
+     "fail": [
+      "external"
+     ],
+     "blank": "warn",
+     "msg": {
+      "pass": "UCSF faculty PI (any series)"
+     }
+    },
+    {
+     "field": "technologyType",
+     "pass": [
+      "therapeutic",
+      "device",
+      "diagnostic",
+      "digital_health",
+      "life_tools"
+     ],
+     "warn": [],
+     "fail": [],
+     "blank": "warn",
+     "msg": {},
+     "other": "fail"
+    }
+   ],
+   "notes": [
+    {
+     "t": "info",
+     "x": "Each funded project is expected to produce an invention disclosure",
+     "downgrade": false
+    }
+   ],
+   "baseStatus": "eligible",
+   "lastVerified": "2026-12-17",
+   "hideInPreCo": false
+  },
+  {
+   "id": "ucsf_invent",
+   "title": "UCSF InVent Fund",
+   "org": "UCSF Innovation Ventures",
+   "cat": "University",
+   "scope": "ucsf-catalyst",
+   "internal": true,
+   "sectors": [
+    "dh",
+    "neuro",
+    "bio"
+   ],
+   "amount": "Typically $100K\u2013$500K",
+   "deadline": "Not accepting applications now; RFPs announced when open",
+   "status": "closed-watch",
+   "applyUrl": "https://innovation.ucsf.edu/services/innovation-ventures-fund/invent-fund-application",
+   "sources": [
+    "https://innovation.ucsf.edu/services/innovation-ventures-fund/invent-fund-application"
+   ],
+   "rules": [
+    {
+     "field": "affiliated",
+     "pass": [
+      "yes"
+     ],
+     "warn": [],
+     "fail": [
+      "no"
+     ],
+     "blank": "warn",
+     "msg": {}
+    },
+    {
+     "field": "licensing",
+     "pass": [
+      "unlicensed"
+     ],
+     "warn": [],
+     "fail": [
+      "lt12",
+      "gt12"
+     ],
+     "blank": "warn",
+     "msg": {
+      "pass": "Not yet licensed",
+      "fail": "Licensed (or in active licensing talks) technologies are not eligible"
+     }
+    }
+   ],
+   "notes": [],
+   "baseStatus": "eligible",
+   "lastVerified": "2026-12-17",
+   "hideInPreCo": false
+  },
+  {
+   "id": "ucsf_weill",
+   "title": "UCSF Weill Awards / Weill Institute\u2013Catalyst Awards",
+   "org": "UCSF Weill Institute for Neurosciences",
+   "cat": "University",
+   "scope": "ucsf-catalyst",
+   "internal": true,
+   "sectors": [
+    "neuro"
+   ],
+   "amount": "Seed awards (historically ~$100K)",
+   "deadline": "Annual",
+   "status": "cycle",
+   "applyUrl": "https://weill.ucsf.edu/weill-awards",
+   "sources": [
+    "https://weill.ucsf.edu/weill-awards"
+   ],
+   "rules": [
+    {
+     "field": "affiliated",
+     "pass": [
+      "yes"
+     ],
+     "warn": [],
+     "fail": [
+      "no"
+     ],
+     "blank": "warn",
+     "msg": {}
+    },
+    {
+     "field": "diseaseArea",
+     "pass": [
+      "neuro_degen",
+      "neuro_other",
+      "ms",
+      "pain_addiction"
+     ],
+     "warn": [],
+     "fail": [],
+     "blank": "warn",
+     "msg": {
+      "pass": "Neurological / psychiatric focus",
+      "fail": "Neuroscience projects only"
+     },
+     "other": "fail"
+    }
+   ],
+   "notes": [],
+   "baseStatus": "eligible",
+   "lastVerified": "2026-12-17",
+   "hideInPreCo": false
+  }
+ ]
+}

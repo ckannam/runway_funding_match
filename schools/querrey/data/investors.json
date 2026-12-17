@@ -1,0 +1,857 @@
+[
+  {
+    "id": "2flo-ventures",
+    "name": "2Flo Ventures",
+    "location": "",
+    "stages": [
+      "seed"
+    ],
+    "check": null,
+    "primary": [
+      "bio"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Temprian Oncology.",
+    "profileVerified": false,
+    "profileSources": [
+      "https://au.finance.yahoo.com/news/2flo-ventures-announces-addition-renowned-021500772.html"
+    ],
+    "portfolio": [
+      {
+        "company": "Temprian Oncology",
+        "domains": [
+          "bio"
+        ],
+        "stage": "seed",
+        "source": "https://au.finance.yahoo.com/news/2flo-ventures-announces-addition-renowned-021500772.html",
+        "homeDeal": {
+          "program": "Querrey InQbation Lab",
+          "round": "Seed",
+          "year": 2024
+        }
+      }
+    ]
+  },
+  {
+    "id": "abbvie-ventures",
+    "name": "AbbVie Ventures",
+    "location": "North Chicago, IL",
+    "stages": [
+      "seed"
+    ],
+    "check": null,
+    "primary": [
+      "bio"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed SNC Therapeutics.",
+    "profileVerified": false,
+    "profileSources": [
+      "https://abbvie.com/content/dam/abbvie-com2/pdfs/ventures-brochure.pdf"
+    ],
+    "portfolio": [
+      {
+        "company": "SNC Therapeutics",
+        "domains": [
+          "bio"
+        ],
+        "stage": "seed",
+        "source": "https://abbvie.com/content/dam/abbvie-com2/pdfs/ventures-brochure.pdf",
+        "homeDeal": {
+          "program": "Querrey InQbation Lab",
+          "round": "Seed",
+          "year": 2023
+        }
+      }
+    ]
+  },
+  {
+    "id": "alleycorp",
+    "name": "AlleyCorp",
+    "location": "New York, NY",
+    "stages": [
+      "seed"
+    ],
+    "check": null,
+    "primary": [
+      "bio"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Syenex.",
+    "profileVerified": false,
+    "profileSources": [
+      "https://jobs.alleycorp.com/companies/syenex/jobs/38952816-share-your-resume"
+    ],
+    "portfolio": [
+      {
+        "company": "Syenex",
+        "domains": [
+          "bio"
+        ],
+        "stage": "seed",
+        "source": "https://jobs.alleycorp.com/companies/syenex/jobs/38952816-share-your-resume",
+        "homeDeal": {
+          "program": "Querrey InQbation Lab",
+          "round": "Seed $5M",
+          "year": 2022
+        }
+      }
+    ]
+  },
+  {
+    "id": "band-of-angels",
+    "name": "Band of Angels",
+    "location": "Menlo Park, CA",
+    "stages": [
+      "seed"
+    ],
+    "check": null,
+    "primary": [],
+    "secondary": [],
+    "anySector": true,
+    "tags": [],
+    "note": "Backed Rhaeos.",
+    "profileVerified": false,
+    "profileSources": [],
+    "portfolio": [
+      {
+        "company": "Rhaeos",
+        "domains": [
+          "dh",
+          "neuro"
+        ],
+        "stage": "seed",
+        "source": "https://medtechinnovator.org/?p=47079",
+        "homeDeal": {
+          "program": "Querrey InQbation Lab",
+          "round": "Seed $2.2M",
+          "year": 2021
+        }
+      }
+    ]
+  },
+  {
+    "id": "beta-lab",
+    "name": "Beta Lab",
+    "location": "",
+    "stages": [
+      "seed"
+    ],
+    "check": null,
+    "primary": [
+      "bio"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Flashpoint Therapeutics.",
+    "profileVerified": false,
+    "profileSources": [
+      "https://www.businesswire.com/news/home/20231026387274/en/Flashpoint-Therapeutics-Announces-10M-Seed-Financing-Led-by-Beta-Lab-to-Pioneer-Nanotechnology-Enabled-Medicines"
+    ],
+    "portfolio": [
+      {
+        "company": "Flashpoint Therapeutics",
+        "domains": [
+          "bio"
+        ],
+        "stage": "seed",
+        "source": "https://www.businesswire.com/news/home/20231026387274/en/Flashpoint-Therapeutics-Announces-10M-Seed-Financing-Led-by-Beta-Lab-to-Pioneer-Nanotechnology-Enabled-Medicines",
+        "homeDeal": {
+          "program": "Querrey InQbation Lab",
+          "round": "Seed $10M (lead)",
+          "year": 2023
+        }
+      }
+    ]
+  },
+  {
+    "id": "cedars-sinai-accelerator",
+    "name": "Cedars-Sinai Accelerator",
+    "location": "Los Angeles, CA",
+    "stages": [
+      "seed"
+    ],
+    "check": null,
+    "primary": [
+      "dh",
+      "neuro"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Rhaeos.",
+    "profileVerified": false,
+    "profileSources": [
+      "https://medtechinnovator.org/?p=47079"
+    ],
+    "portfolio": [
+      {
+        "company": "Rhaeos",
+        "domains": [
+          "dh",
+          "neuro"
+        ],
+        "stage": "seed",
+        "source": "https://medtechinnovator.org/?p=47079",
+        "homeDeal": {
+          "program": "Querrey InQbation Lab",
+          "round": "Seed $2.2M",
+          "year": 2021
+        }
+      }
+    ]
+  },
+  {
+    "id": "clean-energy-ventures",
+    "name": "Clean Energy Ventures",
+    "location": "Boston, MA",
+    "stages": [
+      "seed"
+    ],
+    "check": null,
+    "primary": [
+      "energy"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Volexion.",
+    "profileVerified": false,
+    "profileSources": [
+      "https://cleanenergyventures.com/news/volexion-secures-2-million-in-seed-funding-to-scale-battery-cathode-technology"
+    ],
+    "portfolio": [
+      {
+        "company": "Volexion",
+        "domains": [
+          "energy"
+        ],
+        "stage": "seed",
+        "source": "https://cleanenergyventures.com/news/volexion-secures-2-million-in-seed-funding-to-scale-battery-cathode-technology",
+        "homeDeal": {
+          "program": "Querrey InQbation Lab",
+          "round": "Seed $2.2M (co-lead)",
+          "year": 2021
+        }
+      }
+    ]
+  },
+  {
+    "id": "creative-ventures",
+    "name": "Creative Ventures",
+    "location": "San Francisco Bay Area, CA",
+    "stages": [
+      "seed"
+    ],
+    "check": null,
+    "primary": [
+      "dh",
+      "neuro"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Rhaeos.",
+    "profileVerified": false,
+    "profileSources": [
+      "https://medtechinnovator.org/?p=47079"
+    ],
+    "portfolio": [
+      {
+        "company": "Rhaeos",
+        "domains": [
+          "dh",
+          "neuro"
+        ],
+        "stage": "seed",
+        "source": "https://medtechinnovator.org/?p=47079",
+        "homeDeal": {
+          "program": "Querrey InQbation Lab",
+          "round": "Seed $2.2M + Series A",
+          "year": 2021
+        }
+      }
+    ]
+  },
+  {
+    "id": "cs-venture-opportunities-fund",
+    "name": "CS Venture Opportunities Fund",
+    "location": "",
+    "stages": [
+      "seed"
+    ],
+    "check": null,
+    "primary": [
+      "bio"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Flashpoint Therapeutics.",
+    "profileVerified": false,
+    "profileSources": [
+      "https://finsmes.com/2023/10/flashpoint-therapeutics-raises-10m-in-seed-funding.html"
+    ],
+    "portfolio": [
+      {
+        "company": "Flashpoint Therapeutics",
+        "domains": [
+          "bio"
+        ],
+        "stage": "seed",
+        "source": "https://finsmes.com/2023/10/flashpoint-therapeutics-raises-10m-in-seed-funding.html",
+        "homeDeal": {
+          "program": "Querrey InQbation Lab",
+          "round": "Seed $10M",
+          "year": 2023
+        }
+      }
+    ]
+  },
+  {
+    "id": "e8-angels",
+    "name": "E8 Angels",
+    "location": "Seattle, WA",
+    "stages": [
+      "seed"
+    ],
+    "check": null,
+    "primary": [
+      "energy"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Volexion.",
+    "profileVerified": false,
+    "profileSources": [
+      "https://www.e8angels.com/portfolio/volexion"
+    ],
+    "portfolio": [
+      {
+        "company": "Volexion",
+        "domains": [
+          "energy"
+        ],
+        "stage": "seed",
+        "source": "https://www.e8angels.com/portfolio/volexion",
+        "homeDeal": {
+          "program": "Querrey InQbation Lab",
+          "round": "Seed",
+          "year": 2023
+        }
+      }
+    ]
+  },
+  {
+    "id": "earth-foundry",
+    "name": "Earth Foundry",
+    "location": "Chicago, IL",
+    "stages": [
+      "seed"
+    ],
+    "check": null,
+    "primary": [
+      "energy"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Volexion.",
+    "profileVerified": false,
+    "profileSources": [
+      "https://cleanenergyventures.com/news/volexion-secures-2-million-in-seed-funding-to-scale-battery-cathode-technology"
+    ],
+    "portfolio": [
+      {
+        "company": "Volexion",
+        "domains": [
+          "energy"
+        ],
+        "stage": "seed",
+        "source": "https://cleanenergyventures.com/news/volexion-secures-2-million-in-seed-funding-to-scale-battery-cathode-technology",
+        "homeDeal": {
+          "program": "Querrey InQbation Lab",
+          "round": "Seed $2.2M (co-lead)",
+          "year": 2021
+        }
+      }
+    ]
+  },
+  {
+    "id": "good-growth-capital",
+    "name": "Good Growth Capital",
+    "location": "Charleston, SC",
+    "stages": [
+      "seed"
+    ],
+    "check": null,
+    "primary": [
+      "energy"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Coral Innovations.",
+    "profileVerified": false,
+    "profileSources": [
+      "https://www.cbinsights.com/company/mfns/financials"
+    ],
+    "portfolio": [
+      {
+        "company": "Coral Innovations",
+        "domains": [
+          "energy"
+        ],
+        "stage": "seed",
+        "source": "https://www.cbinsights.com/company/mfns/financials",
+        "homeDeal": {
+          "program": "Querrey InQbation Lab",
+          "round": "Seed (lead) + 2025 follow-on",
+          "year": 2023
+        }
+      }
+    ]
+  },
+  {
+    "id": "ia-ventures",
+    "name": "IA Ventures",
+    "location": "New York, NY",
+    "stages": [
+      "seed"
+    ],
+    "check": null,
+    "primary": [
+      "bio"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Syenex.",
+    "profileVerified": false,
+    "profileSources": [
+      "https://jobs.alleycorp.com/companies/syenex/jobs/38952816-share-your-resume"
+    ],
+    "portfolio": [
+      {
+        "company": "Syenex",
+        "domains": [
+          "bio"
+        ],
+        "stage": "seed",
+        "source": "https://jobs.alleycorp.com/companies/syenex/jobs/38952816-share-your-resume",
+        "homeDeal": {
+          "program": "Querrey InQbation Lab",
+          "round": "Seed $5M",
+          "year": 2022
+        }
+      }
+    ]
+  },
+  {
+    "id": "kdt-ventures",
+    "name": "KdT Ventures",
+    "location": "Austin, TX",
+    "stages": [
+      "seed"
+    ],
+    "check": null,
+    "primary": [
+      "bio"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Syenex.",
+    "profileVerified": false,
+    "profileSources": [
+      "https://www.invo.northwestern.edu/about/events/syn-bio-2.0-program-2022-small2.pdf"
+    ],
+    "portfolio": [
+      {
+        "company": "Syenex",
+        "domains": [
+          "bio"
+        ],
+        "stage": "seed",
+        "source": "https://www.invo.northwestern.edu/about/events/syn-bio-2.0-program-2022-small2.pdf",
+        "homeDeal": {
+          "program": "Querrey InQbation Lab",
+          "round": "Seed $5M",
+          "year": 2022
+        }
+      }
+    ]
+  },
+  {
+    "id": "kyto-technology-and-life-science",
+    "name": "Kyto Technology & Life Science",
+    "location": "",
+    "stages": [
+      "seed"
+    ],
+    "check": null,
+    "primary": [
+      "dh",
+      "neuro"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Rhaeos.",
+    "profileVerified": false,
+    "profileSources": [
+      "https://medtechinnovator.org/?p=47079"
+    ],
+    "portfolio": [
+      {
+        "company": "Rhaeos",
+        "domains": [
+          "dh",
+          "neuro"
+        ],
+        "stage": "seed",
+        "source": "https://medtechinnovator.org/?p=47079",
+        "homeDeal": {
+          "program": "Querrey InQbation Lab",
+          "round": "Seed $2.2M",
+          "year": 2021
+        }
+      }
+    ]
+  },
+  {
+    "id": "lateral-capital",
+    "name": "Lateral Capital",
+    "location": "",
+    "stages": [
+      "seed"
+    ],
+    "check": null,
+    "primary": [
+      "dh",
+      "neuro"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Rhaeos.",
+    "profileVerified": false,
+    "profileSources": [
+      "https://medtechinnovator.org/?p=47079"
+    ],
+    "portfolio": [
+      {
+        "company": "Rhaeos",
+        "domains": [
+          "dh",
+          "neuro"
+        ],
+        "stage": "seed",
+        "source": "https://medtechinnovator.org/?p=47079",
+        "homeDeal": {
+          "program": "Querrey InQbation Lab",
+          "round": "Seed $2.2M + Series A",
+          "year": 2021
+        }
+      }
+    ]
+  },
+  {
+    "id": "material-impact",
+    "name": "Material Impact",
+    "location": "Boston, MA",
+    "stages": [
+      "seed"
+    ],
+    "check": null,
+    "primary": [
+      "ai",
+      "energy"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Mattiq.",
+    "profileVerified": false,
+    "profileSources": [
+      "https://www.businesswire.com/news/home/20230207005510/en/Mattiq-Launches-With-Revolutionary-Approach-to-Developing-Sustainable-Materials"
+    ],
+    "portfolio": [
+      {
+        "company": "Mattiq",
+        "domains": [
+          "energy",
+          "ai"
+        ],
+        "stage": "seed",
+        "source": "https://www.businesswire.com/news/home/20230207005510/en/Mattiq-Launches-With-Revolutionary-Approach-to-Developing-Sustainable-Materials",
+        "homeDeal": {
+          "program": "Querrey InQbation Lab",
+          "round": "Seed $15M (lead)",
+          "year": 2023
+        }
+      }
+    ]
+  },
+  {
+    "id": "n-xt-fund",
+    "name": "N.XT Fund",
+    "location": "Evanston, IL",
+    "stages": [
+      "pre-seed",
+      "seed"
+    ],
+    "check": null,
+    "primary": [],
+    "secondary": [],
+    "anySector": true,
+    "tags": [],
+    "note": "Backed Syenex.",
+    "profileVerified": false,
+    "profileSources": [
+      "https://nxt.northwestern.edu/n.xt-portfolio"
+    ],
+    "portfolio": [
+      {
+        "company": "Syenex",
+        "domains": [
+          "bio"
+        ],
+        "stage": "pre-seed",
+        "source": "https://nxt.northwestern.edu/n.xt-portfolio",
+        "homeDeal": {
+          "program": "Querrey InQbation Lab",
+          "round": "N.XT award",
+          "year": 2022
+        }
+      },
+      {
+        "company": "Opera Bioscience",
+        "domains": [
+          "bio"
+        ],
+        "stage": "pre-seed",
+        "source": "https://nxt.northwestern.edu/n.xt-portfolio",
+        "homeDeal": {
+          "program": "Querrey InQbation Lab",
+          "round": "N.XT award",
+          "year": 2022
+        }
+      },
+      {
+        "company": "Coral Innovations",
+        "domains": [
+          "energy"
+        ],
+        "stage": "seed",
+        "source": "https://nxt.northwestern.edu/n.xt-portfolio",
+        "homeDeal": {
+          "program": "Querrey InQbation Lab",
+          "round": "N.XT award",
+          "year": 2023
+        }
+      },
+      {
+        "company": "PreDx",
+        "domains": [
+          "dh",
+          "bio"
+        ],
+        "stage": "pre-seed",
+        "source": "https://nxt.northwestern.edu/n.xt-portfolio",
+        "homeDeal": {
+          "program": "Querrey InQbation Lab",
+          "round": "N.XT award",
+          "year": 2024
+        }
+      },
+      {
+        "company": "NylaNova",
+        "domains": [
+          "energy"
+        ],
+        "stage": "pre-seed",
+        "source": "https://nxt.northwestern.edu/n.xt-portfolio",
+        "homeDeal": {
+          "program": "Querrey InQbation Lab",
+          "round": "N.XT award",
+          "year": 2025
+        }
+      },
+      {
+        "company": "Amino Cosmetic Peptides",
+        "domains": [
+          "bio",
+          "consumer"
+        ],
+        "stage": "pre-seed",
+        "source": "https://inqbationlab.northwestern.edu/news-events/news/2026-08-28_nxt-funding.html",
+        "homeDeal": {
+          "program": "Querrey InQbation Lab",
+          "round": "N.XT award",
+          "year": 2026
+        }
+      },
+      {
+        "company": "GoEco (fka Chang Robotics)",
+        "domains": [
+          "energy",
+          "ag"
+        ],
+        "stage": "pre-seed",
+        "source": "https://inqbationlab.northwestern.edu/news-events/news/2026-08-28_nxt-funding.html",
+        "homeDeal": {
+          "program": "Querrey InQbation Lab",
+          "round": "N.XT award",
+          "year": 2026
+        }
+      },
+      {
+        "company": "Rhaeos",
+        "domains": [
+          "dh",
+          "neuro"
+        ],
+        "stage": "seed",
+        "source": "https://vcnewsdaily.com/Rhaeos/venture-funding.php",
+        "homeDeal": {
+          "program": "Querrey InQbation Lab",
+          "round": "Seed",
+          "year": 2021
+        }
+      },
+      {
+        "company": "Volexion",
+        "domains": [
+          "energy"
+        ],
+        "stage": "pre-seed",
+        "source": "https://nxt.northwestern.edu/n.xt-portfolio",
+        "homeDeal": {
+          "program": "Querrey InQbation Lab",
+          "round": "N.XT award",
+          "year": 2017
+        }
+      }
+    ]
+  },
+  {
+    "id": "portal-innovations",
+    "name": "Portal Innovations",
+    "location": "Chicago, IL",
+    "stages": [
+      "seed"
+    ],
+    "check": null,
+    "primary": [
+      "dh",
+      "neuro"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Rhaeos.",
+    "profileVerified": false,
+    "profileSources": [
+      "https://medtechinnovator.org/?p=47079"
+    ],
+    "portfolio": [
+      {
+        "company": "Rhaeos",
+        "domains": [
+          "dh",
+          "neuro"
+        ],
+        "stage": "seed",
+        "source": "https://medtechinnovator.org/?p=47079",
+        "homeDeal": {
+          "program": "Querrey InQbation Lab",
+          "round": "Seed $2.2M",
+          "year": 2021
+        }
+      }
+    ]
+  },
+  {
+    "id": "steele-foundation-for-hope",
+    "name": "Steele Foundation for Hope",
+    "location": "",
+    "stages": [
+      "A"
+    ],
+    "check": null,
+    "primary": [
+      "dh",
+      "neuro"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Rhaeos.",
+    "profileVerified": false,
+    "profileSources": [
+      "https://medtechinnovator.org/?p=56140"
+    ],
+    "portfolio": [
+      {
+        "company": "Rhaeos",
+        "domains": [
+          "dh",
+          "neuro"
+        ],
+        "stage": "A",
+        "source": "https://medtechinnovator.org/?p=56140",
+        "homeDeal": {
+          "program": "Querrey InQbation Lab",
+          "round": "Series A $10.5M (lead)",
+          "year": 2023
+        }
+      }
+    ]
+  },
+  {
+    "id": "university-of-michigan-social-venture-fund",
+    "name": "University of Michigan Social Venture Fund",
+    "location": "",
+    "stages": [
+      "seed"
+    ],
+    "check": null,
+    "primary": [
+      "dh",
+      "neuro"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Rhaeos.",
+    "profileVerified": false,
+    "profileSources": [
+      "https://medtechinnovator.org/?p=47079"
+    ],
+    "portfolio": [
+      {
+        "company": "Rhaeos",
+        "domains": [
+          "dh",
+          "neuro"
+        ],
+        "stage": "seed",
+        "source": "https://medtechinnovator.org/?p=47079",
+        "homeDeal": {
+          "program": "Querrey InQbation Lab",
+          "round": "Seed $2.2M",
+          "year": 2021
+        }
+      }
+    ]
+  }
+]

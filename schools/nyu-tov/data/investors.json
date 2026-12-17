@@ -1,0 +1,999 @@
+[
+  {
+    "id": "aix-ventures",
+    "name": "AIX Ventures",
+    "location": "San Francisco, CA",
+    "stages": [
+      "A"
+    ],
+    "check": null,
+    "primary": [
+      "ai",
+      "dh"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Ataraxis.",
+    "profileVerified": false,
+    "profileSources": [
+      "https://www.businesswire.com/news/home/20250304213795/en"
+    ],
+    "portfolio": [
+      {
+        "company": "Ataraxis",
+        "domains": [
+          "dh",
+          "ai"
+        ],
+        "stage": "A",
+        "source": "https://www.businesswire.com/news/home/20250304213795/en",
+        "homeDeal": {
+          "program": "NYU TOV portfolio",
+          "round": "Series A $20.4M (lead)",
+          "year": 2025
+        }
+      }
+    ]
+  },
+  {
+    "id": "alive-healthtech-growth-fund",
+    "name": "Alive HealthTech Growth Fund",
+    "location": "",
+    "stages": [
+      "B"
+    ],
+    "check": null,
+    "primary": [
+      "ai",
+      "dh"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed UltraSight.",
+    "profileVerified": false,
+    "profileSources": [
+      "https://hitconsultant.net/?p=98032"
+    ],
+    "portfolio": [
+      {
+        "company": "UltraSight",
+        "domains": [
+          "dh",
+          "ai"
+        ],
+        "stage": "B",
+        "source": "https://hitconsultant.net/?p=98032",
+        "homeDeal": {
+          "program": "NYU-backed (Weizmann spinout; NYU is an investor)",
+          "round": "Series B2 $24M (lead)",
+          "year": 2026
+        }
+      }
+    ]
+  },
+  {
+    "id": "alumni-ventures",
+    "name": "Alumni Ventures",
+    "location": "Manchester, NH",
+    "stages": [
+      "B"
+    ],
+    "check": null,
+    "primary": [],
+    "secondary": [],
+    "anySector": true,
+    "tags": [],
+    "note": "Backed Precision Neuroscience.",
+    "profileVerified": false,
+    "profileSources": [
+      "https://www.mobihealthnews.com/news/brain-computer-interface-company-precision-neuroscience-scores-41m-and-more-digital-health"
+    ],
+    "portfolio": [
+      {
+        "company": "Precision Neuroscience",
+        "domains": [
+          "neuro",
+          "dh"
+        ],
+        "stage": "B",
+        "source": "https://www.mobihealthnews.com/news/brain-computer-interface-company-precision-neuroscience-scores-41m-and-more-digital-health",
+        "homeDeal": {
+          "program": "NYU TOV portfolio",
+          "round": "Series B $41M",
+          "year": 2023
+        }
+      }
+    ]
+  },
+  {
+    "id": "apeiron-investment-group",
+    "name": "Apeiron Investment Group",
+    "location": "",
+    "stages": [
+      "A"
+    ],
+    "check": null,
+    "primary": [
+      "bio",
+      "neuro"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Alto Neuroscience.",
+    "profileVerified": false,
+    "profileSources": [
+      "https://www.biocentury.com/article/640253"
+    ],
+    "portfolio": [
+      {
+        "company": "Alto Neuroscience",
+        "domains": [
+          "neuro",
+          "bio"
+        ],
+        "stage": "A",
+        "source": "https://www.biocentury.com/article/640253",
+        "homeDeal": {
+          "program": "NYU TOV portfolio (Stanford spinout; NYU-licensed work, PI Charles Marmar)",
+          "round": "Series A (lead)",
+          "year": 2021
+        }
+      }
+    ]
+  },
+  {
+    "id": "apple-tree-partners",
+    "name": "Apple Tree Partners",
+    "location": "New York, NY",
+    "stages": [
+      "A"
+    ],
+    "check": null,
+    "primary": [
+      "bio"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Aethon Therapeutics.",
+    "profileVerified": false,
+    "profileSources": [
+      "https://www.biospace.com/atp-and-nyu-langone-health-launch-aethon-therapeutics-to-eradicate-drug-resistant-cancer-cells"
+    ],
+    "portfolio": [
+      {
+        "company": "Aethon Therapeutics",
+        "domains": [
+          "bio"
+        ],
+        "stage": "A",
+        "source": "https://www.biospace.com/atp-and-nyu-langone-health-launch-aethon-therapeutics-to-eradicate-drug-resistant-cancer-cells",
+        "homeDeal": {
+          "program": "NYU TOV portfolio",
+          "round": "Series A $30M ($25M)",
+          "year": 2023
+        }
+      }
+    ]
+  },
+  {
+    "id": "b-capital-group",
+    "name": "B Capital Group",
+    "location": "Los Angeles, CA",
+    "stages": [
+      "A"
+    ],
+    "check": null,
+    "primary": [
+      "dh",
+      "neuro"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Precision Neuroscience.",
+    "profileVerified": false,
+    "profileSources": [
+      "https://prnewswire.com/news-releases/precision-neuroscience-raises-12m-to-develop-next-generation-brain-computer-interface-technology-301298952.html"
+    ],
+    "portfolio": [
+      {
+        "company": "Precision Neuroscience",
+        "domains": [
+          "neuro",
+          "dh"
+        ],
+        "stage": "A",
+        "source": "https://prnewswire.com/news-releases/precision-neuroscience-raises-12m-to-develop-next-generation-brain-computer-interface-technology-301298952.html",
+        "homeDeal": {
+          "program": "NYU TOV portfolio",
+          "round": "Series A $12M (co-lead) + B",
+          "year": 2021
+        }
+      }
+    ]
+  },
+  {
+    "id": "bertelsmann-investments",
+    "name": "Bertelsmann Investments",
+    "location": "New York, NY",
+    "stages": [
+      "A"
+    ],
+    "check": null,
+    "primary": [
+      "ai",
+      "dh"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Ataraxis.",
+    "profileVerified": false,
+    "profileSources": [
+      "https://www.businesswire.com/news/home/20250304213795/en"
+    ],
+    "portfolio": [
+      {
+        "company": "Ataraxis",
+        "domains": [
+          "dh",
+          "ai"
+        ],
+        "stage": "A",
+        "source": "https://www.businesswire.com/news/home/20250304213795/en",
+        "homeDeal": {
+          "program": "NYU TOV portfolio",
+          "round": "Series A $20.4M",
+          "year": 2025
+        }
+      }
+    ]
+  },
+  {
+    "id": "boxer-capital",
+    "name": "Boxer Capital",
+    "location": "San Diego, CA",
+    "stages": [
+      "B"
+    ],
+    "check": null,
+    "primary": [
+      "bio"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Ajax Therapeutics.",
+    "profileVerified": false,
+    "profileSources": [
+      "https://www.businesswire.com/news/home/20210601005159/en"
+    ],
+    "portfolio": [
+      {
+        "company": "Ajax Therapeutics",
+        "domains": [
+          "bio"
+        ],
+        "stage": "B",
+        "source": "https://www.businesswire.com/news/home/20210601005159/en",
+        "homeDeal": {
+          "program": "NYU TOV portfolio",
+          "round": "$40M round",
+          "year": 2021
+        }
+      }
+    ]
+  },
+  {
+    "id": "breakout-ventures",
+    "name": "Breakout Ventures",
+    "location": "San Francisco, CA",
+    "stages": [
+      "seed"
+    ],
+    "check": null,
+    "primary": [
+      "ai",
+      "neuro"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed General Sense.",
+    "profileVerified": false,
+    "profileSources": [
+      "https://www.businesswire.com/news/home/20220630005091/en"
+    ],
+    "portfolio": [
+      {
+        "company": "General Sense (fka Canaery)",
+        "domains": [
+          "neuro",
+          "ai"
+        ],
+        "stage": "seed",
+        "source": "https://www.businesswire.com/news/home/20220630005091/en",
+        "homeDeal": {
+          "program": "NYU TOV portfolio",
+          "round": "Seed $4M (lead)",
+          "year": 2022
+        }
+      }
+    ]
+  },
+  {
+    "id": "dolby-family-ventures",
+    "name": "Dolby Family Ventures",
+    "location": "",
+    "stages": [
+      "seed"
+    ],
+    "check": null,
+    "primary": [
+      "ai",
+      "neuro"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed General Sense.",
+    "profileVerified": false,
+    "profileSources": [
+      "https://www.businesswire.com/news/home/20220630005091/en"
+    ],
+    "portfolio": [
+      {
+        "company": "General Sense (fka Canaery)",
+        "domains": [
+          "neuro",
+          "ai"
+        ],
+        "stage": "seed",
+        "source": "https://www.businesswire.com/news/home/20220630005091/en",
+        "homeDeal": {
+          "program": "NYU TOV portfolio",
+          "round": "Seed $4M",
+          "year": 2022
+        }
+      }
+    ]
+  },
+  {
+    "id": "draper-associates",
+    "name": "Draper Associates",
+    "location": "San Mateo, CA",
+    "stages": [
+      "B"
+    ],
+    "check": null,
+    "primary": [
+      "dh",
+      "neuro"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Precision Neuroscience.",
+    "profileVerified": false,
+    "profileSources": [
+      "https://www.mobihealthnews.com/news/brain-computer-interface-company-precision-neuroscience-scores-41m-and-more-digital-health"
+    ],
+    "portfolio": [
+      {
+        "company": "Precision Neuroscience",
+        "domains": [
+          "neuro",
+          "dh"
+        ],
+        "stage": "B",
+        "source": "https://www.mobihealthnews.com/news/brain-computer-interface-company-precision-neuroscience-scores-41m-and-more-digital-health",
+        "homeDeal": {
+          "program": "NYU TOV portfolio",
+          "round": "Series B $41M",
+          "year": 2023
+        }
+      }
+    ]
+  },
+  {
+    "id": "ecor1-capital",
+    "name": "EcoR1 Capital",
+    "location": "San Francisco, CA",
+    "stages": [
+      "B"
+    ],
+    "check": null,
+    "primary": [
+      "bio"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Ajax Therapeutics.",
+    "profileVerified": false,
+    "profileSources": [
+      "https://www.businesswire.com/news/home/20210601005159/en"
+    ],
+    "portfolio": [
+      {
+        "company": "Ajax Therapeutics",
+        "domains": [
+          "bio"
+        ],
+        "stage": "B",
+        "source": "https://www.businesswire.com/news/home/20210601005159/en",
+        "homeDeal": {
+          "program": "NYU TOV portfolio",
+          "round": "$40M round (lead)",
+          "year": 2021
+        }
+      }
+    ]
+  },
+  {
+    "id": "floating-point",
+    "name": "Floating Point",
+    "location": "San Francisco, CA",
+    "stages": [
+      "A"
+    ],
+    "check": null,
+    "primary": [
+      "ai",
+      "dh"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Ataraxis.",
+    "profileVerified": false,
+    "profileSources": [
+      "https://www.businesswire.com/news/home/20250304213795/en"
+    ],
+    "portfolio": [
+      {
+        "company": "Ataraxis",
+        "domains": [
+          "dh",
+          "ai"
+        ],
+        "stage": "A",
+        "source": "https://www.businesswire.com/news/home/20250304213795/en",
+        "homeDeal": {
+          "program": "NYU TOV portfolio",
+          "round": "Series A $20.4M",
+          "year": 2025
+        }
+      }
+    ]
+  },
+  {
+    "id": "forepont-capital-partners",
+    "name": "Forepont Capital Partners",
+    "location": "",
+    "stages": [
+      "B"
+    ],
+    "check": null,
+    "primary": [
+      "dh",
+      "neuro"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Precision Neuroscience.",
+    "profileVerified": false,
+    "profileSources": [
+      "https://www.mobihealthnews.com/news/brain-computer-interface-company-precision-neuroscience-scores-41m-and-more-digital-health"
+    ],
+    "portfolio": [
+      {
+        "company": "Precision Neuroscience",
+        "domains": [
+          "neuro",
+          "dh"
+        ],
+        "stage": "B",
+        "source": "https://www.mobihealthnews.com/news/brain-computer-interface-company-precision-neuroscience-scores-41m-and-more-digital-health",
+        "homeDeal": {
+          "program": "NYU TOV portfolio",
+          "round": "Series B $41M (lead)",
+          "year": 2023
+        }
+      }
+    ]
+  },
+  {
+    "id": "founders-fund",
+    "name": "Founders Fund",
+    "location": "San Francisco, CA",
+    "stages": [
+      "A"
+    ],
+    "check": null,
+    "primary": [
+      "ai",
+      "dh"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Ataraxis.",
+    "profileVerified": false,
+    "profileSources": [
+      "https://www.businesswire.com/news/home/20250304213795/en"
+    ],
+    "portfolio": [
+      {
+        "company": "Ataraxis",
+        "domains": [
+          "dh",
+          "ai"
+        ],
+        "stage": "A",
+        "source": "https://www.businesswire.com/news/home/20250304213795/en",
+        "homeDeal": {
+          "program": "NYU TOV portfolio",
+          "round": "Series A $20.4M",
+          "year": 2025
+        }
+      }
+    ]
+  },
+  {
+    "id": "giant-ventures",
+    "name": "Giant Ventures",
+    "location": "London, UK",
+    "stages": [
+      "seed"
+    ],
+    "check": null,
+    "primary": [
+      "ai",
+      "dh"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Ataraxis.",
+    "profileVerified": false,
+    "profileSources": [
+      "https://www.businesswire.com/news/home/20250304213795/en"
+    ],
+    "portfolio": [
+      {
+        "company": "Ataraxis",
+        "domains": [
+          "dh",
+          "ai"
+        ],
+        "stage": "seed",
+        "source": "https://www.businesswire.com/news/home/20250304213795/en",
+        "homeDeal": {
+          "program": "NYU TOV portfolio",
+          "round": "Seed $4M + Series A",
+          "year": 2023
+        }
+      }
+    ]
+  },
+  {
+    "id": "haventure",
+    "name": "Haventure",
+    "location": "",
+    "stages": [
+      "seed"
+    ],
+    "check": null,
+    "primary": [
+      "dh",
+      "robot"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Caira Surgical.",
+    "profileVerified": false,
+    "profileSources": [
+      "https://www.finsmes.com/?p=215222"
+    ],
+    "portfolio": [
+      {
+        "company": "Caira Surgical",
+        "domains": [
+          "robot",
+          "dh"
+        ],
+        "stage": "seed",
+        "source": "https://www.finsmes.com/?p=215222",
+        "homeDeal": {
+          "program": "NYU TOV portfolio",
+          "round": "Seed $5M",
+          "year": 2022
+        }
+      }
+    ]
+  },
+  {
+    "id": "inning-one-ventures",
+    "name": "Inning One Ventures",
+    "location": "",
+    "stages": [
+      "B"
+    ],
+    "check": null,
+    "primary": [
+      "bio"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Ajax Therapeutics.",
+    "profileVerified": false,
+    "profileSources": [
+      "https://www.businesswire.com/news/home/20210601005159/en"
+    ],
+    "portfolio": [
+      {
+        "company": "Ajax Therapeutics",
+        "domains": [
+          "bio"
+        ],
+        "stage": "B",
+        "source": "https://www.businesswire.com/news/home/20210601005159/en",
+        "homeDeal": {
+          "program": "NYU TOV portfolio",
+          "round": "$40M round (co-founding investor)",
+          "year": 2021
+        }
+      }
+    ]
+  },
+  {
+    "id": "kdt-ventures",
+    "name": "KdT Ventures",
+    "location": "Austin, TX",
+    "stages": [
+      "seed"
+    ],
+    "check": null,
+    "primary": [
+      "bio"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed General Sense.",
+    "profileVerified": false,
+    "profileSources": [
+      "https://www.invo.northwestern.edu/about/events/syn-bio-2.0-program-2022-small2.pdf"
+    ],
+    "portfolio": [
+      {
+        "company": "General Sense (fka Canaery)",
+        "domains": [
+          "neuro",
+          "ai"
+        ],
+        "stage": "seed",
+        "source": "https://www.businesswire.com/news/home/20220630005091/en",
+        "homeDeal": {
+          "program": "NYU TOV portfolio",
+          "round": "Seed $4M",
+          "year": 2022
+        }
+      }
+    ]
+  },
+  {
+    "id": "mayo-clinic-ventures",
+    "name": "Mayo Clinic Ventures",
+    "location": "Rochester, MN",
+    "stages": [
+      "B"
+    ],
+    "check": null,
+    "primary": [
+      "ai",
+      "dh"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed UltraSight.",
+    "profileVerified": false,
+    "profileSources": [
+      "https://hitconsultant.net/?p=98032"
+    ],
+    "portfolio": [
+      {
+        "company": "UltraSight",
+        "domains": [
+          "dh",
+          "ai"
+        ],
+        "stage": "B",
+        "source": "https://hitconsultant.net/?p=98032",
+        "homeDeal": {
+          "program": "NYU-backed (Weizmann spinout; NYU is an investor)",
+          "round": "Series B2 $24M",
+          "year": 2026
+        }
+      }
+    ]
+  },
+  {
+    "id": "mountain-state-capital",
+    "name": "Mountain State Capital",
+    "location": "Morgantown, WV",
+    "stages": [
+      "seed"
+    ],
+    "check": null,
+    "primary": [
+      "dh",
+      "robot"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Caira Surgical.",
+    "profileVerified": false,
+    "profileSources": [
+      "https://www.finsmes.com/?p=215222"
+    ],
+    "portfolio": [
+      {
+        "company": "Caira Surgical",
+        "domains": [
+          "robot",
+          "dh"
+        ],
+        "stage": "seed",
+        "source": "https://www.finsmes.com/?p=215222",
+        "homeDeal": {
+          "program": "NYU TOV portfolio",
+          "round": "Seed $5M",
+          "year": 2022
+        }
+      }
+    ]
+  },
+  {
+    "id": "obvious-ventures",
+    "name": "Obvious Ventures",
+    "location": "San Francisco, CA",
+    "stages": [
+      "seed"
+    ],
+    "check": null,
+    "primary": [
+      "ai",
+      "dh"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Ataraxis.",
+    "profileVerified": false,
+    "profileSources": [
+      "https://www.businesswire.com/news/home/20250304213795/en"
+    ],
+    "portfolio": [
+      {
+        "company": "Ataraxis",
+        "domains": [
+          "dh",
+          "ai"
+        ],
+        "stage": "seed",
+        "source": "https://www.businesswire.com/news/home/20250304213795/en",
+        "homeDeal": {
+          "program": "NYU TOV portfolio",
+          "round": "Seed $4M + Series A",
+          "year": 2023
+        }
+      }
+    ]
+  },
+  {
+    "id": "re-mind-capital",
+    "name": "re.Mind Capital",
+    "location": "",
+    "stages": [
+      "B"
+    ],
+    "check": null,
+    "primary": [
+      "dh",
+      "neuro"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Precision Neuroscience.",
+    "profileVerified": false,
+    "profileSources": [
+      "https://www.mobihealthnews.com/news/brain-computer-interface-company-precision-neuroscience-scores-41m-and-more-digital-health"
+    ],
+    "portfolio": [
+      {
+        "company": "Precision Neuroscience",
+        "domains": [
+          "neuro",
+          "dh"
+        ],
+        "stage": "B",
+        "source": "https://www.mobihealthnews.com/news/brain-computer-interface-company-precision-neuroscience-scores-41m-and-more-digital-health",
+        "homeDeal": {
+          "program": "NYU TOV portfolio",
+          "round": "Series B $41M",
+          "year": 2023
+        }
+      }
+    ]
+  },
+  {
+    "id": "snowboat-bv",
+    "name": "Snowboat BV",
+    "location": "",
+    "stages": [
+      "seed"
+    ],
+    "check": null,
+    "primary": [
+      "dh",
+      "robot"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Caira Surgical.",
+    "profileVerified": false,
+    "profileSources": [
+      "https://www.finsmes.com/?p=215222"
+    ],
+    "portfolio": [
+      {
+        "company": "Caira Surgical",
+        "domains": [
+          "robot",
+          "dh"
+        ],
+        "stage": "seed",
+        "source": "https://www.finsmes.com/?p=215222",
+        "homeDeal": {
+          "program": "NYU TOV portfolio",
+          "round": "Seed $5M",
+          "year": 2022
+        }
+      }
+    ]
+  },
+  {
+    "id": "sosv",
+    "name": "SOSV (SOSV NY / HAX)",
+    "location": "New York & Newark",
+    "stages": [
+      "pre-seed",
+      "seed"
+    ],
+    "check": {
+      "min": 0.15,
+      "max": 0.5
+    },
+    "primary": [
+      "bio",
+      "robot"
+    ],
+    "secondary": [
+      "ag",
+      "energy",
+      "dh"
+    ],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed General Sense.",
+    "profileVerified": true,
+    "profileSources": [
+      "https://indiebio.co/we-are-sosv",
+      "https://sosv.com/iorganbio-emerges-from-stealth-with-2m-and-launches-the-1st-ai-powered-cell-manufacturing-platform/",
+      "https://indiebio.co/author/indiebio-team"
+    ],
+    "portfolio": [
+      {
+        "company": "General Sense (fka Canaery)",
+        "domains": [
+          "neuro",
+          "ai"
+        ],
+        "stage": "seed",
+        "source": "https://www.businesswire.com/news/home/20220630005091/en",
+        "homeDeal": {
+          "program": "NYU TOV portfolio",
+          "round": "IndieBio 2021 + Seed $4M",
+          "year": 2022
+        }
+      }
+    ]
+  },
+  {
+    "id": "steadview-capital",
+    "name": "Steadview Capital",
+    "location": "London, UK",
+    "stages": [
+      "A"
+    ],
+    "check": null,
+    "primary": [
+      "dh",
+      "neuro"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Precision Neuroscience.",
+    "profileVerified": false,
+    "profileSources": [
+      "https://prnewswire.com/news-releases/precision-neuroscience-raises-12m-to-develop-next-generation-brain-computer-interface-technology-301298952.html"
+    ],
+    "portfolio": [
+      {
+        "company": "Precision Neuroscience",
+        "domains": [
+          "neuro",
+          "dh"
+        ],
+        "stage": "A",
+        "source": "https://prnewswire.com/news-releases/precision-neuroscience-raises-12m-to-develop-next-generation-brain-computer-interface-technology-301298952.html",
+        "homeDeal": {
+          "program": "NYU TOV portfolio",
+          "round": "Series A $12M (co-lead)",
+          "year": 2021
+        }
+      }
+    ]
+  },
+  {
+    "id": "thiel-bio",
+    "name": "Thiel Bio",
+    "location": "San Francisco, CA",
+    "stages": [
+      "A"
+    ],
+    "check": null,
+    "primary": [
+      "ai",
+      "dh"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Ataraxis.",
+    "profileVerified": false,
+    "profileSources": [
+      "https://www.businesswire.com/news/home/20250304213795/en"
+    ],
+    "portfolio": [
+      {
+        "company": "Ataraxis",
+        "domains": [
+          "dh",
+          "ai"
+        ],
+        "stage": "A",
+        "source": "https://www.businesswire.com/news/home/20250304213795/en",
+        "homeDeal": {
+          "program": "NYU TOV portfolio",
+          "round": "Series A $20.4M",
+          "year": 2025
+        }
+      }
+    ]
+  }
+]

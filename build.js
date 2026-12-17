@@ -44,7 +44,22 @@ function validate(id, d, taxonomy) {
     if (!ids.has(sid)) errs.push(`overrides.pins: unknown startup ${sid}`);
     for (const v of list) if (!vids.has(v)) errs.push(`overrides.pins: unknown investor ${v}`);
   }
+  // Grant shape: a malformed grant breaks the screen at runtime, so fail the build instead.
+  const gids = new Set();
+  for (const g of (d.grants || [])) {
+    if (!g.id || !g.title) errs.push(`grant missing id/title: ${JSON.stringify(g).slice(0, 60)}`);
+    if (gids.has(g.id)) errs.push(`duplicate grant id ${g.id}`); gids.add(g.id);
+    if (!Array.isArray(g.rules)) errs.push(`grant ${g.id}: rules must be an array`);
+    else for (const r of g.rules) {
+      if (!r.field) errs.push(`grant ${g.id}: rule with no field`);
+      if (typeof r.msg !== 'object') errs.push(`grant ${g.id}: rule ${r.field} has no msg object`);
+    }
+  }
   if (errs.length) throw new Error(`${id}:\n  ` + errs.join('\n  '));
+  // Soft: a startup with no grant profile still works (shows "use the checker"), but warn so new
+  // API-added startups don't silently lose their grant screen as the data grows.
+  const noProfile = d.startups.filter(s => !(d.grantProfiles || {})[s.name]).map(s => s.name);
+  if (noProfile.length) console.warn(`  ${id}: ${noProfile.length} startup(s) without a grant profile: ${noProfile.join(', ')}`);
 }
 
 function copyDir(src, dst) {
@@ -63,7 +78,8 @@ function buildSchool(id, taxonomy, template) {
   const data = f => readJSON(path.join(dir, 'data', f));
   const d = {
     startups: data('startups.json'), investors: data('investors.json'), grants: data('grants.json'),
-    overrides: data('overrides.json'), sources: fs.existsSync(path.join(dir, 'data', 'sources.json')) ? data('sources.json') : {}
+    overrides: data('overrides.json'), sources: fs.existsSync(path.join(dir, 'data', 'sources.json')) ? data('sources.json') : {},
+    grantProfiles: fs.existsSync(path.join(dir, 'data', 'grant_profiles.json')) ? data('grant_profiles.json') : {}
   };
   validate(id, d, taxonomy);
   const rubric = readJSON(path.join(ROOT, 'rubrics', `${cfg.rubric}.json`));
@@ -73,7 +89,7 @@ function buildSchool(id, taxonomy, template) {
   const out = path.join(DIST, id); fs.mkdirSync(out, { recursive: true });
   const site = { config: cfg, rubric, taxonomy, ...d };
   fs.writeFileSync(path.join(out, 'data.js'), `window.SITE=${JSON.stringify(site)};\n`);
-  for (const f of ['score.js', 'app.js', 'style.css']) fs.copyFileSync(path.join(ENGINE, f), path.join(out, f));
+  for (const f of ['score.js', 'grants.js', 'app.js', 'style.css']) fs.copyFileSync(path.join(ENGINE, f), path.join(out, f));
   const chips = (cfg.popular || []).map(p => `<button class="chip" data-go="${esc(p.go)}">${esc(p.label)}</button>`).join('\n        ');
   fs.writeFileSync(path.join(out, 'index.html'), render(template, {
     ...cfg, themeCss: themeCss(cfg.theme), popularChips: chips, uploadHidden: cfg.features && cfg.features.pitchbookUpload ? '' : ' hidden'

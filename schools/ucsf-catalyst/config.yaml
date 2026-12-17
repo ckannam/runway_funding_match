@@ -1,0 +1,52 @@
+# UCSF Innovation Ventures / Catalyst.
+id: ucsf-catalyst
+name: UCSF Funder Match
+logo: UF
+institution: UCSF Innovation Ventures
+siteUrl: https://ckannam.github.io/runway_funding_match/ucsf-catalyst/
+rubric: v2
+
+theme:
+  # UCSF navy #052049 is UCSF's published primary; tints derived, check on screen.
+  primary: "#052049"
+  primaryHover: "#03142E"
+  accent: "#052049"
+  accentBg: "#EAF0F7"
+  accentBorder: "#B4C6DD"
+
+copy:
+  metaDescription: >-
+    A funder-matching tool for UCSF Catalyst 2025–26 awardee projects. Browse by sector, open a project
+    to see ranked investors and grant programs with fit scores and reasons, or open an investor to see
+    which UCSF projects it fits.
+  heroLabel: "UCSF INNOVATION VENTURES · CATALYST 2025–26 AWARDEES"
+  heroTitle: "Which UCSF Catalyst projects fit your investor?"
+  heroSub: "Search a project or a firm to see ranked investors and grant programs, and the reasons behind each match."
+  catalogTitle: "Browse the Catalyst awardees by sector"
+  allTitle: "All 2025–26 Catalyst awardees"
+  stageNote: "Catalyst projects are pre-company, so grants and pre-seed funds rank highest"
+  anySectorReason: "invests across sectors"
+  footer: >-
+    Prepared by Cole Kannam, Duke '27, from UCSF's public Catalyst awardee list and public funding
+    announcements (see How it works). Independent project, not affiliated with or endorsed by UCSF
+    or any firm listed. Fit scores are model outputs (0–1), not probabilities. Confirm details before
+    contacting anyone.
+
+badges:
+  homeDeal: "Backed a UCSF startup"
+  tags: {}
+
+popular:
+  - { label: "Neurotech", go: "#/domain/neuro" }
+  - { label: "a16z Bio + Health", go: "#/vc/andreessen-horowitz" }
+  - { label: "GlioSense", go: "#/startup/gliosense" }
+
+features:
+  pitchbookUpload: true
+
+grants:
+  state: CA
+  stateName: California
+  city: San Francisco
+  university: UCSF
+  ttoName: UCSF Innovation Ventures

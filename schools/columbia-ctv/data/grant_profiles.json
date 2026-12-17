@@ -1,0 +1,218 @@
+{
+  "CAST Therapeutics": {
+    "technologyType": "therapeutic",
+    "diseaseArea": "rare",
+    "regenMed": "gene_therapy",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "pre_seed"
+  },
+  "NebulEASE": {
+    "technologyType": "device",
+    "diseaseArea": "other",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "pre_seed"
+  },
+  "NOVAJoint": {
+    "technologyType": "device",
+    "diseaseArea": "other",
+    "regenMed": "stem_cell",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "seed"
+  },
+  "PROscope": {
+    "technologyType": "diagnostic",
+    "diseaseArea": "neuro_degen",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "pre_seed"
+  },
+  "SAAtient Therapeutics": {
+    "technologyType": "therapeutic",
+    "diseaseArea": "blood_cancer",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "seed"
+  },
+  "Saravir Biopharma": {
+    "technologyType": "therapeutic",
+    "diseaseArea": "infectious",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "pre_seed"
+  },
+  "SME Biosciences": {
+    "technologyType": "diagnostic",
+    "diseaseArea": "cancer",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "pre_seed"
+  },
+  "Synaptic Bio": {
+    "technologyType": "therapeutic",
+    "diseaseArea": "cancer",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "pre_seed"
+  },
+  "Zip Therapeutics": {
+    "technologyType": "therapeutic",
+    "diseaseArea": "blood_cancer",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "seed"
+  },
+  "ArmChair": {
+    "technologyType": "ai_software",
+    "diseaseArea": "none",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "pre_seed"
+  },
+  "Atom Array Technologies": {
+    "technologyType": "quantum_semis",
+    "diseaseArea": "none",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "pre_seed"
+  },
+  "Pathway Labs (Pathwai)": {
+    "technologyType": "digital_health",
+    "diseaseArea": "cardio",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "seed"
+  },
+  "Redox Metals": {
+    "technologyType": "materials_chem",
+    "diseaseArea": "none",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "pre_seed"
+  },
+  "SecureFinAI Lab": {
+    "technologyType": "ai_software",
+    "diseaseArea": "none",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "pre_seed"
+  },
+  "Tessellate 2D": {
+    "technologyType": "quantum_semis",
+    "diseaseArea": "none",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "seed"
+  },
+  "Turnover Labs": {
+    "technologyType": "energy_climate",
+    "diseaseArea": "none",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "seed"
+  },
+  "Proofread Therapeutics": {
+    "technologyType": "therapeutic",
+    "diseaseArea": "womens",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "pre_seed"
+  },
+  "Ariva Bio": {
+    "technologyType": "therapeutic",
+    "diseaseArea": "eye",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "seed"
+  },
+  "DeckTx": {
+    "technologyType": "therapeutic",
+    "diseaseArea": "neuro_other",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "seed"
+  },
+  "Integral Discovery": {
+    "technologyType": "therapeutic",
+    "diseaseArea": "eye",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "seed"
+  },
+  "Blend Health Technologies": {
+    "technologyType": "device",
+    "diseaseArea": "cardio",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "series_a"
+  },
+  "Greenore": {
+    "technologyType": "energy_climate",
+    "diseaseArea": "none",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "seed"
+  },
+  "KAV Labs": {
+    "technologyType": "cyber",
+    "diseaseArea": "none",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "seed"
+  },
+  "Tailored Surveys": {
+    "technologyType": "ai_software",
+    "diseaseArea": "none",
+    "regenMed": "neither",
+    "affiliated": "yes",
+    "stateBased": "yes",
+    "cityBased": "yes",
+    "ventureStage": "pre_seed"
+  }
+}

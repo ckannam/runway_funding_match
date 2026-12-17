@@ -1,0 +1,30 @@
+{
+ "_about": "Querrey InQbation Lab startups for schools/<id>/data/startups.json. Source: https://inqbationlab.northwestern.edu/about-us/resident-startups (9 current + 17 graduates = 26; Stemloop and RMD Sciences are out of business and left off, so 24). Graduates are also past-backer sources in querrey_confirmed_deals.json. Sectors and stages are Claude's read of each description and funding, not the site's labels.",
+ "source": "https://inqbationlab.northwestern.edu/about-us/resident-startups",
+ "startups": [
+  {"name": "Amino Cosmetic Peptides", "group": "current", "description": "Science-backed cosmetic peptides for anti-aging and skin repair", "founders": "Samuel Stupp", "domains": ["bio", "consumer"], "stage": "pre-seed"},
+  {"name": "Atrellx", "group": "current", "description": "LATTICE microfluidic tissue-culture system for organ experiments and women's health research", "founders": "Teresa Woodruff", "domains": ["bio", "women"], "stage": "pre-seed"},
+  {"name": "HIDENN-AI", "group": "current", "description": "Deep-learning networks to train, solve and calibrate materials and manufacturing systems", "founders": "Wing Kam Liu", "domains": ["ai", "robot"], "stage": "seed"},
+  {"name": "ImmPro", "group": "current", "description": "Mass-spectrometry platform measuring protein differences, offered as contract research", "founders": "Neil Kelleher", "domains": ["bio"], "stage": "pre-seed"},
+  {"name": "Laborecom Therapeutics", "group": "current", "description": "Peptide therapy to limit heart damage after a heart attack", "founders": "William A. Muller", "domains": ["bio"], "stage": "pre-seed"},
+  {"name": "Mattiq", "group": "current", "description": "Chip-based materials synthesis plus AI to speed up materials discovery", "founders": "Chad Mirkin", "domains": ["energy", "ai"], "stage": "seed"},
+  {"name": "Melanyze", "group": "current", "description": "Synthetic melanin for skin regeneration and topical therapies", "founders": "Nathan Gianneschi, Kurt Lu", "domains": ["bio", "consumer"], "stage": "pre-seed"},
+  {"name": "NylaNova", "group": "current", "description": "Recycles nylon waste into virgin-grade caprolactam with a licensed catalyst", "founders": "Yosi Kratish, Tobin Marks", "domains": ["energy"], "stage": "pre-seed"},
+  {"name": "Third Coast Dynamics", "group": "current", "description": "Cloud AI tool that stratifies aortic-disease risk from imaging", "founders": "Michael Markl, Bradley Allen", "domains": ["dh", "ai"], "stage": "pre-seed"},
+  {"name": "Actinia", "group": "graduate", "description": "Detector materials that double the resolution of X-ray and gamma-ray imaging", "founders": "Mercouri G. Kanatzidis", "domains": ["dh", "robot"], "stage": "seed"},
+  {"name": "Aplexis", "group": "graduate", "description": "Plek2 inhibitors for myeloproliferative neoplasms", "founders": "Peng Ji", "domains": ["bio"], "stage": "pre-seed"},
+  {"name": "ARMA Biosciences", "group": "graduate", "description": "Sensor platform for continuous monitoring of physiological markers such as heart failure", "founders": "Shana Kelley", "domains": ["dh"], "stage": "seed"},
+  {"name": "Flashpoint Therapeutics", "group": "graduate", "description": "Nanotherapeutics delivering RNA, DNA and peptide payloads for cancer", "founders": "Chad Mirkin", "domains": ["bio"], "stage": "seed"},
+  {"name": "GO-Eco", "group": "graduate", "description": "Water-based graphene oxide barrier coatings for food packaging (formerly Chang Robotics)", "founders": "SonBinh T. Nguyen", "domains": ["energy", "ag"], "stage": "pre-seed"},
+  {"name": "Coral Innovations", "group": "graduate", "description": "Nanostructured coatings that remove oil, phosphates and heavy metals from water", "founders": "Vinayak Dravid", "domains": ["energy"], "stage": "seed"},
+  {"name": "HemoRhythmics", "group": "graduate", "description": "Smart solutions for implantable medical devices and health sensors", "founders": "John Rogers", "domains": ["dh"], "stage": "pre-seed"},
+  {"name": "Opera Bioscience", "group": "graduate", "description": "Bacterial protein expression that makes high-quality proteins without costly purification", "founders": "Danielle Tullman-Ercek", "domains": ["bio"], "stage": "pre-seed"},
+  {"name": "PreDx Imaging", "group": "graduate", "description": "MRI contrast agents that make senescent cells visible in real time", "founders": "Thomas Meade", "domains": ["dh", "bio"], "stage": "pre-seed"},
+  {"name": "Rhaeos", "group": "graduate", "description": "Noninvasive thermal sensor for monitoring shunts in hydrocephalus", "founders": "John Rogers", "domains": ["dh", "neuro"], "stage": "A"},
+  {"name": "Skyway Biosciences", "group": "graduate", "description": "Blood collection for accurate testing from a single drop", "founders": "Thomas McDade, William Funk", "domains": ["dh"], "stage": "pre-seed"},
+  {"name": "SNC Therapeutics", "group": "graduate", "description": "Synthetic nanocarriers for targeted immunotherapy in autoimmune disease", "founders": "Evan Scott", "domains": ["bio"], "stage": "seed"},
+  {"name": "Syenex", "group": "graduate", "description": "Synthetic biology for better gene-delivery technologies", "founders": "Joshua Leonard", "domains": ["bio"], "stage": "seed"},
+  {"name": "Temprian Oncology", "group": "graduate", "description": "Selective supercarriers for cutaneous and ocular melanoma", "founders": "Caroline LePoole, SonBinh Nguyen", "domains": ["bio"], "stage": "seed"},
+  {"name": "Volexion", "group": "graduate", "description": "Cathode materials for lithium-ion batteries with better cold performance and fast charging", "founders": "Mark C. Hersam", "domains": ["energy"], "stage": "seed"}
+ ]
+}

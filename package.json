@@ -4,7 +4,8 @@
   "description": "Static funder-matching sites, one per school, built from config plus data.",
   "scripts": {
     "build": "node build.js",
-    "test": "node --test test/*.test.js"
+    "test": "node --test test/*.test.js",
+    "golden": "python3 research/grants/gen_golden.py"
   },
   "dependencies": {
     "js-yaml": "^4.1.0"

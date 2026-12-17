@@ -1,0 +1,235 @@
+{
+ "_about": "CA state / regional programs",
+ "grants": [
+  {
+   "id": "ca_cirm",
+   "title": "CIRM awards (DISC discovery, TRAN translational, PDEV preclinical, CLIN clinical)",
+   "org": "California Institute for Regenerative Medicine",
+   "cat": "State: CA",
+   "scope": "CA",
+   "sectors": [
+    "bio",
+    "neuro"
+   ],
+   "amount": "Stage-dependent; large multi-year awards",
+   "deadline": "DISC4 pre-submission yearly (~June); PDEV / CLIN rolling program announcements",
+   "status": "open",
+   "applyUrl": "https://www.cirm.ca.gov/researchers/funding-opportunities/",
+   "sources": [
+    "https://www.cirm.ca.gov/wp-content/uploads/2026/07/PDEV-PA.pdf",
+    "https://medschool.ucla.edu/events/alpha-clinic-services-cirm-funding-opportunities",
+    "https://cirm.ca.gov/wp-content/uploads/2025/04/CIRM-Common-Requirements-and-Definitions-v4.9.25.pdf"
+   ],
+   "rules": [
+    {
+     "field": "regenMed",
+     "pass": [
+      "stem_cell",
+      "gene_therapy"
+     ],
+     "warn": [],
+     "fail": [
+      "neither"
+     ],
+     "blank": "warn",
+     "msg": {
+      "pass": "Stem-cell or genetic therapy (or a tool / diagnostic critical to one)",
+      "fail": "CIRM only funds stem-cell-based or genetic therapies and tools for them"
+     }
+    },
+    {
+     "field": "stateBased",
+     "pass": [
+      "yes"
+     ],
+     "warn": [
+      "planning"
+     ],
+     "fail": [
+      "no"
+     ],
+     "blank": "warn",
+     "msg": {
+      "pass": "California organization",
+      "fail": "Only California organizations may apply"
+     }
+    }
+   ],
+   "notes": [],
+   "baseStatus": "eligible",
+   "lastVerified": "2026-12-17",
+   "hideInPreCo": false,
+   "internal": false
+  },
+  {
+   "id": "ca_calseed",
+   "title": "CalSEED Concept & Prototype Awards",
+   "org": "California Energy Commission (run by New Energy Nexus)",
+   "cat": "State: CA",
+   "scope": "CA",
+   "sectors": [
+    "energy"
+   ],
+   "amount": "Concept $200K \u00b7 Prototype $500K",
+   "deadline": "Annual cohorts",
+   "status": "cycle",
+   "applyUrl": "https://calseed.fund/",
+   "sources": [
+    "https://www.energy.ca.gov/filebrowser/download/9532?fid=9532",
+    "https://dev.energizeinnovation.fund/projects/california-sustainable-energy-entrepreneurial-development-calseed-initiative"
+   ],
+   "rules": [
+    {
+     "field": "technologyType",
+     "pass": [
+      "energy_climate",
+      "materials_chem"
+     ],
+     "warn": [],
+     "fail": [],
+     "blank": "warn",
+     "msg": {
+      "fail": "Clean-energy technology only"
+     },
+     "other": "fail"
+    },
+    {
+     "field": "stateBased",
+     "pass": [
+      "yes"
+     ],
+     "warn": [
+      "planning"
+     ],
+     "fail": [
+      "no"
+     ],
+     "blank": "warn",
+     "msg": {
+      "fail": "California innovators only"
+     }
+    }
+   ],
+   "notes": [],
+   "baseStatus": "eligible",
+   "lastVerified": "2026-12-17",
+   "hideInPreCo": false,
+   "internal": false
+  },
+  {
+   "id": "ca_cyclotron",
+   "title": "Cyclotron Road (DOE Lab-Embedded Entrepreneurship, Berkeley Lab)",
+   "org": "DOE / Lawrence Berkeley National Laboratory",
+   "cat": "Fellowship",
+   "scope": "CA",
+   "sectors": [
+    "energy",
+    "robot",
+    "ag"
+   ],
+   "amount": "2-year fellowship: stipend, health benefits, R&D funding, lab access; no equity",
+   "deadline": "Annual fall call",
+   "status": "cycle",
+   "applyUrl": "https://cyclotronroad.lbl.gov/",
+   "sources": [
+    "https://www.energy.gov/technologycommercialization/articles/department-energy-welcomes-29-innovators-lab-embedded",
+    "https://www.energy.gov/node/4859622"
+   ],
+   "rules": [
+    {
+     "field": "technologyType",
+     "pass": [
+      "energy_climate",
+      "materials_chem",
+      "quantum_semis",
+      "robotics_hardware",
+      "synbio"
+     ],
+     "warn": [],
+     "fail": [],
+     "blank": "warn",
+     "msg": {
+      "fail": "Energy / hard-tech only"
+     },
+     "other": "fail"
+    },
+    {
+     "field": "dilutive",
+     "pass": [
+      "0",
+      "lt500k",
+      "lt1m",
+      "lt2m"
+     ],
+     "warn": [],
+     "fail": [
+      "lt5m",
+      "gt5m"
+     ],
+     "blank": "pass",
+     "msg": {}
+    }
+   ],
+   "notes": [],
+   "baseStatus": "eligible",
+   "lastVerified": "2026-12-17",
+   "hideInPreCo": false,
+   "internal": false
+  },
+  {
+   "id": "ca_qb3",
+   "title": "QB3 Early-Stage Mentoring $100K awards",
+   "org": "QB3 / Bakar Labs",
+   "cat": "Regional",
+   "scope": "CA",
+   "sectors": [
+    "bio",
+    "neuro",
+    "dh"
+   ],
+   "amount": "$100K proof-of-concept awards (academic grant to a UC lab, or Bakar Labs rent for a SAFE)",
+   "deadline": "Mentoring applications 3x/yr (2026: Feb 13, May 29, Oct 9)",
+   "status": "open",
+   "applyUrl": "https://qb3.org/early-stage-mentoring",
+   "sources": [
+    "https://qb3.org/early-stage-mentoring",
+    "https://qb3.org/qb3-mentoring-program-awards-ciznor-100k-early-stage-support-to-advance-crispr-for-als-ftd",
+    "https://qb3.org/olfa-thera-and-opus-bio-win-100k-awards-in-qb3-mentoring-program"
+   ],
+   "rules": [
+    {
+     "field": "technologyType",
+     "pass": [
+      "therapeutic",
+      "diagnostic",
+      "life_tools",
+      "synbio",
+      "device"
+     ],
+     "warn": [],
+     "fail": [
+      "digital_health",
+      "ai_software"
+     ],
+     "blank": "warn",
+     "msg": {
+      "pass": "Lab-based bioscience",
+      "fail": "For companies doing lab work, not digital tech"
+     },
+     "other": "fail"
+    }
+   ],
+   "notes": [
+    {
+     "t": "info",
+     "x": "Mentoring program is selective (~20% matched); does not require university affiliation",
+     "downgrade": false
+    }
+   ],
+   "baseStatus": "eligible",
+   "lastVerified": "2026-12-17",
+   "hideInPreCo": false,
+   "internal": false
+  }
+ ]
+}

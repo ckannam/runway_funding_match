@@ -1,0 +1,304 @@
+[
+  {
+    "id": "nexocura",
+    "name": "Nexocura",
+    "founders": [
+      "Chelsea Bahney"
+    ],
+    "cohort": "Catalyst 2025\u201326",
+    "stage": "pre-seed",
+    "domains": [
+      "bio"
+    ],
+    "description": "RNA nanotherapeutic to speed fracture healing",
+    "onePager": null,
+    "track": "Therapeutics"
+  },
+  {
+    "id": "reciprocal-therapeutics",
+    "name": "Reciprocal Therapeutics",
+    "founders": [
+      "Gale-Day; Jason Gestwicki"
+    ],
+    "cohort": "Catalyst 2025\u201326",
+    "stage": "pre-seed",
+    "domains": [
+      "bio"
+    ],
+    "description": "Therapeutic for Alport syndrome (kidney)",
+    "onePager": null,
+    "track": "Therapeutics"
+  },
+  {
+    "id": "angiomind-biosciences",
+    "name": "AngioMind BioSciences",
+    "founders": [
+      "Su Guo"
+    ],
+    "cohort": "Catalyst 2025\u201326",
+    "stage": "pre-seed",
+    "domains": [
+      "bio",
+      "neuro"
+    ],
+    "description": "Oral neuroprotective drug for Parkinson's",
+    "onePager": null,
+    "track": "Therapeutics (Weill)"
+  },
+  {
+    "id": "omneo-therapeutics",
+    "name": "Omneo Therapeutics",
+    "founders": [
+      "Hideho Okada; Joseph Costello"
+    ],
+    "cohort": "Catalyst 2025\u201326",
+    "stage": "pre-seed",
+    "domains": [
+      "bio",
+      "neuro"
+    ],
+    "description": "Neoantigen vaccine for glioblastoma",
+    "onePager": null,
+    "track": "Therapeutics (Weill)"
+  },
+  {
+    "id": "trek-1-agonists-for-glaucoma",
+    "name": "TREK-1 agonists for glaucoma",
+    "founders": [
+      "Adam Renslo; Daniel Minor"
+    ],
+    "cohort": "Catalyst 2025\u201326",
+    "stage": "pre-seed",
+    "domains": [
+      "bio"
+    ],
+    "description": "Small-molecule TREK-1 agonists to treat glaucoma",
+    "onePager": null,
+    "track": "Therapeutics"
+  },
+  {
+    "id": "pnrx-bio",
+    "name": "PNRx Bio",
+    "founders": [
+      "Pamela England"
+    ],
+    "cohort": "Catalyst 2025\u201326",
+    "stage": "pre-seed",
+    "domains": [
+      "bio"
+    ],
+    "description": "Oral pill for retinal degeneration",
+    "onePager": null,
+    "track": "Therapeutics"
+  },
+  {
+    "id": "detrusense",
+    "name": "DetruSense",
+    "founders": [
+      "Subramanian"
+    ],
+    "cohort": "Catalyst 2025\u201326",
+    "stage": "pre-seed",
+    "domains": [
+      "dh",
+      "women"
+    ],
+    "description": "Wearable bladder sensor",
+    "onePager": null,
+    "track": "Device (Weill)"
+  },
+  {
+    "id": "epifus",
+    "name": "EpiFUS",
+    "founders": [
+      "Fan"
+    ],
+    "cohort": "Catalyst 2025\u201326",
+    "stage": "pre-seed",
+    "domains": [
+      "neuro",
+      "dh"
+    ],
+    "description": "Focused ultrasound to treat epilepsy",
+    "onePager": null,
+    "track": "Device (Weill)"
+  },
+  {
+    "id": "ichx-system",
+    "name": "ICHx System",
+    "founders": [
+      "Savastano; Leong"
+    ],
+    "cohort": "Catalyst 2025\u201326",
+    "stage": "pre-seed",
+    "domains": [
+      "neuro",
+      "dh"
+    ],
+    "description": "Device for intracerebral hemorrhage",
+    "onePager": null,
+    "track": "Device (Weill)"
+  },
+  {
+    "id": "venosense",
+    "name": "VenoSense",
+    "founders": [
+      "Aarabi; Kohn"
+    ],
+    "cohort": "Catalyst 2025\u201326",
+    "stage": "pre-seed",
+    "domains": [
+      "dh",
+      "ai"
+    ],
+    "description": "Automated ultrasound for DVT screening",
+    "onePager": null,
+    "track": "Digital/AI"
+  },
+  {
+    "id": "faceshift",
+    "name": "FaceShift",
+    "founders": [
+      "Lin"
+    ],
+    "cohort": "Catalyst 2025\u201326",
+    "stage": "pre-seed",
+    "domains": [
+      "dh",
+      "ai"
+    ],
+    "description": "AI-guided pediatric face shaping",
+    "onePager": null,
+    "track": "Digital/AI"
+  },
+  {
+    "id": "spectrahub",
+    "name": "SpectraHub",
+    "founders": [
+      "Marina Sirota; Jeon"
+    ],
+    "cohort": "Catalyst 2025\u201326",
+    "stage": "pre-seed",
+    "domains": [
+      "ai",
+      "bio"
+    ],
+    "description": "AI annotation of metabolomics data",
+    "onePager": null,
+    "track": "Digital/AI"
+  },
+  {
+    "id": "gliosense",
+    "name": "GlioSense",
+    "founders": [
+      "Shawn Hervey-Jumper"
+    ],
+    "cohort": "Catalyst 2025\u201326",
+    "stage": "pre-seed",
+    "domains": [
+      "neuro",
+      "ai"
+    ],
+    "description": "AI mapping of speech cortex for brain-tumor surgery",
+    "onePager": null,
+    "track": "Digital/AI (Weill)"
+  },
+  {
+    "id": "tumortrace-ai",
+    "name": "TumorTrace AI",
+    "founders": [
+      "Andreas Rauschecker"
+    ],
+    "cohort": "Catalyst 2025\u201326",
+    "stage": "pre-seed",
+    "domains": [
+      "neuro",
+      "ai",
+      "dh"
+    ],
+    "description": "AI tracking of meningioma growth on MRI",
+    "onePager": null,
+    "track": "Digital/AI (Weill)"
+  },
+  {
+    "id": "aircode",
+    "name": "AirCode",
+    "founders": [
+      "Charles Langelier; Lydon"
+    ],
+    "cohort": "Catalyst 2025\u201326",
+    "stage": "pre-seed",
+    "domains": [
+      "dh",
+      "bio"
+    ],
+    "description": "Host biomarkers to diagnose respiratory infections",
+    "onePager": null,
+    "track": "Diagnostics"
+  },
+  {
+    "id": "informaderm",
+    "name": "InformaDerm",
+    "founders": [
+      "Wei"
+    ],
+    "cohort": "Catalyst 2025\u201326",
+    "stage": "pre-seed",
+    "domains": [
+      "dh",
+      "ai"
+    ],
+    "description": "AI skin-cancer classifier",
+    "onePager": null,
+    "track": "Diagnostics"
+  },
+  {
+    "id": "imet",
+    "name": "iMET",
+    "founders": [
+      "Terumi Kohwi-Shigematsu"
+    ],
+    "cohort": "Catalyst 2025\u201326",
+    "stage": "pre-seed",
+    "domains": [
+      "dh",
+      "women",
+      "bio"
+    ],
+    "description": "Gene test for triple-negative breast cancer metastasis risk",
+    "onePager": null,
+    "track": "Diagnostics"
+  },
+  {
+    "id": "immunectra",
+    "name": "Immunectra",
+    "founders": [
+      "Joseph DeRisi; Michael Wilson; Vissers"
+    ],
+    "cohort": "Catalyst 2025\u201326",
+    "stage": "pre-seed",
+    "domains": [
+      "neuro",
+      "dh"
+    ],
+    "description": "Blood test for prodromal multiple sclerosis",
+    "onePager": null,
+    "track": "Diagnostics (Weill)"
+  },
+  {
+    "id": "respondrt",
+    "name": "RespondRT",
+    "founders": [
+      "Braman; David Raleigh"
+    ],
+    "cohort": "Catalyst 2025\u201326",
+    "stage": "pre-seed",
+    "domains": [
+      "neuro",
+      "dh"
+    ],
+    "description": "Biomarker for glioblastoma re-irradiation response",
+    "onePager": null,
+    "track": "Diagnostics (Weill)"
+  }
+]

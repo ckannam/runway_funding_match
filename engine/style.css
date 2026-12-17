@@ -1009,3 +1009,40 @@ body.compact-hero .popular-row { display: none; }
   .search-row .btn { flex: 0 0 auto; }
   .nav-links { gap: 2px; }
 }
+
+/* ── grant checker ── */
+.grant-pill-likely      { background: #EEF4FA; border-color: #C3D6EA; color: #1F4E79; }
+.grant-pill-ineligible  { background: #F6F6F6; border-color: var(--border); color: var(--muted); }
+.gr-closed   { background: #F6F6F6; border-color: var(--border); color: var(--muted); }
+.gr-internal { background: var(--gold-bg); border-color: var(--gold-bd); color: var(--gold-tx); }
+.grant-form { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 12px 16px; margin: 10px 0 14px; }
+.gf { display: flex; flex-direction: column; gap: 4px; font-size: .8rem; color: var(--muted); }
+.gf span { font-weight: 600; letter-spacing: .01em; }
+.gf select { padding: 7px 8px; border: 1px solid var(--border); border-radius: 6px; background: #fff; font: inherit; font-size: .85rem; color: var(--text); }
+.gf select:focus { outline: 2px solid var(--blue-lt); }
+.grant-form-actions { display: flex; align-items: center; gap: 12px; margin-bottom: 18px; }
+.grant-group { margin: 14px 0; }
+.grant-group > summary { cursor: pointer; font-weight: 600; color: var(--blue); padding: 6px 0; }
+.grant-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 12px; margin-top: 8px; }
+.grant-card { border: 1px solid var(--border); border-left: 3px solid var(--border); border-radius: 8px; padding: 12px 14px; background: #fff; }
+.grant-card.gr-eligible    { border-left-color: #1E5B31; }
+.grant-card.gr-likely      { border-left-color: #1F4E79; }
+.grant-card.gr-conditional { border-left-color: var(--gold-bd); }
+.grant-card.gr-ineligible  { border-left-color: var(--border); opacity: .82; }
+.grant-card-head { display: flex; justify-content: space-between; gap: 8px; align-items: flex-start; }
+.grant-card-title { font-weight: 700; font-size: .92rem; color: var(--text); }
+.grant-card-org { font-size: .74rem; color: var(--muted); margin-top: 2px; }
+.grant-card-pills { display: flex; flex-wrap: wrap; gap: 4px; justify-content: flex-end; }
+.grant-card-meta { font-size: .78rem; color: var(--muted); margin: 6px 0; }
+.gr-reasons { list-style: none; margin: 6px 0 0; padding: 0; display: flex; flex-direction: column; gap: 3px; }
+.gr-reason { font-size: .78rem; color: var(--text); display: flex; gap: 6px; line-height: 1.35; }
+.gr-ic { flex: 0 0 auto; width: 14px; text-align: center; font-weight: 700; }
+.gr-pass .gr-ic { color: #1E5B31; } .gr-warn .gr-ic { color: #9A6B00; } .gr-fail .gr-ic { color: var(--blue); } .gr-todo .gr-ic { color: #1F4E79; } .gr-info .gr-ic { color: var(--muted); }
+.gr-fail, .gr-ineligible .gr-reason { color: var(--muted); }
+.grant-card-foot { display: flex; align-items: center; gap: 12px; margin-top: 8px; flex-wrap: wrap; }
+.gr-apply { font-size: .82rem; font-weight: 600; color: var(--blue); text-decoration: none; }
+.gr-apply:hover { text-decoration: underline; }
+.gr-unchecked { font-size: .7rem; color: var(--muted); font-style: italic; }
+.gr-verified { font-size: .7rem; color: var(--muted); margin-left: auto; }
+.gr-count { font-size: .78rem; color: var(--muted); }
+.inline-link { background: none; border: none; padding: 0; color: var(--blue); font: inherit; text-decoration: underline; cursor: pointer; }

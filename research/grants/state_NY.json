@@ -1,0 +1,503 @@
+{
+ "_about": "NY state / regional programs",
+ "grants": [
+  {
+   "id": "ny_powerbridge",
+   "title": "PowerBridgeNY clean-energy proof-of-concept",
+   "org": "PowerBridgeNY (NYSERDA-funded; Columbia, NYU, Cornell Tech, CUNY, Stony Brook, BNL)",
+   "cat": "State: NY",
+   "scope": "NY",
+   "schools": [
+    "cornell-runway",
+    "columbia-ctv",
+    "nyu-tov"
+   ],
+   "internal": true,
+   "sectors": [
+    "energy"
+   ],
+   "amount": "Up to $150K",
+   "deadline": "Annual call; confirm the current cycle with your school",
+   "status": "verify",
+   "applyUrl": "https://entrepreneurship.engineering.columbia.edu/powerbridgeny/",
+   "sources": [
+    "https://entrepreneurship.columbia.edu/?p=14331",
+    "https://entrepreneurship.engineering.columbia.edu/powerbridgeny/"
+   ],
+   "rules": [
+    {
+     "field": "affiliated",
+     "pass": [
+      "yes"
+     ],
+     "warn": [],
+     "fail": [
+      "no"
+     ],
+     "blank": "warn",
+     "msg": {
+      "pass": "Researcher at a PowerBridgeNY partner institution",
+      "fail": "Open only to researchers at partner institutions"
+     }
+    },
+    {
+     "field": "technologyType",
+     "pass": [
+      "energy_climate",
+      "materials_chem"
+     ],
+     "warn": [],
+     "fail": [],
+     "blank": "warn",
+     "msg": {
+      "pass": "Clean-energy technology",
+      "fail": "Clean-energy technologies only"
+     },
+     "other": "fail"
+    }
+   ],
+   "notes": [
+    {
+     "t": "warn",
+     "x": "Most recent public call pages are older; confirm the program is running this year",
+     "downgrade": true
+    }
+   ],
+   "baseStatus": "eligible",
+   "lastVerified": "2026-12-17",
+   "hideInPreCo": false
+  },
+  {
+   "id": "ny_nyserda_comm",
+   "title": "NYSERDA Commercialization program (EIRs + new Commercialization Cohort accelerators)",
+   "org": "NYSERDA",
+   "cat": "State: NY",
+   "scope": "NY",
+   "sectors": [
+    "energy"
+   ],
+   "amount": "Free EIR mentoring now; accelerator seats with grant funding opening early 2027",
+   "deadline": "Accelerators accept startups early 2027 (operators chosen after Dec 2, 2026)",
+   "status": "upcoming",
+   "applyUrl": "https://nyserda.ny.gov/All-Programs/Innovation-at-NYSERDA/Commercialization-Program",
+   "sources": [
+    "https://www.governor.ny.gov/news/governor-hochul-announces-more-37-million-advance-innovative-clean-energy-technologies-new",
+    "https://www.fingerlakes1.com/2026/10/14/new-york-seeks-operators-for-37-million-clean-energy-startup-program/",
+    "https://www.nyserda.ny.gov/-/media/Project/Nyserda/Files/Press-Releases/Commercialization-Innovation-Resource-FactsSheet.pdf"
+   ],
+   "rules": [
+    {
+     "field": "stateBased",
+     "pass": [
+      "yes"
+     ],
+     "warn": [
+      "planning"
+     ],
+     "fail": [
+      "no"
+     ],
+     "blank": "warn",
+     "msg": {
+      "pass": "New York-based",
+      "warn": "Must be operating in New York State",
+      "fail": "New York companies only"
+     }
+    },
+    {
+     "field": "technologyType",
+     "pass": [
+      "energy_climate",
+      "materials_chem"
+     ],
+     "warn": [],
+     "fail": [],
+     "blank": "warn",
+     "msg": {
+      "pass": "Clean-energy technology",
+      "fail": "Clean-energy technology only"
+     },
+     "other": "fail"
+    }
+   ],
+   "notes": [],
+   "baseStatus": "eligible",
+   "lastVerified": "2026-12-17",
+   "hideInPreCo": false,
+   "internal": false
+  },
+  {
+   "id": "ny_nyserda_rd",
+   "title": "NYSERDA Innovation R&D funding (topic PONs)",
+   "org": "NYSERDA",
+   "cat": "State: NY",
+   "scope": "NY",
+   "sectors": [
+    "energy"
+   ],
+   "amount": "Topic-dependent grants",
+   "deadline": "Topic-specific; concept paper first",
+   "status": "open",
+   "applyUrl": "https://nyserda.ny.gov/All-Programs/Innovation-at-NYSERDA/Funding-Opportunities",
+   "sources": [
+    "https://nyserda.ny.gov/All-Programs/Innovation-at-NYSERDA/?utm_id=organic",
+    "https://www.nyserda.ny.gov/all-programs/programs/smart-grid-program"
+   ],
+   "rules": [
+    {
+     "field": "technologyType",
+     "pass": [
+      "energy_climate",
+      "materials_chem"
+     ],
+     "warn": [],
+     "fail": [],
+     "blank": "warn",
+     "msg": {
+      "pass": "Energy technology (fuels/thermal, buildings, grid, generation & storage)",
+      "fail": "Energy technology only"
+     },
+     "other": "fail"
+    },
+    {
+     "field": "stateBased",
+     "pass": [
+      "yes"
+     ],
+     "warn": [
+      "planning",
+      "no"
+     ],
+     "fail": [],
+     "blank": "warn",
+     "msg": {
+      "warn": "Projects must benefit New York; NY presence or a NY demo site is expected"
+     }
+    }
+   ],
+   "notes": [],
+   "baseStatus": "eligible",
+   "lastVerified": "2026-12-17",
+   "hideInPreCo": false,
+   "internal": false
+  },
+  {
+   "id": "ny_ventures_preseed",
+   "title": "NY Ventures Pre-Seed & Seed Matching Fund",
+   "org": "Empire State Development / New York Ventures",
+   "cat": "State: NY",
+   "scope": "NY",
+   "sectors": [
+    "ai",
+    "fin",
+    "dh",
+    "neuro",
+    "bio",
+    "robot",
+    "energy",
+    "ag",
+    "cyber",
+    "women",
+    "consumer"
+   ],
+   "amount": "Equity, matched with private investors ($30M program)",
+   "deadline": "Rolling",
+   "status": "open",
+   "applyUrl": "https://nyventuresapply.esd.ny.gov/submit/242684/new-york-ventures-pre-seed-investment-fund",
+   "sources": [
+    "https://esd.ny.gov/pre-seed-and-seed-matching-fund-program",
+    "https://nyventuresapply.esd.ny.gov/submit/242684/new-york-ventures-pre-seed-investment-fund"
+   ],
+   "rules": [
+    {
+     "field": "stateBased",
+     "pass": [
+      "yes"
+     ],
+     "warn": [
+      "planning"
+     ],
+     "fail": [
+      "no"
+     ],
+     "blank": "warn",
+     "msg": {
+      "pass": "New York-based",
+      "warn": "Must be New York-based",
+      "fail": "New York companies only"
+     }
+    },
+    {
+     "field": "ventureStage",
+     "pass": [
+      "pre_seed",
+      "seed"
+     ],
+     "warn": [
+      "forming"
+     ],
+     "fail": [
+      "series_a",
+      "growth"
+     ],
+     "blank": "warn",
+     "msg": {
+      "pass": "Pre-seed / seed stage",
+      "fail": "Fund is for pre-seed and seed rounds"
+     }
+    },
+    {
+     "field": "entityType",
+     "pass": [
+      "c_corp",
+      "llc",
+      "partnership"
+     ],
+     "warn": [],
+     "fail": [
+      "none"
+     ],
+     "blank": "warn",
+     "msg": {
+      "fail": "Must be incorporated to take equity"
+     }
+    }
+   ],
+   "notes": [
+    {
+     "t": "warn",
+     "x": "Equity investment, not a grant; needs a co-investing private round",
+     "downgrade": true
+    },
+    {
+     "t": "info",
+     "x": "Priority for underserved regions and SEDI founders",
+     "downgrade": false
+    }
+   ],
+   "baseStatus": "eligible",
+   "lastVerified": "2026-12-17",
+   "hideInPreCo": false,
+   "internal": false
+  },
+  {
+   "id": "ny_ivcf",
+   "title": "NYS Innovation Venture Capital Fund",
+   "org": "Empire State Development / New York Ventures",
+   "cat": "State: NY",
+   "scope": "NY",
+   "sectors": [
+    "ai",
+    "fin",
+    "dh",
+    "neuro",
+    "bio",
+    "robot",
+    "energy",
+    "ag",
+    "cyber",
+    "women",
+    "consumer"
+   ],
+   "amount": "Equity, seed through Series B ($135M+ fund)",
+   "deadline": "Rolling",
+   "status": "open",
+   "applyUrl": "https://esd.ny.gov/new-york-state-innovation-venture-capital-fund",
+   "sources": [
+    "https://esd.ny.gov/new-york-state-innovation-venture-capital-fund",
+    "https://esd.ny.gov/doing-business-ny/venture-capital"
+   ],
+   "rules": [
+    {
+     "field": "stateBased",
+     "pass": [
+      "yes"
+     ],
+     "warn": [
+      "planning"
+     ],
+     "fail": [
+      "no"
+     ],
+     "blank": "warn",
+     "msg": {
+      "pass": "New York-based",
+      "fail": "New York companies only"
+     }
+    },
+    {
+     "field": "ventureStage",
+     "pass": [
+      "seed",
+      "series_a",
+      "growth"
+     ],
+     "warn": [
+      "pre_seed"
+     ],
+     "fail": [
+      "ideation",
+      "forming"
+     ],
+     "blank": "warn",
+     "msg": {
+      "pass": "Seed\u2013Series B",
+      "warn": "Usually invests from seed onward"
+     }
+    }
+   ],
+   "notes": [
+    {
+     "t": "warn",
+     "x": "Equity investment alongside a lead investor",
+     "downgrade": true
+    }
+   ],
+   "baseStatus": "eligible",
+   "lastVerified": "2026-12-17",
+   "hideInPreCo": false,
+   "internal": false
+  },
+  {
+   "id": "ny_biodefense",
+   "title": "NYS Biodefense Commercialization Fund",
+   "org": "Empire State Development",
+   "cat": "State: NY",
+   "scope": "NY",
+   "sectors": [
+    "bio",
+    "dh"
+   ],
+   "amount": "$1M\u2013$4M startup grants (match required at $2M+)",
+   "deadline": "Round 3 closed; no new round announced",
+   "status": "closed-watch",
+   "applyUrl": "https://esd.ny.gov/biodefensefund",
+   "sources": [
+    "https://esd.ny.gov/biodefensefund"
+   ],
+   "rules": [
+    {
+     "field": "diseaseArea",
+     "pass": [
+      "infectious",
+      "amr"
+     ],
+     "warn": [],
+     "fail": [],
+     "blank": "warn",
+     "msg": {
+      "pass": "Infectious-disease focus",
+      "fail": "Infectious-disease threats only"
+     },
+     "other": "fail"
+    },
+    {
+     "field": "stateBased",
+     "pass": [
+      "yes"
+     ],
+     "warn": [
+      "planning"
+     ],
+     "fail": [
+      "no"
+     ],
+     "blank": "warn",
+     "msg": {
+      "fail": "New York-based companies only"
+     }
+    },
+    {
+     "field": "ventureStage",
+     "pass": [
+      "seed",
+      "series_a",
+      "growth"
+     ],
+     "warn": [
+      "pre_seed"
+     ],
+     "fail": [
+      "ideation",
+      "forming"
+     ],
+     "blank": "warn",
+     "msg": {
+      "pass": "Has raised seed or later",
+      "warn": "Startups must have raised a seed, A or B round"
+     }
+    }
+   ],
+   "notes": [],
+   "baseStatus": "eligible",
+   "lastVerified": "2026-12-17",
+   "hideInPreCo": false,
+   "internal": false
+  },
+  {
+   "id": "nyc_lifesci",
+   "title": "LifeSci NYC programs (NYCEDC)",
+   "org": "NYC Economic Development Corporation",
+   "cat": "City: NYC",
+   "scope": "NY",
+   "sectors": [
+    "bio",
+    "dh",
+    "neuro"
+   ],
+   "amount": "Varies by program (e.g., LifeSci NYC Expansion Fund, internships)",
+   "deadline": "Program-specific",
+   "status": "verify",
+   "applyUrl": "https://edc.nyc/industry/life-sciences",
+   "sources": [
+    "https://edc.nyc/press-release/nycedc-awards-800000-cutting-edge-biotechnology-company-aanika-biosciences"
+   ],
+   "rules": [
+    {
+     "field": "cityBased",
+     "pass": [
+      "yes"
+     ],
+     "warn": [],
+     "fail": [
+      "no"
+     ],
+     "blank": "warn",
+     "msg": {
+      "pass": "Based in New York City",
+      "fail": "NYC companies only"
+     }
+    },
+    {
+     "field": "technologyType",
+     "pass": [
+      "therapeutic",
+      "device",
+      "diagnostic",
+      "digital_health",
+      "life_tools",
+      "synbio"
+     ],
+     "warn": [],
+     "fail": [],
+     "blank": "warn",
+     "msg": {
+      "fail": "Life sciences only"
+     },
+     "other": "fail"
+    }
+   ],
+   "notes": [
+    {
+     "t": "warn",
+     "x": "Confirm which LifeSci NYC funds are open this year",
+     "downgrade": true
+    }
+   ],
+   "baseStatus": "eligible",
+   "lastVerified": "2026-12-17",
+   "hideInPreCo": false,
+   "internal": false
+  }
+ ]
+}

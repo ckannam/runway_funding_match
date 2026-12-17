@@ -5,6 +5,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const scorer = Scorer.createScorer(SITE.rubric, TAX), RB = SITE.rubric;
   const CO = SITE.startups, GR = SITE.grants, SRC = SITE.sources, OV = SITE.overrides || {};
   const BASE = SITE.investors; let VC = BASE.slice();
+  const GPROF = SITE.grantProfiles || {}, GCFG = CFG.grants || {}, GCTX = { university: GCFG.university || '' };
   const DOM = Object.fromEntries(Object.entries(TAX.domains).map(([k, d]) => [k, d.label]));
   const COLOR = Object.fromEntries(Object.entries(TAX.domains).map(([k, d]) => [k, d.color]));
   const $ = id => document.getElementById(id);
@@ -69,7 +70,7 @@ document.addEventListener('DOMContentLoaded', () => {
       ${c.founders.length ? `<p class="pi">${esc(c.founders.join(', '))}</p>` : ''}
       ${reason ? `<p class="match-reason">${esc(reason)}</p>` : ''}
       <p class="desc">${esc(c.description)}</p>
-      <div class="tags">${c.domains.map(pill).join('')}${meta ? plain(meta) : ''}</div>
+      <div class="tags">${c.domains.map(pill).join('')}${c.group && CFG.badges.tags && CFG.badges.tags[c.group] ? `<span class="pill backer-pill">${esc(CFG.badges.tags[c.group])}</span>` : ''}${meta ? plain(meta) : ''}</div>
       <div class="actions">${btns}</div></div>`;
   }
   function listView(title, cos) {
@@ -110,13 +111,83 @@ document.addEventListener('DOMContentLoaded', () => {
       <span class="jhu-count-pill none">${esc(v.location)}</span></div>
       <div class="vc-fit-detail">${detail}</div></div>`;
   }
-  function grantRows(doms) {
-    const gr = GR.filter(g => g.domains.some(d => doms.includes(d)));
-    if (!gr.length) return '<p class="grant-disclaimer">No program in the database matches this startup\'s sectors yet.</p>';
-    return `<div class="grant-rows">${gr.map(g => `<div class="grant-row"><span class="grant-status conditional"></span>
-      <div class="grant-row-main"><span class="grant-row-title">${esc(g.name)}</span><div class="grant-row-meta">${esc(g.note)}</div></div>
-      <span class="pill grant-pill-conditional">Sector match</span></div>`).join('')}</div>
-      <p class="grant-disclaimer">Matched on sector only. Eligibility rules (US ownership, size, location) aren't checked.</p>`;
+  // ── grant screening (engine: grants.js) ──
+  const GSTATUS = { eligible: { l: 'Eligible', c: 'eligible' }, likely: { l: 'Likely', c: 'likely' }, conditional: { l: 'Conditional', c: 'conditional' }, ineligible: { l: 'Not eligible', c: 'ineligible' } };
+  const RICON = { pass: '✓', warn: '⚠', todo: '?', fail: '✕', info: '·' };
+  const STATUSPILL = { cycle: 'Rolling', upcoming: 'Upcoming', verify: 'Verify deadline' };
+  const GORDER = ['eligible', 'likely', 'conditional', 'ineligible'];
+  const grantLink = ans => '#/grants?' + new URLSearchParams(ans).toString();
+  function grantAnswers() {
+    const h = location.hash, q = h.indexOf('?'), o = {};
+    if (q >= 0) new URLSearchParams(h.slice(q + 1)).forEach((v, k) => { if (v) o[k] = v; });
+    return o;
+  }
+  const subTok = s => String(s).replace(/\{UNIVERSITY\}/g, GCFG.university || 'the university')
+    .replace(/\{STATE\}/g, GCFG.stateName || 'your state').replace(/\{CITY\}/g, GCFG.city || 'your city')
+    .replace(/\{TTO\}/g, GCFG.ttoName || 'the tech-transfer office');
+  function grantCard(ev) {
+    const g = ev.grant, st = GSTATUS[ev.status];
+    const pills = [];
+    if (st) pills.push(`<span class="pill grant-pill-${st.c}">${st.l}</span>`);
+    if (g.status === 'closed-watch') pills.push('<span class="pill gr-closed">Closed · watch for next round</span>');
+    else if (STATUSPILL[g.status]) pills.push(`<span class="pill">${STATUSPILL[g.status]}</span>`);
+    if (g.internal) pills.push(`<span class="pill gr-internal">Internal to ${esc(GCFG.university || 'university')}</span>`);
+    const reasons = ev.notes.map(n => `<li class="gr-reason gr-${n.t}"><span class="gr-ic">${RICON[n.t] || '·'}</span>${esc(n.x)}</li>`).join('');
+    const apply = g.applyUrl ? `<a href="${esc(g.applyUrl)}" target="_blank" rel="noopener" class="gr-apply">Apply →</a>${g.linkChecked === false ? '<span class="gr-unchecked" title="Link built from the program site, not yet click-checked">link not yet checked</span>' : ''}` : '';
+    const ver = g.lastVerified ? `<span class="gr-verified">Verified ${esc(g.lastVerified)}</span>` : '';
+    return `<div class="grant-card${st ? ' gr-' + st.c : ''}">
+      <div class="grant-card-head"><div><span class="grant-card-title">${esc(g.title)}</span><div class="grant-card-org">${esc(g.org || '')}${g.cat ? ' · ' + esc(g.cat) : ''}</div></div><div class="grant-card-pills">${pills.join('')}</div></div>
+      <div class="grant-card-meta">${esc([g.amount, g.deadline].filter(Boolean).join(' · '))}</div>
+      ${reasons ? `<ul class="gr-reasons">${reasons}</ul>` : ''}
+      <div class="grant-card-foot">${apply}${ver}</div></div>`;
+  }
+  function grantScreen(evals, preco) {
+    const main = preco ? evals.filter(e => !e.grant.hideInPreCo) : evals;
+    const adv = preco ? evals.filter(e => e.grant.hideInPreCo) : [];
+    const groups = GORDER.map(k => {
+      const items = main.filter(e => e.status === k); if (!items.length) return '';
+      const cards = `<div class="grant-cards">${items.map(grantCard).join('')}</div>`;
+      return k === 'ineligible'
+        ? `<details class="grant-group"><summary>Not eligible (${items.length})</summary>${cards}</details>`
+        : `<div class="grant-group"><p class="section-label">${GSTATUS[k].l} — ${items.length}</p>${cards}</div>`;
+    }).join('');
+    const advBlock = adv.length ? `<details class="grant-group"><summary>Advanced / later-stage programs (${adv.length})</summary><div class="grant-cards">${adv.map(grantCard).join('')}</div></details>` : '';
+    return groups + advBlock || '<p class="grant-disclaimer">No programs to show.</p>';
+  }
+  function startupGrants(c) {
+    const answers = GPROF[c.name];
+    const head = `<div class="catalog-header" style="margin-bottom:8px"><p class="section-label" style="margin:0">Non-dilutive funding — ${GR.length}-program screen</p>${answers ? `<button class="view-all-link" data-go="${grantLink(answers)}">Open in grant checker →</button>` : ''}</div>`;
+    if (!answers) return `<div class="profile-section">${head}<p class="grant-disclaimer">Use the <button class="inline-link" data-go="#/grants">grant checker</button> to screen against all ${GR.length} programs.</p></div>`;
+    const preco = ['ideation', 'forming'].includes(answers.ventureStage);
+    return `<div class="profile-section">${head}${grantScreen(Grants.evaluateAll(GR, answers, GCTX), preco)}
+      <p class="grant-disclaimer">Pre-screen from public info. Blank founder details (U.S. ownership, entity type) show as “to confirm” and count toward Likely, not against you. Confirm before applying.</p></div>`;
+  }
+  const F = (id, label, opts) => ({ id, label, opts: opts.map(o => ({ v: o[0], l: o[1] })) });
+  const FIELD_DEFS = [
+    F('ventureStage', 'Venture stage', [['ideation', 'Ideation'], ['forming', 'Forming'], ['pre_seed', 'Pre-seed'], ['seed', 'Seed'], ['series_a', 'Series A'], ['growth', 'Growth']]),
+    F('entityType', 'Entity type', [['c_corp', 'C-corp'], ['llc', 'LLC'], ['partnership', 'Partnership'], ['sole_prop', 'Sole proprietor'], ['none', 'Not yet incorporated']]),
+    F('technologyType', 'Technology type', [['therapeutic', 'Therapeutic'], ['device', 'Medical device'], ['diagnostic', 'Diagnostic'], ['digital_health', 'Digital health'], ['life_tools', 'Life-science tools'], ['synbio', 'Synthetic biology'], ['energy_climate', 'Energy / climate'], ['materials_chem', 'Materials / chemistry'], ['quantum_semis', 'Quantum / semiconductors'], ['ai_software', 'AI / software'], ['cyber', 'Cybersecurity'], ['robotics_hardware', 'Robotics / hardware'], ['consumer', 'Consumer'], ['other', 'Other']]),
+    F('diseaseArea', 'Disease area', [['none', 'Not medical'], ['cardio', 'Cardiovascular'], ['neuro_degen', 'Neurodegenerative'], ['neuro_other', 'Neuro — other (epilepsy/stroke/TBI/psych)'], ['ms', 'Multiple sclerosis'], ['cancer', 'Cancer'], ['blood_cancer', 'Blood cancer'], ['infectious', 'Infectious disease'], ['amr', 'Antimicrobial resistance'], ['kidney', 'Kidney'], ['eye', 'Eye / vision'], ['pain_addiction', 'Pain / addiction'], ['autoimmune', 'Autoimmune'], ['womens', "Women's health"], ['peds', 'Pediatric'], ['rare', 'Rare disease'], ['cf', 'Cystic fibrosis'], ['veterans', 'Veterans'], ['other', 'Other']]),
+    F('regenMed', 'Regenerative medicine', [['stem_cell', 'Stem cell'], ['gene_therapy', 'Gene therapy'], ['neither', 'Neither']]),
+    F('affiliated', 'Lead inventor is at {UNIVERSITY}?', [['yes', 'Yes'], ['no', 'No']]),
+    F('nyuCampus', 'NYU campus', [['wsq', 'Washington Square'], ['grossman', 'Grossman (Langone)'], ['abudhabi', 'Abu Dhabi'], ['shanghai', 'Shanghai']]),
+    F('leadRole', 'Lead’s role', [['faculty', 'Faculty'], ['postdoc', 'Postdoc'], ['phd_student', 'PhD student'], ['student', 'Student'], ['staff', 'Staff'], ['external', 'External']]),
+    F('disclosed', 'Invention disclosed to {TTO}?', [['yes', 'Yes'], ['no', 'No']]),
+    F('licensing', 'IP licensing', [['unlicensed', 'Not yet licensed'], ['lt12', 'Licensed < 12 mo ago'], ['gt12', 'Licensed > 12 mo ago'], ['noip', 'No university IP']]),
+    F('stateBased', '{STATE}-based?', [['yes', 'Yes'], ['planning', 'Planning to be'], ['no', 'No']]),
+    F('cityBased', 'Based in {CITY}?', [['yes', 'Yes'], ['no', 'No']]),
+    F('teamSize', 'Team size', [['founders_only', 'Founders only'], ['1_5', '1–5'], ['6_15', '6–15'], ['16_50', '16–50'], ['over_50', '50+']]),
+    F('dilutive', 'Dilutive raised', [['0', 'None'], ['lt500k', '< $500K'], ['lt1m', '< $1M'], ['lt2m', '< $2M'], ['lt5m', '< $5M'], ['gt5m', '> $5M']]),
+    F('vcMajority', 'VC-majority owned?', [['yes', 'Yes'], ['no', 'No']]),
+    F('usOwned', 'Majority U.S.-owned?', [['yes', 'Yes'], ['no', 'No']]),
+    F('founderUSPerson', 'Founder a U.S. citizen or PR?', [['yes', 'Yes'], ['no', 'No']]),
+    F('sedi', 'SEDI / rural status', [['sedi', 'SEDI-owned'], ['rural', 'Rural'], ['both', 'Both'], ['none', 'Neither']]),
+    F('hasSbirPhaseI', 'Won an SBIR/STTR Phase I?', [['yes', 'Yes'], ['no', 'No']]),
+    F('hasPrototype', 'Working prototype?', [['yes', 'Yes'], ['no', 'No']]),
+  ];
+  function fieldsForSchool() {
+    const used = new Set(); GR.forEach(g => (g.rules || []).forEach(r => used.add(r.field)));
+    return FIELD_DEFS.filter(f => used.has(f.id));
   }
   function startupView(id) {
     const c = byId(CO, id); if (!c) return notFound();
@@ -136,7 +207,7 @@ document.addEventListener('DOMContentLoaded', () => {
         ${more.length ? `<div id="moreVcFits" style="display:none">${more.map(x => fitRow(x, c)).join('')}</div>
         <button class="btn btn-secondary btn-sm" id="moreVcFitsBtn" data-more="${more.length}">Show ${more.length} more match${more.length === 1 ? '' : 'es'}</button>` : ''}
       </div>
-      <div class="profile-section"><p class="section-label">Non-dilutive funding — preliminary screen</p>${grantRows(c.domains)}</div>
+      ${startupGrants(c)}
     </div>`;
   }
 
@@ -172,9 +243,17 @@ document.addEventListener('DOMContentLoaded', () => {
   }
   function grantsView() {
     document.body.classList.add('compact-hero');
-    return `<div class="catalog-section"><div class="catalog-header"><h2>Grant and prize programs</h2>${back}</div>
-      ${GR.map(g => `<div class="vc-fit-row"><div class="vc-fit-main"><span class="vc-fit-name">${esc(g.name)}</span>${g.domains.map(pill).join('')}</div>
-      <div class="vc-fit-detail">${esc(g.note)} Fits: ${CO.filter(c => g.domains.some(d => c.domains.includes(d))).map(c => esc(c.name)).join(', ')}.</div></div>`).join('')}</div>`;
+    const ans = grantAnswers(), fields = fieldsForSchool(), has = Object.keys(ans).length > 0;
+    const form = fields.map(f => `<label class="gf"><span>${esc(subTok(f.label))}</span>
+      <select data-gf="${f.id}"><option value="">—</option>${f.opts.map(o => `<option value="${o.v}"${ans[f.id] === o.v ? ' selected' : ''}>${esc(o.l)}</option>`).join('')}</select></label>`).join('');
+    const body = has
+      ? grantScreen(Grants.evaluateAll(GR, ans, GCTX), ['ideation', 'forming'].includes(ans.ventureStage))
+      : `<p class="section-label">All ${GR.length} programs</p><div class="grant-cards">${GR.map(g => grantCard({ grant: g, status: null, notes: [] })).join('')}</div>`;
+    return `<div class="catalog-section"><div class="catalog-header"><h2>Grant &amp; prize checker</h2>${back}</div>
+      <p class="tech-profile-desc">Answer what you can — blanks become “to confirm.” ${has ? `Screening against all ${GR.length} programs. Nothing is filtered: ineligible programs are collapsed below.` : `An empty form browses all ${GR.length} programs.`}</p>
+      <div class="grant-form">${form}</div>
+      <div class="grant-form-actions"><button class="btn btn-secondary btn-sm" id="gClear">Clear answers</button></div>
+      ${body}</div>`;
   }
   function methodView() {
     document.body.classList.add('compact-hero');
@@ -191,7 +270,7 @@ document.addEventListener('DOMContentLoaded', () => {
       <ul><li>Portfolios here are a few companies per firm verified in public sources, so portfolio scores run conservative.</li>
       <li>Firms marked "profile unverified" have stage and sector focus inferred from their deals, not confirmed on their own site.</li>
       ${CFG.features.pitchbookUpload ? '<li>The upload button reads a PitchBook "Search Result Columns" investor export in your browser and updates stage, check size and sectors. The file is never saved or sent.</li>' : ''}
-      <li>Grant programs are matched on sector only.</li></ul>
+      <li>Grant programs are screened against your answers in the grant checker; unanswered questions count as “to confirm” (Likely) rather than against you, and nothing is filtered — ineligible programs are just collapsed.</li></ul>
       <p class="section-label">Sources</p>
       <ol class="src-list">${Object.entries(SRC).map(([u, t]) => `<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a></li>`).join('')}</ol></div>`;
   }
@@ -206,18 +285,27 @@ document.addEventListener('DOMContentLoaded', () => {
     else if ((m = h.match(/^#\/domain\/(\w+)/))) html = DOM[m[1]] ? listView(DOM[m[1]], CO.filter(c => c.domains.includes(m[1]))) : notFound();
     else if (h === '#/all') html = listView(COPY.allTitle, CO);
     else if (h === '#/investors') html = investorsView();
-    else if (h === '#/grants') html = grantsView();
+    else if (h.startsWith('#/grants')) html = grantsView();
     else if (h === '#/method') html = methodView();
     else html = catalog();
     $('view').innerHTML = html;
-    if (h !== '#/' && h !== '') window.scrollTo(0, 0);
+    if (h !== '#/' && h !== '' && !h.startsWith('#/grants')) window.scrollTo(0, 0);
   }
   window.addEventListener('hashchange', route);
+
+  // grant-checker: a changed answer rewrites the hash (which re-renders, keeping state in the URL)
+  document.addEventListener('change', e => {
+    if (!e.target.matches('[data-gf]')) return;
+    const o = {};
+    document.querySelectorAll('[data-gf]').forEach(s => { if (s.value) o[s.dataset.gf] = s.value; });
+    location.hash = Object.keys(o).length ? '#/grants?' + new URLSearchParams(o).toString() : '#/grants';
+  });
 
   document.addEventListener('click', e => {
     const g = e.target.closest('[data-go]'); if (g) { e.stopPropagation(); location.hash = g.dataset.go; $('suggest').style.display = 'none'; return; }
     const p = e.target.closest('[data-prev]'); if (p) return preview(p.dataset.prev);
     const d = e.target.closest('[data-dl]'); if (d) return download(d.dataset.dl);
+    if (e.target.id === 'gClear') { location.hash = '#/grants'; return; }
     if (e.target.id === 'moreVcFitsBtn') {
       const more = $('moreVcFits'), hidden = more.style.display === 'none';
       more.style.display = hidden ? '' : 'none';

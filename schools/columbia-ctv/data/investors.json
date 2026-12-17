@@ -1,0 +1,1366 @@
+[
+  {
+    "id": "2-0-ventures",
+    "name": "2.0 Ventures",
+    "location": "",
+    "stages": [
+      "seed"
+    ],
+    "check": null,
+    "primary": [
+      "ai",
+      "cyber"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed HacWare (columbia lab-to-market accelerator alum).",
+    "profileVerified": false,
+    "profileSources": [
+      "https://www.channelfutures.com/security/hacware-takes-2-3m-in-seed-funding-to-stop-identity-theft-and-data-breaches-caused-by-phishing"
+    ],
+    "portfolio": [
+      {
+        "company": "HacWare",
+        "domains": [
+          "cyber",
+          "ai"
+        ],
+        "stage": "seed",
+        "source": "https://www.channelfutures.com/security/hacware-takes-2-3m-in-seed-funding-to-stop-identity-theft-and-data-breaches-caused-by-phishing",
+        "homeDeal": {
+          "program": "Columbia Lab-to-Market accelerator alum",
+          "round": "Seed $2.3M",
+          "year": 2022
+        }
+      }
+    ]
+  },
+  {
+    "id": "addition",
+    "name": "Addition",
+    "location": "New York, NY",
+    "stages": [
+      "A"
+    ],
+    "check": null,
+    "primary": [
+      "ai",
+      "robot"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Xscape Photonics (columbia spinout).",
+    "profileVerified": false,
+    "profileSources": [
+      "https://www.businesswire.com/news/home/20260311692947/en"
+    ],
+    "portfolio": [
+      {
+        "company": "Xscape Photonics",
+        "domains": [
+          "ai",
+          "robot"
+        ],
+        "stage": "A",
+        "source": "https://www.businesswire.com/news/home/20260311692947/en",
+        "homeDeal": {
+          "program": "Columbia spinout",
+          "round": "Series A extension $37M (lead)",
+          "year": 2026
+        }
+      }
+    ]
+  },
+  {
+    "id": "alexandria-venture-investments",
+    "name": "Alexandria Venture Investments",
+    "location": "Pasadena, CA",
+    "stages": [
+      "A"
+    ],
+    "check": null,
+    "primary": [
+      "bio",
+      "neuro"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Nilo Therapeutics (columbia spinout).",
+    "profileVerified": false,
+    "profileSources": [
+      "https://www.aap.com.au/aapreleases/globenewswire9542136/"
+    ],
+    "portfolio": [
+      {
+        "company": "Nilo Therapeutics",
+        "domains": [
+          "bio",
+          "neuro"
+        ],
+        "stage": "A",
+        "source": "https://www.aap.com.au/aapreleases/globenewswire9542136/",
+        "homeDeal": {
+          "program": "Columbia spinout",
+          "round": "Series A $101M",
+          "year": 2025
+        }
+      }
+    ]
+  },
+  {
+    "id": "alleycorp",
+    "name": "AlleyCorp",
+    "location": "New York, NY",
+    "stages": [
+      "seed"
+    ],
+    "check": null,
+    "primary": [
+      "bio"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Pathway Labs (columbia spinout).",
+    "profileVerified": false,
+    "profileSources": [
+      "https://jobs.alleycorp.com/companies/syenex/jobs/38952816-share-your-resume"
+    ],
+    "portfolio": [
+      {
+        "company": "Pathway Labs (EchoNext; listed as Pathwai on CTV)",
+        "domains": [
+          "dh",
+          "ai"
+        ],
+        "stage": "seed",
+        "source": "https://www.businesswire.com/news/home/20260623150207/en/",
+        "homeDeal": {
+          "program": "Columbia spinout",
+          "round": "Seed $8.5M (co-lead)",
+          "year": 2026
+        }
+      }
+    ]
+  },
+  {
+    "id": "altair",
+    "name": "Altair",
+    "location": "",
+    "stages": [
+      "seed"
+    ],
+    "check": null,
+    "primary": [
+      "ai",
+      "robot"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Xscape Photonics (columbia spinout).",
+    "profileVerified": false,
+    "profileSources": [
+      "https://optics.org/news/15/10/27"
+    ],
+    "portfolio": [
+      {
+        "company": "Xscape Photonics",
+        "domains": [
+          "ai",
+          "robot"
+        ],
+        "stage": "seed",
+        "source": "https://optics.org/news/15/10/27",
+        "homeDeal": {
+          "program": "Columbia spinout",
+          "round": "Seed $10M (lead) + Series A",
+          "year": 2022
+        }
+      }
+    ]
+  },
+  {
+    "id": "amazon-alexa-fund",
+    "name": "Amazon Alexa Fund",
+    "location": "Seattle, WA",
+    "stages": [
+      "seed"
+    ],
+    "check": null,
+    "primary": [
+      "ai"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Geopipe (columbia lab-to-market accelerator alum).",
+    "profileVerified": false,
+    "profileSources": [
+      "https://www.cgarchitect.com/features/articles/ffdd2a1a-geopipe-raises-2-4m-seed-round"
+    ],
+    "portfolio": [
+      {
+        "company": "Geopipe",
+        "domains": [
+          "ai"
+        ],
+        "stage": "seed",
+        "source": "https://www.cgarchitect.com/features/articles/ffdd2a1a-geopipe-raises-2-4m-seed-round",
+        "homeDeal": {
+          "program": "Columbia Lab-to-Market accelerator alum",
+          "round": "Seed $2.4M",
+          "year": 2021
+        }
+      }
+    ]
+  },
+  {
+    "id": "ame-cloud-ventures",
+    "name": "AME Cloud Ventures",
+    "location": "Palo Alto, CA",
+    "stages": [
+      "seed"
+    ],
+    "check": null,
+    "primary": [
+      "ai"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Geopipe (columbia lab-to-market accelerator alum).",
+    "profileVerified": false,
+    "profileSources": [
+      "https://www.cgarchitect.com/features/articles/ffdd2a1a-geopipe-raises-2-4m-seed-round"
+    ],
+    "portfolio": [
+      {
+        "company": "Geopipe",
+        "domains": [
+          "ai"
+        ],
+        "stage": "seed",
+        "source": "https://www.cgarchitect.com/features/articles/ffdd2a1a-geopipe-raises-2-4m-seed-round",
+        "homeDeal": {
+          "program": "Columbia Lab-to-Market accelerator alum",
+          "round": "Seed $2.4M",
+          "year": 2021
+        }
+      }
+    ]
+  },
+  {
+    "id": "aura-innovation-fund",
+    "name": "Aura Innovation Fund",
+    "location": "",
+    "stages": [
+      "seed"
+    ],
+    "check": null,
+    "primary": [
+      "ai",
+      "cyber"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed HacWare (columbia lab-to-market accelerator alum).",
+    "profileVerified": false,
+    "profileSources": [
+      "https://www.channelfutures.com/security/hacware-takes-2-3m-in-seed-funding-to-stop-identity-theft-and-data-breaches-caused-by-phishing"
+    ],
+    "portfolio": [
+      {
+        "company": "HacWare",
+        "domains": [
+          "cyber",
+          "ai"
+        ],
+        "stage": "seed",
+        "source": "https://www.channelfutures.com/security/hacware-takes-2-3m-in-seed-funding-to-stop-identity-theft-and-data-breaches-caused-by-phishing",
+        "homeDeal": {
+          "program": "Columbia Lab-to-Market accelerator alum",
+          "round": "Seed $2.3M",
+          "year": 2022
+        }
+      }
+    ]
+  },
+  {
+    "id": "breyer-capital",
+    "name": "Breyer Capital",
+    "location": "Palo Alto & New York",
+    "stages": [
+      "seed",
+      "A",
+      "B"
+    ],
+    "check": null,
+    "primary": [
+      "ai",
+      "dh"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Pathway Labs (columbia spinout).",
+    "profileVerified": false,
+    "profileSources": [],
+    "portfolio": [
+      {
+        "company": "Pathway Labs (EchoNext; listed as Pathwai on CTV)",
+        "domains": [
+          "dh",
+          "ai"
+        ],
+        "stage": "seed",
+        "source": "https://www.businesswire.com/news/home/20260623150207/en/",
+        "homeDeal": {
+          "program": "Columbia spinout",
+          "round": "Seed $8.5M (co-lead)",
+          "year": 2026
+        }
+      }
+    ]
+  },
+  {
+    "id": "catalus-capital",
+    "name": "Catalus Capital",
+    "location": "",
+    "stages": [
+      "seed"
+    ],
+    "check": null,
+    "primary": [
+      "energy"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed XL Batteries (columbia spinout).",
+    "profileVerified": false,
+    "profileSources": [
+      "https://www.citybiz.co/article/385822/catalus-capital-leads-10m-seed-2-funding-for-xl-batteries/"
+    ],
+    "portfolio": [
+      {
+        "company": "XL Batteries",
+        "domains": [
+          "energy"
+        ],
+        "stage": "seed",
+        "source": "https://www.citybiz.co/article/385822/catalus-capital-leads-10m-seed-2-funding-for-xl-batteries/",
+        "homeDeal": {
+          "program": "Columbia spinout",
+          "round": "Seed-2 $10M (lead)",
+          "year": 2023
+        }
+      }
+    ]
+  },
+  {
+    "id": "chai-angels",
+    "name": "Chai Angels",
+    "location": "",
+    "stages": [
+      "seed"
+    ],
+    "check": null,
+    "primary": [
+      "ai",
+      "cyber"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed HacWare (columbia lab-to-market accelerator alum).",
+    "profileVerified": false,
+    "profileSources": [
+      "https://www.channelfutures.com/security/hacware-takes-2-3m-in-seed-funding-to-stop-identity-theft-and-data-breaches-caused-by-phishing"
+    ],
+    "portfolio": [
+      {
+        "company": "HacWare",
+        "domains": [
+          "cyber",
+          "ai"
+        ],
+        "stage": "seed",
+        "source": "https://www.channelfutures.com/security/hacware-takes-2-3m-in-seed-funding-to-stop-identity-theft-and-data-breaches-caused-by-phishing",
+        "homeDeal": {
+          "program": "Columbia Lab-to-Market accelerator alum",
+          "round": "Seed $2.3M",
+          "year": 2022
+        }
+      }
+    ]
+  },
+  {
+    "id": "cisco-investments",
+    "name": "Cisco Investments",
+    "location": "San Jose, CA",
+    "stages": [
+      "A"
+    ],
+    "check": null,
+    "primary": [
+      "ai",
+      "robot"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Xscape Photonics (columbia spinout).",
+    "profileVerified": false,
+    "profileSources": [
+      "https://www.businesswire.com/news/home/20241015348729/en/Xscape-Photonics-Raises-$44-Million-Series-A-to-Reimagine-the-AI-Data-Center"
+    ],
+    "portfolio": [
+      {
+        "company": "Xscape Photonics",
+        "domains": [
+          "ai",
+          "robot"
+        ],
+        "stage": "A",
+        "source": "https://www.businesswire.com/news/home/20241015348729/en/Xscape-Photonics-Raises-$44-Million-Series-A-to-Reimagine-the-AI-Data-Center",
+        "homeDeal": {
+          "program": "Columbia spinout",
+          "round": "Series A $44M",
+          "year": 2024
+        }
+      }
+    ]
+  },
+  {
+    "id": "collaborative-fund",
+    "name": "Collaborative Fund",
+    "location": "New York, NY",
+    "stages": [
+      "pre-seed"
+    ],
+    "check": null,
+    "primary": [
+      "energy"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Turnover Labs (columbia spinout).",
+    "profileVerified": false,
+    "profileSources": [
+      "https://techcrunch.com/2024/10/22/turnover-labs-is-helping-chemical-plants-to-reuse-their-waste-co2/"
+    ],
+    "portfolio": [
+      {
+        "company": "Turnover Labs",
+        "domains": [
+          "energy"
+        ],
+        "stage": "pre-seed",
+        "source": "https://techcrunch.com/2024/10/22/turnover-labs-is-helping-chemical-plants-to-reuse-their-waste-co2/",
+        "homeDeal": {
+          "program": "Columbia spinout",
+          "round": "Pre-seed $1.4M",
+          "year": 2024
+        }
+      }
+    ]
+  },
+  {
+    "id": "dcvc-bio",
+    "name": "DCVC Bio",
+    "location": "Palo Alto, CA",
+    "stages": [
+      "A"
+    ],
+    "check": null,
+    "primary": [
+      "bio",
+      "neuro"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Nilo Therapeutics (columbia spinout).",
+    "profileVerified": false,
+    "profileSources": [
+      "https://www.aap.com.au/aapreleases/globenewswire9542136/"
+    ],
+    "portfolio": [
+      {
+        "company": "Nilo Therapeutics",
+        "domains": [
+          "bio",
+          "neuro"
+        ],
+        "stage": "A",
+        "source": "https://www.aap.com.au/aapreleases/globenewswire9542136/",
+        "homeDeal": {
+          "program": "Columbia spinout",
+          "round": "Series A $101M (co-lead)",
+          "year": 2025
+        }
+      }
+    ]
+  },
+  {
+    "id": "elevate-capital",
+    "name": "Elevate Capital",
+    "location": "Portland, OR",
+    "stages": [
+      "seed"
+    ],
+    "check": null,
+    "primary": [
+      "ai",
+      "cyber"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed HacWare (columbia lab-to-market accelerator alum).",
+    "profileVerified": false,
+    "profileSources": [
+      "https://www.channelfutures.com/security/hacware-takes-2-3m-in-seed-funding-to-stop-identity-theft-and-data-breaches-caused-by-phishing"
+    ],
+    "portfolio": [
+      {
+        "company": "HacWare",
+        "domains": [
+          "cyber",
+          "ai"
+        ],
+        "stage": "seed",
+        "source": "https://www.channelfutures.com/security/hacware-takes-2-3m-in-seed-funding-to-stop-identity-theft-and-data-breaches-caused-by-phishing",
+        "homeDeal": {
+          "program": "Columbia Lab-to-Market accelerator alum",
+          "round": "Seed $2.3M (lead)",
+          "year": 2022
+        }
+      }
+    ]
+  },
+  {
+    "id": "fathom-fund",
+    "name": "Fathom Fund",
+    "location": "",
+    "stages": [
+      "A"
+    ],
+    "check": null,
+    "primary": [
+      "ai",
+      "robot"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Xscape Photonics (columbia spinout).",
+    "profileVerified": false,
+    "profileSources": [
+      "https://www.businesswire.com/news/home/20241015348729/en/Xscape-Photonics-Raises-$44-Million-Series-A-to-Reimagine-the-AI-Data-Center"
+    ],
+    "portfolio": [
+      {
+        "company": "Xscape Photonics",
+        "domains": [
+          "ai",
+          "robot"
+        ],
+        "stage": "A",
+        "source": "https://www.businesswire.com/news/home/20241015348729/en/Xscape-Photonics-Raises-$44-Million-Series-A-to-Reimagine-the-AI-Data-Center",
+        "homeDeal": {
+          "program": "Columbia spinout",
+          "round": "Series A $44M",
+          "year": 2024
+        }
+      }
+    ]
+  },
+  {
+    "id": "fly-ventures",
+    "name": "Fly Ventures",
+    "location": "Berlin, Germany",
+    "stages": [
+      "pre-seed"
+    ],
+    "check": null,
+    "primary": [
+      "ai",
+      "robot"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Tangent Robotics (columbia spinout).",
+    "profileVerified": false,
+    "profileSources": [
+      "https://www.financialcontent.com/article/bizwire-2026-9-30-tangent-robotics-raises-45m-in-pre-seed-funding-to-advance-fine-motor-skills-for-robot-dexterity"
+    ],
+    "portfolio": [
+      {
+        "company": "Tangent Robotics",
+        "domains": [
+          "robot",
+          "ai"
+        ],
+        "stage": "pre-seed",
+        "source": "https://www.financialcontent.com/article/bizwire-2026-9-30-tangent-robotics-raises-45m-in-pre-seed-funding-to-advance-fine-motor-skills-for-robot-dexterity",
+        "homeDeal": {
+          "program": "Columbia spinout",
+          "round": "Pre-seed $4.5M (co-lead)",
+          "year": 2026
+        }
+      }
+    ]
+  },
+  {
+    "id": "gc-ventures",
+    "name": "GC Ventures",
+    "location": "",
+    "stages": [
+      "pre-seed"
+    ],
+    "check": null,
+    "primary": [
+      "energy"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Turnover Labs (columbia spinout).",
+    "profileVerified": false,
+    "profileSources": [
+      "https://techcrunch.com/2024/10/22/turnover-labs-is-helping-chemical-plants-to-reuse-their-waste-co2/"
+    ],
+    "portfolio": [
+      {
+        "company": "Turnover Labs",
+        "domains": [
+          "energy"
+        ],
+        "stage": "pre-seed",
+        "source": "https://techcrunch.com/2024/10/22/turnover-labs-is-helping-chemical-plants-to-reuse-their-waste-co2/",
+        "homeDeal": {
+          "program": "Columbia spinout",
+          "round": "Pre-seed $1.4M (co-lead)",
+          "year": 2024
+        }
+      }
+    ]
+  },
+  {
+    "id": "gigascale-capital",
+    "name": "Gigascale Capital",
+    "location": "Menlo Park, CA",
+    "stages": [
+      "pre-seed"
+    ],
+    "check": null,
+    "primary": [
+      "energy"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Turnover Labs (columbia spinout).",
+    "profileVerified": false,
+    "profileSources": [
+      "https://techcrunch.com/2024/10/22/turnover-labs-is-helping-chemical-plants-to-reuse-their-waste-co2/"
+    ],
+    "portfolio": [
+      {
+        "company": "Turnover Labs",
+        "domains": [
+          "energy"
+        ],
+        "stage": "pre-seed",
+        "source": "https://techcrunch.com/2024/10/22/turnover-labs-is-helping-chemical-plants-to-reuse-their-waste-co2/",
+        "homeDeal": {
+          "program": "Columbia spinout",
+          "round": "Pre-seed $1.4M",
+          "year": 2024
+        }
+      }
+    ]
+  },
+  {
+    "id": "iag-capital-partners",
+    "name": "IAG Capital Partners",
+    "location": "",
+    "stages": [
+      "A"
+    ],
+    "check": null,
+    "primary": [
+      "ai",
+      "robot"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Xscape Photonics (columbia spinout).",
+    "profileVerified": false,
+    "profileSources": [
+      "https://www.businesswire.com/news/home/20241015348729/en/Xscape-Photonics-Raises-$44-Million-Series-A-to-Reimagine-the-AI-Data-Center"
+    ],
+    "portfolio": [
+      {
+        "company": "Xscape Photonics",
+        "domains": [
+          "ai",
+          "robot"
+        ],
+        "stage": "A",
+        "source": "https://www.businesswire.com/news/home/20241015348729/en/Xscape-Photonics-Raises-$44-Million-Series-A-to-Reimagine-the-AI-Data-Center",
+        "homeDeal": {
+          "program": "Columbia spinout",
+          "round": "Series A $44M (lead)",
+          "year": 2024
+        }
+      }
+    ]
+  },
+  {
+    "id": "impact-science-ventures",
+    "name": "Impact Science Ventures",
+    "location": "",
+    "stages": [
+      "pre-seed"
+    ],
+    "check": null,
+    "primary": [
+      "energy"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Turnover Labs (columbia spinout).",
+    "profileVerified": false,
+    "profileSources": [
+      "https://techcrunch.com/2024/10/22/turnover-labs-is-helping-chemical-plants-to-reuse-their-waste-co2/"
+    ],
+    "portfolio": [
+      {
+        "company": "Turnover Labs",
+        "domains": [
+          "energy"
+        ],
+        "stage": "pre-seed",
+        "source": "https://techcrunch.com/2024/10/22/turnover-labs-is-helping-chemical-plants-to-reuse-their-waste-co2/",
+        "homeDeal": {
+          "program": "Columbia spinout",
+          "round": "Pre-seed $1.4M",
+          "year": 2024
+        }
+      }
+    ]
+  },
+  {
+    "id": "kyra-ventures",
+    "name": "Kyra Ventures",
+    "location": "",
+    "stages": [
+      "A"
+    ],
+    "check": null,
+    "primary": [
+      "ai",
+      "robot"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Xscape Photonics (columbia spinout).",
+    "profileVerified": false,
+    "profileSources": [
+      "https://www.businesswire.com/news/home/20241015348729/en/Xscape-Photonics-Raises-$44-Million-Series-A-to-Reimagine-the-AI-Data-Center"
+    ],
+    "portfolio": [
+      {
+        "company": "Xscape Photonics",
+        "domains": [
+          "ai",
+          "robot"
+        ],
+        "stage": "A",
+        "source": "https://www.businesswire.com/news/home/20241015348729/en/Xscape-Photonics-Raises-$44-Million-Series-A-to-Reimagine-the-AI-Data-Center",
+        "homeDeal": {
+          "program": "Columbia spinout",
+          "round": "Series A $44M",
+          "year": 2024
+        }
+      }
+    ]
+  },
+  {
+    "id": "lifex-ventures",
+    "name": "LifeX Ventures",
+    "location": "",
+    "stages": [
+      "A"
+    ],
+    "check": null,
+    "primary": [
+      "ai",
+      "robot"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Xscape Photonics (columbia spinout).",
+    "profileVerified": false,
+    "profileSources": [
+      "https://www.businesswire.com/news/home/20241015348729/en/Xscape-Photonics-Raises-$44-Million-Series-A-to-Reimagine-the-AI-Data-Center"
+    ],
+    "portfolio": [
+      {
+        "company": "Xscape Photonics",
+        "domains": [
+          "ai",
+          "robot"
+        ],
+        "stage": "A",
+        "source": "https://www.businesswire.com/news/home/20241015348729/en/Xscape-Photonics-Raises-$44-Million-Series-A-to-Reimagine-the-AI-Data-Center",
+        "homeDeal": {
+          "program": "Columbia spinout",
+          "round": "Series A $44M",
+          "year": 2024
+        }
+      }
+    ]
+  },
+  {
+    "id": "logos-fund",
+    "name": "Logos Fund",
+    "location": "",
+    "stages": [
+      "pre-seed"
+    ],
+    "check": null,
+    "primary": [
+      "ai",
+      "robot"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Tangent Robotics (columbia spinout).",
+    "profileVerified": false,
+    "profileSources": [
+      "https://theaiinsider.tech/2026/09/30/tangent-robotics-raises-4-5m-in-pre-seed-funding-to-develop-fine-motor-skills-for-robot-hands/"
+    ],
+    "portfolio": [
+      {
+        "company": "Tangent Robotics",
+        "domains": [
+          "robot",
+          "ai"
+        ],
+        "stage": "pre-seed",
+        "source": "https://theaiinsider.tech/2026/09/30/tangent-robotics-raises-4-5m-in-pre-seed-funding-to-develop-fine-motor-skills-for-robot-hands/",
+        "homeDeal": {
+          "program": "Columbia spinout",
+          "round": "Pre-seed $4.5M",
+          "year": 2026
+        }
+      }
+    ]
+  },
+  {
+    "id": "lux-capital",
+    "name": "Lux Capital",
+    "location": "New York & Menlo Park",
+    "stages": [
+      "seed",
+      "A",
+      "B"
+    ],
+    "check": {
+      "min": 1,
+      "max": 15
+    },
+    "primary": [
+      "robot",
+      "neuro",
+      "bio",
+      "ai"
+    ],
+    "secondary": [
+      "dh",
+      "energy"
+    ],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Nilo Therapeutics (columbia spinout).",
+    "profileVerified": true,
+    "profileSources": [
+      "https://techcrunch.com/2026/01/07/lux-capital-lands-1-5-billion-for-its-largest-fund-ever",
+      "https://www.vcbacked.co/directory/investors/lux-capital/medical",
+      "https://www.vcbacked.co/directory/investors/lux-capital?page=3"
+    ],
+    "portfolio": [
+      {
+        "company": "Nilo Therapeutics",
+        "domains": [
+          "bio",
+          "neuro"
+        ],
+        "stage": "A",
+        "source": "https://www.aap.com.au/aapreleases/globenewswire9542136/",
+        "homeDeal": {
+          "program": "Columbia spinout",
+          "round": "Series A $101M (co-lead)",
+          "year": 2025
+        }
+      }
+    ]
+  },
+  {
+    "id": "matrix-partners",
+    "name": "Matrix Partners",
+    "location": "Cambridge, MA",
+    "stages": [
+      "seed"
+    ],
+    "check": null,
+    "primary": [
+      "ai"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Geopipe (columbia lab-to-market accelerator alum).",
+    "profileVerified": false,
+    "profileSources": [
+      "https://www.cgarchitect.com/features/articles/ffdd2a1a-geopipe-raises-2-4m-seed-round"
+    ],
+    "portfolio": [
+      {
+        "company": "Geopipe",
+        "domains": [
+          "ai"
+        ],
+        "stage": "seed",
+        "source": "https://www.cgarchitect.com/features/articles/ffdd2a1a-geopipe-raises-2-4m-seed-round",
+        "homeDeal": {
+          "program": "Columbia Lab-to-Market accelerator alum",
+          "round": "Seed $2.4M",
+          "year": 2021
+        }
+      }
+    ]
+  },
+  {
+    "id": "nvidia",
+    "name": "NVIDIA",
+    "location": "Santa Clara, CA",
+    "stages": [
+      "A"
+    ],
+    "check": null,
+    "primary": [
+      "ai",
+      "robot"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Xscape Photonics (columbia spinout).",
+    "profileVerified": false,
+    "profileSources": [
+      "https://www.businesswire.com/news/home/20241015348729/en/Xscape-Photonics-Raises-$44-Million-Series-A-to-Reimagine-the-AI-Data-Center"
+    ],
+    "portfolio": [
+      {
+        "company": "Xscape Photonics",
+        "domains": [
+          "ai",
+          "robot"
+        ],
+        "stage": "A",
+        "source": "https://www.businesswire.com/news/home/20241015348729/en/Xscape-Photonics-Raises-$44-Million-Series-A-to-Reimagine-the-AI-Data-Center",
+        "homeDeal": {
+          "program": "Columbia spinout",
+          "round": "Series A $44M + extension",
+          "year": 2024
+        }
+      }
+    ]
+  },
+  {
+    "id": "osage-university-partners",
+    "name": "Osage University Partners",
+    "location": "Bala Cynwyd, PA",
+    "stages": [
+      "A"
+    ],
+    "check": null,
+    "primary": [
+      "ai",
+      "robot"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Xscape Photonics (columbia spinout).",
+    "profileVerified": false,
+    "profileSources": [
+      "https://www.businesswire.com/news/home/20241015348729/en/Xscape-Photonics-Raises-$44-Million-Series-A-to-Reimagine-the-AI-Data-Center"
+    ],
+    "portfolio": [
+      {
+        "company": "Xscape Photonics",
+        "domains": [
+          "ai",
+          "robot"
+        ],
+        "stage": "A",
+        "source": "https://www.businesswire.com/news/home/20241015348729/en/Xscape-Photonics-Raises-$44-Million-Series-A-to-Reimagine-the-AI-Data-Center",
+        "homeDeal": {
+          "program": "Columbia spinout",
+          "round": "Series A $44M",
+          "year": 2024
+        }
+      }
+    ]
+  },
+  {
+    "id": "pace-ventures",
+    "name": "Pace Ventures",
+    "location": "",
+    "stages": [
+      "pre-seed"
+    ],
+    "check": null,
+    "primary": [
+      "energy"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Turnover Labs (columbia spinout).",
+    "profileVerified": false,
+    "profileSources": [
+      "https://techcrunch.com/2024/10/22/turnover-labs-is-helping-chemical-plants-to-reuse-their-waste-co2/"
+    ],
+    "portfolio": [
+      {
+        "company": "Turnover Labs",
+        "domains": [
+          "energy"
+        ],
+        "stage": "pre-seed",
+        "source": "https://techcrunch.com/2024/10/22/turnover-labs-is-helping-chemical-plants-to-reuse-their-waste-co2/",
+        "homeDeal": {
+          "program": "Columbia spinout",
+          "round": "Pre-seed $1.4M (co-lead)",
+          "year": 2024
+        }
+      }
+    ]
+  },
+  {
+    "id": "sandy-spring-climate-partners",
+    "name": "Sandy Spring Climate Partners",
+    "location": "",
+    "stages": [
+      "pre-seed"
+    ],
+    "check": null,
+    "primary": [
+      "energy"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Turnover Labs (columbia spinout).",
+    "profileVerified": false,
+    "profileSources": [
+      "https://techcrunch.com/2024/10/22/turnover-labs-is-helping-chemical-plants-to-reuse-their-waste-co2/"
+    ],
+    "portfolio": [
+      {
+        "company": "Turnover Labs",
+        "domains": [
+          "energy"
+        ],
+        "stage": "pre-seed",
+        "source": "https://techcrunch.com/2024/10/22/turnover-labs-is-helping-chemical-plants-to-reuse-their-waste-co2/",
+        "homeDeal": {
+          "program": "Columbia spinout",
+          "round": "Pre-seed $1.4M",
+          "year": 2024
+        }
+      }
+    ]
+  },
+  {
+    "id": "sip-global-partners",
+    "name": "SIP Global Partners",
+    "location": "New York, NY",
+    "stages": [
+      "seed"
+    ],
+    "check": null,
+    "primary": [
+      "energy"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed XL Batteries (columbia spinout).",
+    "profileVerified": false,
+    "profileSources": [
+      "https://www.citybiz.co/article/385822/catalus-capital-leads-10m-seed-2-funding-for-xl-batteries/"
+    ],
+    "portfolio": [
+      {
+        "company": "XL Batteries",
+        "domains": [
+          "energy"
+        ],
+        "stage": "seed",
+        "source": "https://www.citybiz.co/article/385822/catalus-capital-leads-10m-seed-2-funding-for-xl-batteries/",
+        "homeDeal": {
+          "program": "Columbia spinout",
+          "round": "Seed-2 $10M",
+          "year": 2023
+        }
+      }
+    ]
+  },
+  {
+    "id": "sosv",
+    "name": "SOSV (SOSV NY / HAX)",
+    "location": "New York & Newark",
+    "stages": [
+      "pre-seed",
+      "seed"
+    ],
+    "check": {
+      "min": 0.15,
+      "max": 0.5
+    },
+    "primary": [
+      "bio",
+      "robot"
+    ],
+    "secondary": [
+      "ag",
+      "energy",
+      "dh"
+    ],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Tessellate 2D (columbia spinout).",
+    "profileVerified": true,
+    "profileSources": [
+      "https://indiebio.co/we-are-sosv",
+      "https://sosv.com/iorganbio-emerges-from-stealth-with-2m-and-launches-the-1st-ai-powered-cell-manufacturing-platform/",
+      "https://indiebio.co/author/indiebio-team"
+    ],
+    "portfolio": [
+      {
+        "company": "Tessellate 2D",
+        "domains": [
+          "robot",
+          "energy"
+        ],
+        "stage": "seed",
+        "source": "https://sosv.com/company/tessellate2d/",
+        "homeDeal": {
+          "program": "Columbia spinout",
+          "round": "Seed",
+          "year": 2025
+        }
+      }
+    ]
+  },
+  {
+    "id": "sparked-ventures",
+    "name": "Sparked Ventures",
+    "location": "",
+    "stages": [
+      "pre-seed"
+    ],
+    "check": null,
+    "primary": [
+      "ai",
+      "robot"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Tangent Robotics (columbia spinout).",
+    "profileVerified": false,
+    "profileSources": [
+      "https://theaiinsider.tech/2026/09/30/tangent-robotics-raises-4-5m-in-pre-seed-funding-to-develop-fine-motor-skills-for-robot-hands/"
+    ],
+    "portfolio": [
+      {
+        "company": "Tangent Robotics",
+        "domains": [
+          "robot",
+          "ai"
+        ],
+        "stage": "pre-seed",
+        "source": "https://theaiinsider.tech/2026/09/30/tangent-robotics-raises-4-5m-in-pre-seed-funding-to-develop-fine-motor-skills-for-robot-hands/",
+        "homeDeal": {
+          "program": "Columbia spinout",
+          "round": "Pre-seed $4.5M",
+          "year": 2026
+        }
+      }
+    ]
+  },
+  {
+    "id": "the-column-group",
+    "name": "The Column Group",
+    "location": "San Francisco, CA",
+    "stages": [
+      "A"
+    ],
+    "check": null,
+    "primary": [
+      "bio",
+      "neuro"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Nilo Therapeutics (columbia spinout).",
+    "profileVerified": false,
+    "profileSources": [
+      "https://www.aap.com.au/aapreleases/globenewswire9542136/"
+    ],
+    "portfolio": [
+      {
+        "company": "Nilo Therapeutics",
+        "domains": [
+          "bio",
+          "neuro"
+        ],
+        "stage": "A",
+        "source": "https://www.aap.com.au/aapreleases/globenewswire9542136/",
+        "homeDeal": {
+          "program": "Columbia spinout",
+          "round": "Series A $101M (co-lead)",
+          "year": 2025
+        }
+      }
+    ]
+  },
+  {
+    "id": "toyota-ventures",
+    "name": "Toyota Ventures",
+    "location": "Los Altos, CA",
+    "stages": [
+      "pre-seed"
+    ],
+    "check": null,
+    "primary": [
+      "ai",
+      "robot"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Tangent Robotics (columbia spinout).",
+    "profileVerified": false,
+    "profileSources": [
+      "https://www.financialcontent.com/article/bizwire-2026-9-30-tangent-robotics-raises-45m-in-pre-seed-funding-to-advance-fine-motor-skills-for-robot-dexterity"
+    ],
+    "portfolio": [
+      {
+        "company": "Tangent Robotics",
+        "domains": [
+          "robot",
+          "ai"
+        ],
+        "stage": "pre-seed",
+        "source": "https://www.financialcontent.com/article/bizwire-2026-9-30-tangent-robotics-raises-45m-in-pre-seed-funding-to-advance-fine-motor-skills-for-robot-dexterity",
+        "homeDeal": {
+          "program": "Columbia spinout",
+          "round": "Pre-seed $4.5M (co-lead)",
+          "year": 2026
+        }
+      }
+    ]
+  },
+  {
+    "id": "village-global",
+    "name": "Village Global",
+    "location": "San Francisco, CA",
+    "stages": [
+      "seed"
+    ],
+    "check": null,
+    "primary": [
+      "ai"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Geopipe (columbia lab-to-market accelerator alum).",
+    "profileVerified": false,
+    "profileSources": [
+      "https://www.cgarchitect.com/features/articles/ffdd2a1a-geopipe-raises-2-4m-seed-round"
+    ],
+    "portfolio": [
+      {
+        "company": "Geopipe",
+        "domains": [
+          "ai"
+        ],
+        "stage": "seed",
+        "source": "https://www.cgarchitect.com/features/articles/ffdd2a1a-geopipe-raises-2-4m-seed-round",
+        "homeDeal": {
+          "program": "Columbia Lab-to-Market accelerator alum",
+          "round": "Seed $2.4M (lead)",
+          "year": 2021
+        }
+      }
+    ]
+  },
+  {
+    "id": "xerox-ventures",
+    "name": "Xerox Ventures",
+    "location": "Norwalk, CT",
+    "stages": [
+      "seed"
+    ],
+    "check": null,
+    "primary": [
+      "energy"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed XL Batteries (columbia spinout).",
+    "profileVerified": false,
+    "profileSources": [
+      "https://www.citybiz.co/article/385822/catalus-capital-leads-10m-seed-2-funding-for-xl-batteries/"
+    ],
+    "portfolio": [
+      {
+        "company": "XL Batteries",
+        "domains": [
+          "energy"
+        ],
+        "stage": "seed",
+        "source": "https://www.citybiz.co/article/385822/catalus-capital-leads-10m-seed-2-funding-for-xl-batteries/",
+        "homeDeal": {
+          "program": "Columbia spinout",
+          "round": "Seed-2 $10M",
+          "year": 2023
+        }
+      }
+    ]
+  }
+]

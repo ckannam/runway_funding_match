@@ -42,3 +42,10 @@ popular:
 
 features:
   pitchbookUpload: true
+
+grants:
+  state: NY
+  stateName: New York
+  city: New York City
+  university: Cornell
+  ttoName: Cornell Center for Technology Licensing

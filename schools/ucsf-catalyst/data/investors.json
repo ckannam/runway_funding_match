@@ -1,0 +1,258 @@
+[
+  {
+    "id": "andreessen-horowitz",
+    "name": "Andreessen Horowitz",
+    "location": "Menlo Park, CA",
+    "stages": [
+      "seed"
+    ],
+    "check": null,
+    "primary": [
+      "bio",
+      "neuro"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Kopra Bio.",
+    "profileVerified": false,
+    "profileSources": [
+      "https://www.techtimes.com/articles/318506/20260616/glioblastoma-treatment-ucsf-startup-turns-brain-tumors-immune-cell-factories.htm"
+    ],
+    "portfolio": [
+      {
+        "company": "Kopra Bio",
+        "domains": [
+          "bio",
+          "neuro"
+        ],
+        "stage": "seed",
+        "source": "https://www.techtimes.com/articles/318506/20260616/glioblastoma-treatment-ucsf-startup-turns-brain-tumors-immune-cell-factories.htm",
+        "homeDeal": {
+          "program": "UCSF Catalyst-funded spinout",
+          "round": "Seed $9.1M",
+          "year": 2026
+        }
+      }
+    ]
+  },
+  {
+    "id": "dolby-family-ventures",
+    "name": "Dolby Family Ventures",
+    "location": "",
+    "stages": [
+      "seed"
+    ],
+    "check": null,
+    "primary": [
+      "ai",
+      "neuro"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Montara Therapeutics.",
+    "profileVerified": false,
+    "profileSources": [
+      "https://www.businesswire.com/news/home/20220630005091/en"
+    ],
+    "portfolio": [
+      {
+        "company": "Montara Therapeutics",
+        "domains": [
+          "bio",
+          "neuro"
+        ],
+        "stage": "seed",
+        "source": "https://innovation.ucsf.edu/media/news/montara-therapeutics-closes-20m-oversubscribed-seed-expansion-appoints-troy-wilson",
+        "homeDeal": {
+          "program": "UCSF spinout",
+          "round": "Seed expansion",
+          "year": 2025
+        }
+      }
+    ]
+  },
+  {
+    "id": "kdt-ventures",
+    "name": "KdT Ventures",
+    "location": "Austin, TX",
+    "stages": [
+      "seed"
+    ],
+    "check": null,
+    "primary": [
+      "bio"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Montara Therapeutics.",
+    "profileVerified": false,
+    "profileSources": [
+      "https://www.invo.northwestern.edu/about/events/syn-bio-2.0-program-2022-small2.pdf"
+    ],
+    "portfolio": [
+      {
+        "company": "Montara Therapeutics",
+        "domains": [
+          "bio",
+          "neuro"
+        ],
+        "stage": "seed",
+        "source": "https://innovation.ucsf.edu/media/news/montara-therapeutics-closes-20m-oversubscribed-seed-expansion-appoints-troy-wilson",
+        "homeDeal": {
+          "program": "UCSF spinout",
+          "round": "Seed expansion",
+          "year": 2025
+        }
+      }
+    ]
+  },
+  {
+    "id": "sv-health-investors",
+    "name": "SV Health Investors",
+    "location": "Boston, MA",
+    "stages": [
+      "seed"
+    ],
+    "check": null,
+    "primary": [
+      "bio",
+      "neuro"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Montara Therapeutics.",
+    "profileVerified": false,
+    "profileSources": [
+      "https://innovation.ucsf.edu/media/news/montara-therapeutics-closes-20m-oversubscribed-seed-expansion-appoints-troy-wilson"
+    ],
+    "portfolio": [
+      {
+        "company": "Montara Therapeutics",
+        "domains": [
+          "bio",
+          "neuro"
+        ],
+        "stage": "seed",
+        "source": "https://innovation.ucsf.edu/media/news/montara-therapeutics-closes-20m-oversubscribed-seed-expansion-appoints-troy-wilson",
+        "homeDeal": {
+          "program": "UCSF spinout",
+          "round": "Seed $8M (lead) + $20M expansion",
+          "year": 2025
+        }
+      }
+    ]
+  },
+  {
+    "id": "the-column-group",
+    "name": "The Column Group",
+    "location": "San Francisco, CA",
+    "stages": [
+      "A"
+    ],
+    "check": null,
+    "primary": [
+      "bio",
+      "neuro"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Neurona Therapeutics.",
+    "profileVerified": false,
+    "profileSources": [
+      "https://www.aap.com.au/aapreleases/globenewswire9542136/"
+    ],
+    "portfolio": [
+      {
+        "company": "Neurona Therapeutics",
+        "domains": [
+          "bio",
+          "neuro"
+        ],
+        "stage": "A",
+        "source": "https://www.biospace.com/ucsf-spinoff-bay-area-s-neurona-therapeutics-launches-with-23-5-million-series-a-round",
+        "homeDeal": {
+          "program": "UCSF spinout",
+          "round": "Series A $23.5M (lead)",
+          "year": 2015
+        }
+      }
+    ]
+  },
+  {
+    "id": "two-bear-capital",
+    "name": "Two Bear Capital",
+    "location": "Whitefish, MT",
+    "stages": [
+      "seed"
+    ],
+    "check": null,
+    "primary": [
+      "bio",
+      "neuro"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Montara Therapeutics.",
+    "profileVerified": false,
+    "profileSources": [
+      "https://innovation.ucsf.edu/media/news/montara-therapeutics-closes-20m-oversubscribed-seed-expansion-appoints-troy-wilson"
+    ],
+    "portfolio": [
+      {
+        "company": "Montara Therapeutics",
+        "domains": [
+          "bio",
+          "neuro"
+        ],
+        "stage": "seed",
+        "source": "https://innovation.ucsf.edu/media/news/montara-therapeutics-closes-20m-oversubscribed-seed-expansion-appoints-troy-wilson",
+        "homeDeal": {
+          "program": "UCSF spinout",
+          "round": "Seed expansion",
+          "year": 2025
+        }
+      }
+    ]
+  },
+  {
+    "id": "y-combinator",
+    "name": "Y Combinator",
+    "location": "San Francisco",
+    "stages": [
+      "pre-seed"
+    ],
+    "check": {
+      "min": 0.5,
+      "max": 0.5
+    },
+    "primary": [],
+    "secondary": [],
+    "anySector": true,
+    "tags": [],
+    "note": "Backed Kopra Bio.",
+    "profileVerified": false,
+    "profileSources": [],
+    "portfolio": [
+      {
+        "company": "Kopra Bio",
+        "domains": [
+          "bio",
+          "neuro"
+        ],
+        "stage": "pre-seed",
+        "source": "https://www.ycombinator.com/companies/kopra-bio",
+        "homeDeal": {
+          "program": "UCSF Catalyst-funded spinout",
+          "round": "YC S24",
+          "year": 2024
+        }
+      }
+    ]
+  }
+]

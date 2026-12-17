@@ -1,0 +1,246 @@
+[
+  {
+    "id": "adraxe",
+    "name": "Adraxe",
+    "founders": [],
+    "cohort": "FY2024",
+    "stage": "pre-seed",
+    "domains": [
+      "neuro",
+      "dh"
+    ],
+    "description": "Minimally invasive neuromodulation medical devices",
+    "onePager": null,
+    "school": "Grossman School of Medicine"
+  },
+  {
+    "id": "anzor-pharmaceuticals",
+    "name": "Anzor Pharmaceuticals",
+    "founders": [],
+    "cohort": "FY2024",
+    "stage": "pre-seed",
+    "domains": [
+      "bio"
+    ],
+    "description": "FGF-based drug for chronic kidney disease",
+    "onePager": null,
+    "school": "Grossman School of Medicine"
+  },
+  {
+    "id": "autotune-me",
+    "name": "Autotune Me",
+    "founders": [],
+    "cohort": "FY2024",
+    "stage": "pre-seed",
+    "domains": [
+      "neuro",
+      "consumer"
+    ],
+    "description": "Music-based app for adults with memory loss",
+    "onePager": null,
+    "school": "Tandon School of Engineering"
+  },
+  {
+    "id": "cara-systems",
+    "name": "Cara Systems",
+    "founders": [],
+    "cohort": "FY2024",
+    "stage": "pre-seed",
+    "domains": [
+      "dh",
+      "neuro"
+    ],
+    "description": "AI telehealth for stroke survivors",
+    "onePager": null,
+    "school": "Tandon School of Engineering"
+  },
+  {
+    "id": "caretuner",
+    "name": "CareTuner",
+    "founders": [],
+    "cohort": "FY2024",
+    "stage": "pre-seed",
+    "domains": [
+      "dh",
+      "neuro"
+    ],
+    "description": "Remote monitoring system for neurology clinics",
+    "onePager": null,
+    "school": "Grossman School of Medicine"
+  },
+  {
+    "id": "e4life",
+    "name": "E4Life",
+    "founders": [],
+    "cohort": "FY2024",
+    "stage": "pre-seed",
+    "domains": [
+      "dh"
+    ],
+    "description": "Devices against respiratory viruses",
+    "onePager": null,
+    "school": "Tandon School of Engineering"
+  },
+  {
+    "id": "heliotrope-photonics",
+    "name": "Heliotrope Photonics",
+    "founders": [],
+    "cohort": "FY2024",
+    "stage": "pre-seed",
+    "domains": [
+      "energy"
+    ],
+    "description": "Light-shifting thin-film coating that boosts solar output",
+    "onePager": null,
+    "school": "Tandon School of Engineering"
+  },
+  {
+    "id": "imagenomix",
+    "name": "Imagenomix",
+    "founders": [],
+    "cohort": "FY2024",
+    "stage": "pre-seed",
+    "domains": [
+      "dh",
+      "ai"
+    ],
+    "description": "AI cancer prediction for diagnostics",
+    "onePager": null,
+    "school": "Grossman School of Medicine"
+  },
+  {
+    "id": "karyoverse",
+    "name": "KaryoVerse",
+    "founders": [],
+    "cohort": "FY2024",
+    "stage": "pre-seed",
+    "domains": [
+      "bio"
+    ],
+    "description": "CRISPR-engineered aneuploidy technology",
+    "onePager": null,
+    "school": "Grossman School of Medicine"
+  },
+  {
+    "id": "nohm",
+    "name": "nOhm",
+    "founders": [],
+    "cohort": "FY2024",
+    "stage": "pre-seed",
+    "domains": [
+      "robot",
+      "ai"
+    ],
+    "description": "Cryogenic electronics for quantum computing",
+    "onePager": null,
+    "school": "Arts & Science"
+  },
+  {
+    "id": "overt-bio",
+    "name": "OverT Bio",
+    "founders": [],
+    "cohort": "FY2024",
+    "stage": "pre-seed",
+    "domains": [
+      "bio"
+    ],
+    "description": "Cell therapies for solid tumors",
+    "onePager": null,
+    "school": "Arts & Science"
+  },
+  {
+    "id": "remunix",
+    "name": "Remunix",
+    "founders": [],
+    "cohort": "FY2024",
+    "stage": "pre-seed",
+    "domains": [
+      "bio"
+    ],
+    "description": "Therapeutics for autoimmune disease",
+    "onePager": null,
+    "school": "Grossman School of Medicine"
+  },
+  {
+    "id": "sc2-technology",
+    "name": "SC2 Technology",
+    "founders": [],
+    "cohort": "FY2024",
+    "stage": "pre-seed",
+    "domains": [
+      "cyber"
+    ],
+    "description": "Supply-chain cybersecurity (I-SCRAM)",
+    "onePager": null,
+    "school": "Tandon School of Engineering"
+  },
+  {
+    "id": "sonovoice",
+    "name": "SonoVoice",
+    "founders": [],
+    "cohort": "FY2024",
+    "stage": "pre-seed",
+    "domains": [
+      "dh",
+      "neuro"
+    ],
+    "description": "Voice evaluation and training",
+    "onePager": null,
+    "school": "Grossman School of Medicine"
+  },
+  {
+    "id": "synko-pharma",
+    "name": "Synko Pharma",
+    "founders": [],
+    "cohort": "FY2024",
+    "stage": "pre-seed",
+    "domains": [
+      "bio"
+    ],
+    "description": "Antiviral compounds",
+    "onePager": null,
+    "school": "Arts & Science"
+  },
+  {
+    "id": "unco-therapeutics",
+    "name": "Unco Therapeutics",
+    "founders": [],
+    "cohort": "FY2024",
+    "stage": "pre-seed",
+    "domains": [
+      "bio",
+      "neuro"
+    ],
+    "description": "Non-opioid pain therapeutics",
+    "onePager": null,
+    "school": "College of Dentistry"
+  },
+  {
+    "id": "unmute-enterprises",
+    "name": "UnMute Enterprises",
+    "founders": [],
+    "cohort": "FY2024",
+    "stage": "pre-seed",
+    "domains": [
+      "neuro",
+      "dh"
+    ],
+    "description": "Mental health care model for BIPOC communities",
+    "onePager": null,
+    "school": "Silver School of Social Work"
+  },
+  {
+    "id": "wonder-galleries",
+    "name": "Wonder Galleries",
+    "founders": [],
+    "cohort": "FY2024",
+    "stage": "pre-seed",
+    "domains": [
+      "consumer",
+      "ai"
+    ],
+    "description": "Multi-person mixed reality",
+    "onePager": null,
+    "school": "Courant Institute"
+  }
+]

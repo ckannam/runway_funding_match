@@ -1,0 +1,358 @@
+[
+  {
+    "id": "cast-therapeutics",
+    "name": "CAST Therapeutics",
+    "founders": [
+      "Sam Sternberg, David Liu"
+    ],
+    "cohort": "Fall 2025",
+    "stage": "pre-seed",
+    "domains": [
+      "bio"
+    ],
+    "description": "Gene therapy using engineered CRISPR-associated transposases to insert genes precisely",
+    "raising": null,
+    "onePager": null
+  },
+  {
+    "id": "nebulease",
+    "name": "NebulEASE",
+    "founders": [
+      "Columbia laryngologist (not named)"
+    ],
+    "cohort": "Fall 2025",
+    "stage": "pre-seed",
+    "domains": [
+      "dh"
+    ],
+    "description": "Pocket-sized OTC device that delivers treatment to the vocal folds in about 30 seconds",
+    "raising": null,
+    "onePager": null
+  },
+  {
+    "id": "novajoint",
+    "name": "NOVAJoint",
+    "founders": [],
+    "cohort": "Fall 2025",
+    "stage": "seed",
+    "domains": [
+      "dh",
+      "bio"
+    ],
+    "description": "NOVAKnee, a resorbable living knee replacement that restores native joint function",
+    "raising": "$8M seed; $15M non-dilutive incl. ARPA-H",
+    "onePager": null
+  },
+  {
+    "id": "proscope",
+    "name": "PROscope",
+    "founders": [],
+    "cohort": "Fall 2025",
+    "stage": "pre-seed",
+    "domains": [
+      "neuro",
+      "dh"
+    ],
+    "description": "Three-minute software diagnostic for concussion and neurodegenerative disease",
+    "raising": null,
+    "onePager": null
+  },
+  {
+    "id": "saatient-therapeutics",
+    "name": "SAAtient Therapeutics",
+    "founders": [],
+    "cohort": "Fall 2025",
+    "stage": "seed",
+    "domains": [
+      "bio"
+    ],
+    "description": "Antibodies that inhibit SAA1 for AML and high-risk MDS",
+    "raising": "Pre-seed funded; raising for IND-enabling work",
+    "onePager": null
+  },
+  {
+    "id": "saravir-biopharma",
+    "name": "Saravir Biopharma",
+    "founders": [],
+    "cohort": "Fall 2025",
+    "stage": "pre-seed",
+    "domains": [
+      "bio"
+    ],
+    "description": "Humanized antibodies to prevent and treat measles",
+    "raising": null,
+    "onePager": null
+  },
+  {
+    "id": "sme-biosciences",
+    "name": "SME Biosciences",
+    "founders": [
+      "Jingyue Ju lab"
+    ],
+    "cohort": "Fall 2025",
+    "stage": "pre-seed",
+    "domains": [
+      "dh",
+      "bio"
+    ],
+    "description": "Handheld nanopore device for early at-home cancer detection from bodily fluids",
+    "raising": null,
+    "onePager": null
+  },
+  {
+    "id": "synaptic-bio",
+    "name": "Synaptic Bio",
+    "founders": [
+      "Adam Mor lab"
+    ],
+    "cohort": "Fall 2025",
+    "stage": "pre-seed",
+    "domains": [
+      "bio"
+    ],
+    "description": "PD-1 x IL-25 bispecific antibody to boost immunotherapy and cut immune side effects",
+    "raising": null,
+    "onePager": null
+  },
+  {
+    "id": "zip-therapeutics",
+    "name": "Zip Therapeutics",
+    "founders": [
+      "Azra Raza, Lloyd Greene, Abdullah Ali, James Angelastro; CEO Michele Korfin"
+    ],
+    "cohort": "Fall 2025",
+    "stage": "seed",
+    "domains": [
+      "bio"
+    ],
+    "description": "Cell-penetrating peptides against ATF5, CEBPB and CEBPD for MDS and AML",
+    "raising": "$10M ($5M IND-enabling, $5M Phase 1)",
+    "onePager": null
+  },
+  {
+    "id": "armchair",
+    "name": "ArmChair",
+    "founders": [],
+    "cohort": "Fall 2025",
+    "stage": "pre-seed",
+    "domains": [
+      "ai"
+    ],
+    "description": "Middleware giving AI agents a unified understanding of code for software engineering",
+    "raising": null,
+    "onePager": null
+  },
+  {
+    "id": "atom-array-technologies",
+    "name": "Atom Array Technologies",
+    "founders": [],
+    "cohort": "Fall 2025",
+    "stage": "pre-seed",
+    "domains": [
+      "ai",
+      "robot"
+    ],
+    "description": "Neutral-atom quantum computing using holographic metasurfaces",
+    "raising": null,
+    "onePager": null
+  },
+  {
+    "id": "pathway-labs-pathwai",
+    "name": "Pathway Labs (Pathwai)",
+    "founders": [
+      "Pierre Elias"
+    ],
+    "cohort": "Fall 2025",
+    "stage": "seed",
+    "domains": [
+      "dh",
+      "ai"
+    ],
+    "description": "EchoNext, FDA-cleared AI that detects structural heart disease from a standard ECG",
+    "raising": "$8.5M seed closed Jun 2026 (AlleyCorp, Breyer)",
+    "onePager": null
+  },
+  {
+    "id": "redox-metals",
+    "name": "Redox Metals",
+    "founders": [
+      "Alan West lab; Tongwei Xu"
+    ],
+    "cohort": "2025\u201326 featured",
+    "stage": "pre-seed",
+    "domains": [
+      "energy"
+    ],
+    "description": "Low-cost electrochemical processing of nickel and cobalt",
+    "raising": "$2M pre-seed",
+    "onePager": null
+  },
+  {
+    "id": "securefinai-lab",
+    "name": "SecureFinAI Lab",
+    "founders": [],
+    "cohort": "Fall 2025",
+    "stage": "pre-seed",
+    "domains": [
+      "fin",
+      "ai"
+    ],
+    "description": "Custom financial AI agents built on FinGPT for pilot clients",
+    "raising": null,
+    "onePager": null
+  },
+  {
+    "id": "tessellate-2d",
+    "name": "Tessellate 2D",
+    "founders": [
+      "Nick Olsen, Luke Holtzman (Zhu, Hone, Barmak labs)"
+    ],
+    "cohort": "2025\u201326 featured",
+    "stage": "seed",
+    "domains": [
+      "robot",
+      "energy"
+    ],
+    "description": "Manufacturing of high-purity 2D semiconductor monolayers",
+    "raising": "$4M seed",
+    "onePager": null
+  },
+  {
+    "id": "turnover-labs",
+    "name": "Turnover Labs",
+    "founders": [
+      "Marissa Beatty"
+    ],
+    "cohort": "Fall 2025",
+    "stage": "seed",
+    "domains": [
+      "energy"
+    ],
+    "description": "Rugged electrolyzers that turn industrial CO2 into chemical feedstocks",
+    "raising": "$1.4M pre-seed closed 2024",
+    "onePager": null
+  },
+  {
+    "id": "proofread-therapeutics",
+    "name": "Proofread Therapeutics",
+    "founders": [
+      "Dietrich Egli lab"
+    ],
+    "cohort": "2025\u201326 featured",
+    "stage": "pre-seed",
+    "domains": [
+      "women",
+      "bio"
+    ],
+    "description": "Treatments that improve embryo viability in IVF",
+    "raising": "$5M pre-seed",
+    "onePager": null
+  },
+  {
+    "id": "ariva-bio",
+    "name": "Ariva Bio",
+    "founders": [
+      "Konstantin Petrukhin; interim CEO Israel Halpert"
+    ],
+    "cohort": "2025\u201326 featured",
+    "stage": "seed",
+    "domains": [
+      "bio"
+    ],
+    "description": "Once-daily oral therapy for geographic atrophy (advanced dry AMD)",
+    "raising": "$12.5M seed",
+    "onePager": null
+  },
+  {
+    "id": "decktx",
+    "name": "DeckTx",
+    "founders": [
+      "Richard Deckelbaum; CEO Zeid Barakat"
+    ],
+    "cohort": "2025\u201326 featured",
+    "stage": "seed",
+    "domains": [
+      "neuro",
+      "bio"
+    ],
+    "description": "Injectable emulsion THDG3 for brain injury, starting with hypoxic-ischemic encephalopathy",
+    "raising": "$20M in two tranches",
+    "onePager": null
+  },
+  {
+    "id": "integral-discovery",
+    "name": "Integral Discovery",
+    "founders": [
+      "Virginia Cornish, Scott Snyder, Krishna Kumar"
+    ],
+    "cohort": "2025\u201326 featured",
+    "stage": "seed",
+    "domains": [
+      "bio"
+    ],
+    "description": "Backbone-analog peptide and small protein therapeutics for skin and eye disease",
+    "raising": "$6M seed",
+    "onePager": null
+  },
+  {
+    "id": "blend-health-technologies",
+    "name": "Blend Health Technologies",
+    "founders": [
+      "Samuel Sia"
+    ],
+    "cohort": "2025\u201326 featured",
+    "stage": "A",
+    "domains": [
+      "dh"
+    ],
+    "description": "Cuffless wearable for continuous blood pressure monitoring",
+    "raising": "$10M Series A",
+    "onePager": null
+  },
+  {
+    "id": "greenore",
+    "name": "Greenore",
+    "founders": [
+      "Alissa Park; CEO Sean Zhou"
+    ],
+    "cohort": "2025\u201326 featured",
+    "stage": "seed",
+    "domains": [
+      "energy"
+    ],
+    "description": "Carbon mineralization that turns industrial waste and CO2 into co-products",
+    "raising": "$2M",
+    "onePager": null
+  },
+  {
+    "id": "kav-labs",
+    "name": "KAV Labs",
+    "founders": [
+      "Baishakhi Ray, In Keun Kim, Suman Jana"
+    ],
+    "cohort": "2025\u201326 featured",
+    "stage": "seed",
+    "domains": [
+      "ai",
+      "cyber"
+    ],
+    "description": "Verification and runtime enforcement for enterprise AI agents",
+    "raising": "$5M seed",
+    "onePager": null
+  },
+  {
+    "id": "tailored-surveys",
+    "name": "Tailored Surveys",
+    "founders": [
+      "Yamil Velez"
+    ],
+    "cohort": "2025\u201326 featured",
+    "stage": "pre-seed",
+    "domains": [
+      "ai"
+    ],
+    "description": "Adaptive surveys shaped by respondents' own words",
+    "raising": "$1M pre-seed",
+    "onePager": null
+  }
+]
