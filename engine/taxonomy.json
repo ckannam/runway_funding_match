@@ -1,0 +1,153 @@
+{
+ "order": [
+  "ai",
+  "dh",
+  "neuro",
+  "bio",
+  "robot",
+  "fin",
+  "cyber",
+  "energy",
+  "ag",
+  "women",
+  "consumer"
+ ],
+ "domains": {
+  "ai": {
+   "label": "AI & enterprise software",
+   "color": "#475569",
+   "keywords": [
+    "artificial intelligence",
+    "machine learning",
+    "\\bai\\b",
+    "saas",
+    "enterprise",
+    "software",
+    "big data",
+    "legal tech",
+    "llm",
+    "agent"
+   ]
+  },
+  "fin": {
+   "label": "Fintech",
+   "color": "#0F766E",
+   "keywords": [
+    "fintech",
+    "payments",
+    "blockchain",
+    "crypto",
+    "insurtech",
+    "lending",
+    "financial",
+    "credit"
+   ]
+  },
+  "dh": {
+   "label": "Digital health",
+   "color": "#0891B2",
+   "keywords": [
+    "digital health",
+    "healthtech",
+    "mhealth",
+    "healthcare technology",
+    "healthcare services",
+    "healthcare devices",
+    "wearable",
+    "medical device",
+    "medtech",
+    "clinical"
+   ]
+  },
+  "neuro": {
+   "label": "Neurotech & brain health",
+   "color": "#7C3AED",
+   "keywords": [
+    "neuro",
+    "brain",
+    "mental health",
+    "sleep"
+   ]
+  },
+  "bio": {
+   "label": "Bio & research tools",
+   "color": "#64748B",
+   "keywords": [
+    "life sciences",
+    "biotech",
+    "pharma",
+    "drug discovery",
+    "synthetic biology",
+    "genomics",
+    "diagnostic",
+    "therapeutic"
+   ]
+  },
+  "robot": {
+   "label": "Robotics & hardware",
+   "color": "#2563EB",
+   "keywords": [
+    "robot",
+    "drone",
+    "industrial technology",
+    "manufactur",
+    "autonomous",
+    "hardware"
+   ]
+  },
+  "energy": {
+   "label": "Energy & climate",
+   "color": "#16A34A",
+   "keywords": [
+    "clean ?tech",
+    "climate",
+    "energy",
+    "mobility tech",
+    "carbon",
+    "battery"
+   ]
+  },
+  "ag": {
+   "label": "Agtech & food",
+   "color": "#65A30D",
+   "keywords": [
+    "agtech",
+    "foodtech",
+    "agricultur",
+    "food",
+    "vineyard",
+    "farm"
+   ]
+  },
+  "cyber": {
+   "label": "Security",
+   "color": "#DC2626",
+   "keywords": [
+    "cyber",
+    "security",
+    "privacy"
+   ]
+  },
+  "women": {
+   "label": "Women's health",
+   "color": "#DB2777",
+   "keywords": [
+    "femtech",
+    "women",
+    "fertility",
+    "maternal"
+   ]
+  },
+  "consumer": {
+   "label": "Consumer",
+   "color": "#D97706",
+   "keywords": [
+    "consumer",
+    "b2c",
+    "e-commerce",
+    "fitness",
+    "retail"
+   ]
+  }
+ }
+}

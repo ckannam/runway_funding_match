@@ -1,6 +1,9 @@
-# Never commit licensed database exports (PitchBook, Crunchbase, etc.)
 *.csv
 *.xlsx
 PitchBook*
 data/private/
+schools/*/data/private/
+dist/
+node_modules/
+schools/*/onepager-src/out/
 .DS_Store

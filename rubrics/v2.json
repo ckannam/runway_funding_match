@@ -1,0 +1,72 @@
+{
+  "version": "v2",
+  "description": "Rubric v2 from the JHTV Second Brain (summer 2026).",
+  "weights": {
+    "portfolio": 0.55,
+    "stageCheck": 0.3,
+    "sector": 0.15
+  },
+  "portfolio": {
+    "K": 3,
+    "creditByStageDistance": [
+      1,
+      0.75,
+      0.5
+    ],
+    "unknownStageCredit": 0.5,
+    "secondaryDomainMultiplier": 0.5
+  },
+  "statedMax": 0.75,
+  "statedWhenNoPortfolioHits": false,
+  "_statedWhenNoPortfolioHits": "Off, as in the summer build. When on, a firm whose public portfolio has nothing in the startup's sectors is scored on its stated profile instead of a portfolio score of 0. Tested Dec 2026: turning it on pushed most sector-agnostic pre-seed firms to the 0.75 cap for every startup, so it stays off.",
+  "stageRungs": {
+    "pre-seed": 0,
+    "seed": 1,
+    "A": 2,
+    "B": 3,
+    "B+": 4
+  },
+  "stageCredit": {
+    "0": 1,
+    "1": 0.5
+  },
+  "checkBands": [
+    {
+      "maxMinCheck": 1,
+      "credit": 1
+    },
+    {
+      "maxMinCheck": 3,
+      "credit": 0.6
+    },
+    {
+      "maxMinCheck": null,
+      "credit": 0.3
+    }
+  ],
+  "unknownCheckCredit": 0.5,
+  "sectorCredit": {
+    "mainPrimary": 1,
+    "otherPrimary": 0.75,
+    "secondary": 0.5,
+    "anySector": 0.5
+  },
+  "tiers": [
+    {
+      "min": 0.8,
+      "label": "Strong fit",
+      "cls": "strong"
+    },
+    {
+      "min": 0.6,
+      "label": "Good fit",
+      "cls": "good"
+    },
+    {
+      "min": 0,
+      "label": "Possible fit",
+      "cls": "possible"
+    }
+  ],
+  "tieDecimals": 2
+}

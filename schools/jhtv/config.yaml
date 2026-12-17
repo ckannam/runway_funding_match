@@ -1,0 +1,31 @@
+# JHTV — stub. Draft schools are skipped by `node build.js` (use --all to build them).
+# Do not copy the summer repo's PitchBook export here: it is JHTV's licensed data.
+id: jhtv
+draft: true
+name: JHTV Funder Match
+logo: JH
+institution: Johns Hopkins Technology Ventures
+siteUrl: https://ckannam.github.io/runway_funding_match/jhtv/
+rubric: v2
+theme:
+  primary: "#002D72"        # Hopkins Heritage Blue
+  primaryHover: "#00224F"
+  accent: "#CF4520"         # Hopkins orange (spirit)
+  accentBg: "#FBF0EB"
+  accentBorder: "#E8B9A6"
+copy:
+  metaDescription: "Funder matching for Johns Hopkins startups."
+  heroLabel: "JOHNS HOPKINS TECHNOLOGY VENTURES"
+  heroTitle: "Which Hopkins startups fit your investor?"
+  heroSub: "Search a startup or a firm to see ranked investors and grant programs."
+  catalogTitle: "Browse by sector"
+  allTitle: "All startups"
+  stageNote: "startups are scored at the stage listed on their profile"
+  anySectorReason: "backs founders in any sector"
+  footer: "Independent project. Fit scores are model outputs (0–1), not probabilities."
+badges:
+  homeDeal: "Backed a Hopkins startup"
+  tags: {}
+popular: []
+features:
+  pitchbookUpload: true

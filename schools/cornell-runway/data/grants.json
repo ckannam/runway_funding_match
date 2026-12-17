@@ -1,0 +1,80 @@
+[
+ {
+  "id": "nih-sbir-sttr",
+  "name": "NIH SBIR/STTR",
+  "domains": [
+   "dh",
+   "neuro",
+   "bio",
+   "women"
+  ],
+  "note": "Federal R&D funding for health and life sciences. Reauthorized through Sep 30, 2031, and unused FY2026 funds carry over into FY2027.",
+  "sources": [
+   "https://www.sba.gov/article/2026/04/13/administrator-loeffler-applauds-sbir-sttr-reauthorization",
+   "https://www.crowell.com/en/insights/client-alerts/sbirsttr-programs-reauthorized-after-six-month-lapse"
+  ]
+ },
+ {
+  "id": "nsf-sbir-sttr-america-s-seed-fund",
+  "name": "NSF SBIR/STTR (America’s Seed Fund)",
+  "domains": [
+   "ai",
+   "robot",
+   "energy",
+   "cyber",
+   "bio",
+   "ag"
+  ],
+  "note": "Federal R&D funding for deep-tech startups across most sectors. Same reauthorization through 2031.",
+  "sources": [
+   "https://www.sba.gov/article/2026/04/13/administrator-loeffler-applauds-sbir-sttr-reauthorization",
+   "https://www.crowell.com/en/insights/client-alerts/sbirsttr-programs-reauthorized-after-six-month-lapse"
+  ]
+ },
+ {
+  "id": "doe-sbir-sttr",
+  "name": "DOE SBIR/STTR",
+  "domains": [
+   "energy"
+  ],
+  "note": "Department of Energy R&D funding for energy technology.",
+  "sources": [
+   "https://www.sba.gov/article/2026/04/13/administrator-loeffler-applauds-sbir-sttr-reauthorization"
+  ]
+ },
+ {
+  "id": "usda-sbir",
+  "name": "USDA SBIR",
+  "domains": [
+   "ag"
+  ],
+  "note": "Department of Agriculture R&D funding for agtech.",
+  "sources": [
+   "https://www.sba.gov/article/2026/04/13/administrator-loeffler-applauds-sbir-sttr-reauthorization"
+  ]
+ },
+ {
+  "id": "dod-sbir-sttr",
+  "name": "DoD SBIR/STTR",
+  "domains": [
+   "robot",
+   "cyber"
+  ],
+  "note": "Defense R&D funding, relevant for autonomy and security.",
+  "sources": [
+   "https://www.sba.gov/article/2026/04/13/administrator-loeffler-applauds-sbir-sttr-reauthorization"
+  ]
+ },
+ {
+  "id": "grow-ny-competition",
+  "name": "Grow-NY competition",
+  "domains": [
+   "ag"
+  ],
+  "note": "$3M split among seven agrifood winners, with a $1M grand prize. Winners must operate in the upstate region for at least a year and give Cornell a small equity stake. The next round is planned to open Mar 1, 2027.",
+  "sources": [
+   "https://governor.ny.gov/news/governor-hochul-announces-2026-winners-selected-eighth-round-3-million-grow-ny-food-and",
+   "https://dealroom.co/news/172699-ithacas-cryobio-lands-500k-in-grow-nys-3m-agtech-contest/"
+  ]
+ }
+]

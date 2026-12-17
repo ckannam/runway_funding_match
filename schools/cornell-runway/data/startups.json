@@ -1,0 +1,398 @@
+[
+ {
+  "id": "l2-labs",
+  "name": "L2 Labs",
+  "founders": [
+   "Andrew Bell"
+  ],
+  "cohort": "2025",
+  "track": "Startup Postdoc",
+  "stage": "pre-seed",
+  "domains": [
+   "ai"
+  ],
+  "description": "Task-specific language models, data mapping and information reliability tools.",
+  "onePager": "L2_Labs_One_Pager.docx"
+ },
+ {
+  "id": "enhansys",
+  "name": "Enhansys",
+  "founders": [
+   "Andrea Fusco",
+   "Domenico Gioffrè"
+  ],
+  "cohort": "2025",
+  "track": "Startup Postdoc",
+  "stage": "pre-seed",
+  "domains": [
+   "energy",
+   "ai"
+  ],
+  "description": "One platform for energy professionals' software tools, with an AI co-pilot for energy modeling and optimization.",
+  "onePager": "Enhansys_One_Pager.docx"
+ },
+ {
+  "id": "blockchain-venture-name-tba",
+  "name": "Blockchain venture (name TBA)",
+  "founders": [
+   "Ming-Chang Chiu"
+  ],
+  "cohort": "2025",
+  "track": "Startup Postdoc",
+  "stage": "pre-seed",
+  "domains": [
+   "fin"
+  ],
+  "description": "Blockchain-based auditing protocol that lets autonomous agents from different parties transact on a verifiable, decentralized network.",
+  "onePager": "Agent_Audit_Protocol_One_Pager.docx"
+ },
+ {
+  "id": "budbreak-innovations",
+  "name": "Budbreak Innovations",
+  "founders": [
+   "Ertai Liu",
+   "Jonathan Moon"
+  ],
+  "cohort": "2025",
+  "track": "Startup Postdoc",
+  "stage": "pre-seed",
+  "domains": [
+   "ag",
+   "robot"
+  ],
+  "description": "Vineyard robots, starting with scouting for disease detection and yield estimation.",
+  "onePager": "Budbreak_Innovations_One_Pager.docx"
+ },
+ {
+  "id": "nea-fertility",
+  "name": "Néa Fertility",
+  "founders": [
+   "Olivia Mendivil Ramos"
+  ],
+  "cohort": "2025",
+  "track": "Startup Postdoc",
+  "stage": "pre-seed",
+  "domains": [
+   "women",
+   "dh"
+  ],
+  "description": "Reproductive-medicine platform that trains foundation AI models on omics, clinical history and lifestyle data to personalize fertility care.",
+  "onePager": "Nea_Fertility_One_Pager.docx"
+ },
+ {
+  "id": "remneuro",
+  "name": "RemNeuro",
+  "founders": [
+   "Nikolay Lukyanchikov"
+  ],
+  "cohort": "2025",
+  "track": "Startup Postdoc",
+  "stage": "pre-seed",
+  "domains": [
+   "neuro",
+   "dh"
+  ],
+  "description": "Compact chair-based hardware plus workflow software that standardizes neurological exams and tracks objective patient progress.",
+  "onePager": "RemNeuro_One_Pager.docx"
+ },
+ {
+  "id": "moon-wave",
+  "name": "Moon Wave",
+  "founders": [
+   "Yiran Zhao"
+  ],
+  "cohort": "2025",
+  "track": "Startup Postdoc",
+  "stage": "pre-seed",
+  "domains": [
+   "neuro",
+   "dh",
+   "consumer"
+  ],
+  "description": "CalmingBeats: a wearable that detects anxiety through mobile sensing and delivers calming biofeedback vibrations on the wrist.",
+  "onePager": "Moon_Wave_One_Pager.docx"
+ },
+ {
+  "id": "sail",
+  "name": "SAIL",
+  "founders": [
+   "Chansam Kim",
+   "Olivia Mei",
+   "William J. Reid",
+   "Salik Tehami",
+   "Ali Raza"
+  ],
+  "cohort": "2025",
+  "track": "Spinout",
+  "stage": "pre-seed",
+  "domains": [
+   "ai"
+  ],
+  "description": "AI trade compliance that automates tariff classification, duty optimization and regulatory monitoring.",
+  "onePager": "SAIL_One_Pager.docx"
+ },
+ {
+  "id": "gymii-ai",
+  "name": "gymii.ai",
+  "founders": [
+   "Selina Li",
+   "Zach Zhong",
+   "Alex Taic"
+  ],
+  "cohort": "2025",
+  "track": "Spinout",
+  "stage": "pre-seed",
+  "domains": [
+   "consumer",
+   "dh"
+  ],
+  "description": "Nutrition tracking app that analyzes meals instantly, with a social feed and streaks.",
+  "onePager": "gymii_ai_One_Pager.docx"
+ },
+ {
+  "id": "creditquant-ai",
+  "name": "CreditQuant AI",
+  "founders": [
+   "Adam Liu"
+  ],
+  "cohort": "2025",
+  "track": "Spinout",
+  "stage": "pre-seed",
+  "domains": [
+   "fin",
+   "ai"
+  ],
+  "description": "Automated commercial credit underwriting that parses financials, calculates risk ratios and drafts credit memos.",
+  "onePager": "CreditQuant_AI_One_Pager.docx"
+ },
+ {
+  "id": "reforma",
+  "name": "Reforma",
+  "founders": [
+   "Courtney Clapper"
+  ],
+  "cohort": "2025",
+  "track": "Spinout",
+  "stage": "pre-seed",
+  "domains": [
+   "consumer",
+   "ai"
+  ],
+  "description": "AI personal trainer that uses computer vision for form correction and performance tracking.",
+  "onePager": "Reforma_One_Pager.docx"
+ },
+ {
+  "id": "understood",
+  "name": "Understood",
+  "founders": [
+   "Pehuén Moure"
+  ],
+  "cohort": "2026",
+  "track": "Startup Postdoc",
+  "stage": "pre-seed",
+  "domains": [
+   "dh",
+   "ai"
+  ],
+  "description": "Personalized AI speech models for people with speech impairments.",
+  "onePager": "Understood_One_Pager.docx"
+ },
+ {
+  "id": "cool-labs",
+  "name": "Cool Labs Inc.",
+  "founders": [
+   "Dawei Liang"
+  ],
+  "cohort": "2026",
+  "track": "Startup Postdoc",
+  "stage": "pre-seed",
+  "domains": [
+   "bio",
+   "ai"
+  ],
+  "description": "AI workflow that reads real-time clinical trial data for biotech teams.",
+  "onePager": "Cool_Labs_One_Pager.docx"
+ },
+ {
+  "id": "instant-bio",
+  "name": "Instant Bio Inc.",
+  "founders": [
+   "Louis Paone"
+  ],
+  "cohort": "2026",
+  "track": "Startup Postdoc",
+  "stage": "pre-seed",
+  "domains": [
+   "bio"
+  ],
+  "description": "Patient-derived organoid-on-chip models for preclinical drug testing.",
+  "onePager": "Instant_Bio_One_Pager.docx"
+ },
+ {
+  "id": "wrench-robotics",
+  "name": "Wrench Robotics",
+  "founders": [
+   "Kwesi Rutledge"
+  ],
+  "cohort": "2026",
+  "track": "Startup Postdoc",
+  "stage": "pre-seed",
+  "domains": [
+   "robot",
+   "ai"
+  ],
+  "description": "Evaluation and benchmarking tools for robotics teams.",
+  "onePager": "Wrench_Robotics_One_Pager.docx"
+ },
+ {
+  "id": "chart-structure-venture-name-tbd",
+  "name": "Chart-structure venture (name TBD)",
+  "founders": [
+   "Brianna Wimer"
+  ],
+  "cohort": "2026",
+  "track": "Startup Postdoc",
+  "stage": "pre-seed",
+  "domains": [
+   "ai"
+  ],
+  "description": "Technology that recognizes chart and diagram structure, starting with accessibility tools.",
+  "onePager": "Chart_Structure_AI_One_Pager.docx"
+ },
+ {
+  "id": "medsimai",
+  "name": "MedSimAI",
+  "founders": [
+   "Yann Hicke"
+  ],
+  "cohort": "2026",
+  "track": "Technology Founders Pilot",
+  "stage": "pre-seed",
+  "domains": [
+   "dh",
+   "ai"
+  ],
+  "description": "AI-simulated patients and feedback for training and assessing health professionals.",
+  "onePager": "MedSimAI_One_Pager.docx"
+ },
+ {
+  "id": "cradle",
+  "name": "Cradle",
+  "founders": [
+   "Mehrnaz Sabet"
+  ],
+  "cohort": "2026",
+  "track": "Technology Founders Pilot",
+  "stage": "pre-seed",
+  "domains": [
+   "robot",
+   "ai"
+  ],
+  "description": "Predictive AI that helps autonomous robots anticipate and recover from failures.",
+  "onePager": "Cradle_One_Pager.docx"
+ },
+ {
+  "id": "custos",
+  "name": "Custos",
+  "founders": [
+   "Carlos Guerrero",
+   "Chloe Wang"
+  ],
+  "cohort": "2026",
+  "track": "Spinout",
+  "stage": "pre-seed",
+  "domains": [
+   "fin",
+   "cyber"
+  ],
+  "description": "Secure management of business-to-business payments made by AI agents.",
+  "onePager": "Custos_One_Pager.docx"
+ },
+ {
+  "id": "lola",
+  "name": "Lola",
+  "founders": [
+   "Bjorn Langer",
+   "Zane Mroue",
+   "Andrea Solano Abello"
+  ],
+  "cohort": "2026",
+  "track": "Spinout",
+  "stage": "pre-seed",
+  "domains": [
+   "ai"
+  ],
+  "description": "AI decision engine that turns expertise into repeatable workflows, starting with legal operations.",
+  "onePager": "Lola_One_Pager.docx"
+ },
+ {
+  "id": "aiseptor",
+  "name": "Aiseptor",
+  "founders": [
+   "Sanjay Ram",
+   "Akshay Aggarwal",
+   "Divya Bhanushali",
+   "Sudhakar Padmanaban"
+  ],
+  "cohort": "2026",
+  "track": "Spinout",
+  "stage": "pre-seed",
+  "domains": [
+   "cyber",
+   "ai"
+  ],
+  "description": "Temporary security layer that blocks unauthorized AI tools during remote assessments.",
+  "onePager": "Aiseptor_One_Pager.docx"
+ },
+ {
+  "id": "kindred-intelligence",
+  "name": "Kindred Intelligence Inc.",
+  "founders": [
+   "Julia Klingberg",
+   "Aagam Bakliwal"
+  ],
+  "cohort": "2026",
+  "track": "Spinout",
+  "stage": "pre-seed",
+  "domains": [
+   "bio",
+   "ai"
+  ],
+  "description": "AI reasoning engine that turns thousands of pages of medical device regulation into structured, traceable checklists.",
+  "onePager": "Kindred_Intelligence_One_Pager.docx"
+ },
+ {
+  "id": "medcomm-health",
+  "name": "MedComm Health Inc.",
+  "founders": [
+   "Royi Rozen",
+   "Rishabh Patel",
+   "Brock Daniels"
+  ],
+  "cohort": "2026",
+  "track": "Spinout",
+  "stage": "pre-seed",
+  "domains": [
+   "dh",
+   "ai"
+  ],
+  "description": "Voice AI care agent that calls heart failure patients for 30 days after discharge and alerts clinicians when answers suggest deterioration.",
+  "onePager": "MedComm_Health_One_Pager.docx"
+ },
+ {
+  "id": "coaghealth",
+  "name": "CoagHealth",
+  "founders": [
+   "Medi Tolou"
+  ],
+  "cohort": "2026",
+  "track": "Spinout",
+  "stage": "pre-seed",
+  "domains": [
+   "dh",
+   "ai"
+  ],
+  "description": "Predicts blood clot risk in cancer patients up to nine days ahead using only routine lab work, developed with Weill Cornell Medicine.",
+  "onePager": "CoagHealth_One_Pager.docx"
+ }
+]

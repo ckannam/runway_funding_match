@@ -1,0 +1,2131 @@
+[
+ {
+  "id": "work-bench",
+  "name": "Work-Bench",
+  "location": "New York",
+  "stages": [
+   "pre-seed",
+   "seed"
+  ],
+  "check": {
+   "min": 2,
+   "max": 6
+  },
+  "primary": [
+   "ai",
+   "cyber"
+  ],
+  "secondary": [
+   "fin"
+  ],
+  "anySector": false,
+  "tags": [],
+  "note": "NYC enterprise seed fund. Its $160M Fund IV leads $2M to $6M pre-seed and seed rounds.",
+  "profileVerified": true,
+  "profileSources": [
+   "https://www.aol.com/bench-160-million-venture-fund-120021681.html",
+   "https://www.cbinsights.com/investor/work-bench",
+   "https://techcrunch.com/2025/05/13/new-york-focused-vc-work-bench-has-raised-a-fresh-160m"
+  ],
+  "portfolio": [
+   {
+    "company": "Chamelio (legal intelligence)",
+    "domains": [
+     "ai"
+    ],
+    "stage": "seed",
+    "source": "https://www.cbinsights.com/investor/work-bench"
+   },
+   {
+    "company": "Socure (identity verification)",
+    "domains": [
+     "cyber",
+     "fin"
+    ],
+    "stage": null,
+    "source": "https://techcrunch.com/2025/05/13/new-york-focused-vc-work-bench-has-raised-a-fresh-160m"
+   },
+   {
+    "company": "Spring Health (mental health)",
+    "domains": [
+     "dh"
+    ],
+    "stage": null,
+    "source": "https://techcrunch.com/2025/05/13/new-york-focused-vc-work-bench-has-raised-a-fresh-160m"
+   }
+  ]
+ },
+ {
+  "id": "primary-venture-partners",
+  "name": "Primary Venture Partners",
+  "location": "New York",
+  "stages": [
+   "pre-seed",
+   "seed"
+  ],
+  "check": {
+   "min": 0.1,
+   "max": 5
+  },
+  "primary": [
+   "ai",
+   "fin",
+   "dh"
+  ],
+  "secondary": [
+   "consumer"
+  ],
+  "anySector": false,
+  "tags": [],
+  "note": "NYC seed firm that leads pre-seed and seed rounds. Closed a $625M Fund V in Feb 2026.",
+  "profileVerified": true,
+  "profileSources": [
+   "https://pulse2.com/primary-venture-partners-launches-625-million-fund-v/amp/",
+   "https://www.vcbacked.co/directory/investors/primary-venture-partners",
+   "https://www.axios.com/pro/health-tech-deals/2026/09/08/ez-health-emerges-stealth-26m-senior-care-navigation"
+  ],
+  "portfolio": [
+   {
+    "company": "Valerie Health (AI front office for providers)",
+    "domains": [
+     "dh",
+     "ai"
+    ],
+    "stage": "seed",
+    "source": "https://www.vcbacked.co/directory/investors/primary-venture-partners"
+   },
+   {
+    "company": "Tabs (AI revenue automation for B2B finance)",
+    "domains": [
+     "fin",
+     "ai"
+    ],
+    "stage": "seed",
+    "source": "https://www.vcbacked.co/directory/investors/primary-venture-partners"
+   },
+   {
+    "company": "EZ Health (senior-care navigation)",
+    "domains": [
+     "dh"
+    ],
+    "stage": "seed",
+    "source": "https://www.axios.com/pro/health-tech-deals/2026/09/08/ez-health-emerges-stealth-26m-senior-care-navigation"
+   },
+   {
+    "company": "Zero (AI CRM)",
+    "domains": [
+     "ai"
+    ],
+    "stage": "seed",
+    "source": "https://www.vcbacked.co/directory/investors/primary-venture-partners"
+   }
+  ]
+ },
+ {
+  "id": "lux-capital",
+  "name": "Lux Capital",
+  "location": "New York & Menlo Park",
+  "stages": [
+   "seed",
+   "A",
+   "B"
+  ],
+  "check": {
+   "min": 1,
+   "max": 15
+  },
+  "primary": [
+   "robot",
+   "neuro",
+   "bio",
+   "ai"
+  ],
+  "secondary": [
+   "dh",
+   "energy"
+  ],
+  "anySector": false,
+  "tags": [],
+  "note": "Deep-tech firm that invests from seed to growth. Raised a $1.5B fund in Jan 2026.",
+  "profileVerified": true,
+  "profileSources": [
+   "https://techcrunch.com/2026/01/07/lux-capital-lands-1-5-billion-for-its-largest-fund-ever",
+   "https://www.vcbacked.co/directory/investors/lux-capital/medical",
+   "https://www.vcbacked.co/directory/investors/lux-capital?page=3"
+  ],
+  "portfolio": [
+   {
+    "company": "Physical Intelligence (robot AI)",
+    "domains": [
+     "robot",
+     "ai"
+    ],
+    "stage": "B+",
+    "source": "https://techcrunch.com/2026/01/07/lux-capital-lands-1-5-billion-for-its-largest-fund-ever"
+   },
+   {
+    "company": "Cala Health (wearable neuromodulation)",
+    "domains": [
+     "neuro",
+     "dh"
+    ],
+    "stage": null,
+    "source": "https://www.vcbacked.co/directory/investors/lux-capital/medical"
+   },
+   {
+    "company": "Frontera Health (AI for autism care)",
+    "domains": [
+     "dh",
+     "ai"
+    ],
+    "stage": "seed",
+    "source": "https://www.vcbacked.co/directory/investors/lux-capital/medical"
+   },
+   {
+    "company": "Bluenote Health (AI for life sciences)",
+    "domains": [
+     "bio",
+     "ai"
+    ],
+    "stage": "seed",
+    "source": "https://www.vcbacked.co/directory/investors/lux-capital?page=3"
+   }
+  ]
+ },
+ {
+  "id": "digitalis-ventures",
+  "name": "Digitalis Ventures",
+  "location": "New York",
+  "stages": [
+   "pre-seed",
+   "seed",
+   "A",
+   "B"
+  ],
+  "check": {
+   "min": 0.25,
+   "max": 50
+  },
+  "primary": [
+   "dh",
+   "bio"
+  ],
+  "secondary": [
+   "consumer"
+  ],
+  "anySector": false,
+  "tags": [],
+  "note": "NYC health fund that invests from pre-seed through growth.",
+  "profileVerified": true,
+  "profileSources": [
+   "https://www.prnewswire.com/news-releases/digitalis-launches-100-million-fund-focused-on-human-health-300384958.html",
+   "https://f4.fund/firms/digitalis-ventures"
+  ],
+  "portfolio": [
+   {
+    "company": "CareDox (school health platform)",
+    "domains": [
+     "dh"
+    ],
+    "stage": null,
+    "source": "https://www.prnewswire.com/news-releases/digitalis-launches-100-million-fund-focused-on-human-health-300384958.html"
+   },
+   {
+    "company": "Girihlet (T-cell sequencing)",
+    "domains": [
+     "bio"
+    ],
+    "stage": null,
+    "source": "https://www.prnewswire.com/news-releases/digitalis-launches-100-million-fund-focused-on-human-health-300384958.html"
+   },
+   {
+    "company": "Code Ocean (research software)",
+    "domains": [
+     "bio",
+     "ai"
+    ],
+    "stage": "A",
+    "source": "https://codeocean.com/press-release/code-ocean-announces-21-million-in-funding-to-accelerate-in-biotech",
+    "homeDeal": {
+     "program": "Cornell Tech portfolio",
+     "round": "Series A",
+     "year": 2021
+    }
+   }
+  ]
+ },
+ {
+  "id": "betaworks-ventures",
+  "name": "Betaworks Ventures",
+  "location": "New York",
+  "stages": [
+   "pre-seed",
+   "seed"
+  ],
+  "check": {
+   "min": 0.25,
+   "max": 0.75
+  },
+  "primary": [
+   "ai"
+  ],
+  "secondary": [
+   "consumer"
+  ],
+  "anySector": false,
+  "tags": [],
+  "note": "Pre-seed and seed checks of $250K to $750K. Its Camp program invests up to $500K per company.",
+  "profileVerified": true,
+  "profileSources": [
+   "https://www.betaworks.com/ventures",
+   "https://techcrunch.com/2025/07/22/betaworks-third-fund-closes-at-66m-to-invest-in-early-stage-ai-startups"
+  ],
+  "portfolio": [
+   {
+    "company": "Hugging Face (started in Betaworks Camp)",
+    "domains": [
+     "ai"
+    ],
+    "stage": "pre-seed",
+    "source": "https://techcrunch.com/2025/07/22/betaworks-third-fund-closes-at-66m-to-invest-in-early-stage-ai-startups"
+   },
+   {
+    "company": "Granola (AI notes)",
+    "domains": [
+     "ai",
+     "consumer"
+    ],
+    "stage": null,
+    "source": "https://techcrunch.com/2025/07/22/betaworks-third-fund-closes-at-66m-to-invest-in-early-stage-ai-startups"
+   }
+  ]
+ },
+ {
+  "id": "red-bear-angels",
+  "name": "Red Bear Angels / Red Bear Ventures",
+  "location": "New York",
+  "stages": [
+   "seed",
+   "A",
+   "B"
+  ],
+  "check": {
+   "min": 0.25,
+   "max": 0.5
+  },
+  "primary": [],
+  "secondary": [],
+  "anySector": true,
+  "tags": [
+   "cornell"
+  ],
+  "note": "Cornell alumni investors. They back only Cornell-affiliated founders, in any sector.",
+  "profileVerified": true,
+  "profileSources": [
+   "https://techcrunch.com/?p=1220252",
+   "https://alumni.cornell.edu/article/red-bear-angels-investing-in-innovation",
+   "https://business.mammothtimes.com/mammothtimes/article/prlog-2025-7-21-introducing-red-bear-ventures-rbv-a-new-community-first-investment-platform-investing-exclusively-in-cornell-affiliated-companies"
+  ],
+  "portfolio": [
+   {
+    "company": "Pacific Fusion (fusion power)",
+    "domains": [
+     "energy"
+    ],
+    "stage": "A",
+    "source": "https://business.mammothtimes.com/mammothtimes/article/prlog-2025-7-21-introducing-red-bear-ventures-rbv-a-new-community-first-investment-platform-investing-exclusively-in-cornell-affiliated-companies"
+   },
+   {
+    "company": "Adro (virtual bank)",
+    "domains": [
+     "fin"
+    ],
+    "stage": "seed",
+    "source": "https://business.mammothtimes.com/mammothtimes/article/prlog-2025-7-21-introducing-red-bear-ventures-rbv-a-new-community-first-investment-platform-investing-exclusively-in-cornell-affiliated-companies"
+   },
+   {
+    "company": "Biotia (pathogen genomics)",
+    "domains": [
+     "bio",
+     "dh"
+    ],
+    "stage": "seed",
+    "source": "https://alumni.cornell.edu/article/red-bear-angels-investing-in-innovation",
+    "homeDeal": {
+     "program": "Runway",
+     "round": "Earliest round",
+     "year": null
+    }
+   }
+  ]
+ },
+ {
+  "id": "sosv",
+  "name": "SOSV (SOSV NY / HAX)",
+  "location": "New York & Newark",
+  "stages": [
+   "pre-seed",
+   "seed"
+  ],
+  "check": {
+   "min": 0.15,
+   "max": 0.5
+  },
+  "primary": [
+   "bio",
+   "robot"
+  ],
+  "secondary": [
+   "ag",
+   "energy",
+   "dh"
+  ],
+  "anySector": false,
+  "tags": [],
+  "note": "Pre-seed checks of $150K to $500K, plus lab space at 7 Penn Plaza (the program formerly called IndieBio NY).",
+  "profileVerified": true,
+  "profileSources": [
+   "https://indiebio.co/we-are-sosv",
+   "https://sosv.com/iorganbio-emerges-from-stealth-with-2m-and-launches-the-1st-ai-powered-cell-manufacturing-platform/",
+   "https://indiebio.co/author/indiebio-team"
+  ],
+  "portfolio": [
+   {
+    "company": "iOrganBio (AI cell and organoid manufacturing)",
+    "domains": [
+     "bio"
+    ],
+    "stage": "seed",
+    "source": "https://sosv.com/iorganbio-emerges-from-stealth-with-2m-and-launches-the-1st-ai-powered-cell-manufacturing-platform/"
+   },
+   {
+    "company": "OpenShelf (healthcare inventory robots)",
+    "domains": [
+     "robot",
+     "dh"
+    ],
+    "stage": "pre-seed",
+    "source": "https://indiebio.co/author/indiebio-team"
+   },
+   {
+    "company": "Opentrons (lab robots)",
+    "domains": [
+     "bio",
+     "robot"
+    ],
+    "stage": "pre-seed",
+    "source": "https://indiebio.co/author/indiebio-team"
+   },
+   {
+    "company": "Sharper Sense (wearable neurotech)",
+    "domains": [
+     "neuro",
+     "dh"
+    ],
+    "stage": "seed",
+    "source": "https://www.cbinsights.com/company/sharper-sense",
+    "homeDeal": {
+     "program": "Cornell Tech portfolio",
+     "round": "Seed",
+     "year": 2025
+    }
+   }
+  ]
+ },
+ {
+  "id": "coyote-ventures",
+  "name": "Coyote Ventures",
+  "location": "San Francisco",
+  "stages": [
+   "pre-seed",
+   "seed",
+   "A"
+  ],
+  "check": null,
+  "primary": [
+   "women"
+  ],
+  "secondary": [
+   "dh",
+   "consumer"
+  ],
+  "anySector": false,
+  "tags": [],
+  "note": "Early-stage women's health fund. Every CEO in its portfolio is a woman.",
+  "profileVerified": true,
+  "profileSources": [
+   "https://femtechinsider.com/kiara-health-secures-pre-seed-funding-for-personalized-fertility-platform/",
+   "https://www.femtechworld.co.uk/?p=4124",
+   "https://mercury.com/investor-database/jessica-karr"
+  ],
+  "portfolio": [
+   {
+    "company": "Kiara Health (AI fertility care)",
+    "domains": [
+     "women",
+     "dh"
+    ],
+    "stage": "pre-seed",
+    "source": "https://femtechinsider.com/kiara-health-secures-pre-seed-funding-for-personalized-fertility-platform/"
+   },
+   {
+    "company": "Hera Biotech (endometriosis diagnostics)",
+    "domains": [
+     "women"
+    ],
+    "stage": "seed",
+    "source": "https://www.femtechworld.co.uk/?p=4124"
+   }
+  ]
+ },
+ {
+  "id": "clocktower-technology-ventures",
+  "name": "Clocktower Technology Ventures",
+  "location": "Santa Monica",
+  "stages": [
+   "pre-seed",
+   "seed",
+   "A",
+   "B"
+  ],
+  "check": null,
+  "primary": [
+   "fin"
+  ],
+  "secondary": [],
+  "anySector": false,
+  "tags": [],
+  "note": "Fintech specialist across payments, lending, credit and insurance.",
+  "profileVerified": true,
+  "profileSources": [
+   "https://f4.fund/firms/clocktower-technology-ventures/activity",
+   "https://www.vcbacked.co/directory/investors/clocktower-technology-ventures?page=2"
+  ],
+  "portfolio": [
+   {
+    "company": "Fuse (B2B lending infrastructure)",
+    "domains": [
+     "fin"
+    ],
+    "stage": null,
+    "source": "https://f4.fund/firms/clocktower-technology-ventures/activity"
+   },
+   {
+    "company": "Ximple (fintech)",
+    "domains": [
+     "fin"
+    ],
+    "stage": "seed",
+    "source": "https://www.vcbacked.co/directory/investors/clocktower-technology-ventures?page=2"
+   },
+   {
+    "company": "WeatherPromise (weather-backed guarantees)",
+    "domains": [
+     "fin"
+    ],
+    "stage": "A",
+    "source": "https://www.vcbacked.co/directory/investors/clocktower-technology-ventures?page=2"
+   }
+  ]
+ },
+ {
+  "id": "congruent-ventures",
+  "name": "Congruent Ventures",
+  "location": "San Francisco",
+  "stages": [
+   "pre-seed",
+   "seed",
+   "A"
+  ],
+  "check": {
+   "min": 1,
+   "max": null
+  },
+  "primary": [
+   "energy",
+   "ag"
+  ],
+  "secondary": [
+   "fin",
+   "ai"
+  ],
+  "anySector": false,
+  "tags": [],
+  "note": "Climate-focused firm that leads pre-seed through Series A, with software and hardware deals.",
+  "profileVerified": true,
+  "profileSources": [
+   "https://www.cbinsights.com/investor/congruent-ventures",
+   "https://massinvestordatabase.com/Congruent+Ventures/investmentfirm.php",
+   "https://impactalpha.com/congruent-ventures-rakes-in-275-million-for-its-third-climate-tech-fund/",
+   "https://www.causeartist.com/funders/congruent-ventures"
+  ],
+  "portfolio": [
+   {
+    "company": "GridStrong (grid tech, NY)",
+    "domains": [
+     "energy"
+    ],
+    "stage": "seed",
+    "source": "https://massinvestordatabase.com/Congruent+Ventures/investmentfirm.php"
+   },
+   {
+    "company": "Avalanche Energy (fusion)",
+    "domains": [
+     "energy"
+    ],
+    "stage": "A",
+    "source": "https://massinvestordatabase.com/Congruent+Ventures/investmentfirm.php"
+   },
+   {
+    "company": "Ezra (AI for asset-backed finance)",
+    "domains": [
+     "fin",
+     "ai"
+    ],
+    "stage": "seed",
+    "source": "https://www.cbinsights.com/investor/congruent-ventures"
+   }
+  ]
+ },
+ {
+  "id": "nexus-neurotech-ventures",
+  "name": "Nexus NeuroTech Ventures",
+  "location": "US",
+  "stages": [
+   "seed"
+  ],
+  "check": null,
+  "primary": [
+   "neuro"
+  ],
+  "secondary": [
+   "dh"
+  ],
+  "anySector": false,
+  "tags": [],
+  "note": "Neurotech fund for devices, software, diagnostics and clinical data platforms.",
+  "profileVerified": true,
+  "profileSources": [
+   "https://www.cbinsights.com/investor/nexus-neurotech-ventures"
+  ],
+  "portfolio": [
+   {
+    "company": "NeuraWorx (CNS neurotech therapy)",
+    "domains": [
+     "neuro"
+    ],
+    "stage": "seed",
+    "source": "https://www.cbinsights.com/investor/nexus-neurotech-ventures"
+   }
+  ]
+ },
+ {
+  "id": "serendipity-impact-vc",
+  "name": "Serendipity Impact VC",
+  "location": "US",
+  "stages": [
+   "pre-seed",
+   "seed"
+  ],
+  "check": null,
+  "primary": [
+   "neuro"
+  ],
+  "secondary": [
+   "dh"
+  ],
+  "anySector": false,
+  "tags": [],
+  "note": "$8M early-stage fund for brain and mental health technology.",
+  "profileVerified": true,
+  "profileSources": [
+   "https://dealroom.co/news/178748-serendipity-impact-reveals-five-startups-from-its-8m-brain-health-fund/"
+  ],
+  "portfolio": [
+   {
+    "company": "FIND Neuro (brain-network analysis for epilepsy)",
+    "domains": [
+     "neuro",
+     "dh"
+    ],
+    "stage": null,
+    "source": "https://dealroom.co/news/178748-serendipity-impact-reveals-five-startups-from-its-8m-brain-health-fund/"
+   }
+  ]
+ },
+ {
+  "id": "rre-ventures",
+  "name": "RRE Ventures",
+  "location": "New York",
+  "stages": [
+   "seed",
+   "A"
+  ],
+  "check": null,
+  "primary": [
+   "ai",
+   "fin",
+   "consumer"
+  ],
+  "secondary": [
+   "dh",
+   "robot"
+  ],
+  "anySector": false,
+  "tags": [],
+  "note": "NYC early-stage generalist; has backed two Cornell Tech startups.",
+  "profileVerified": false,
+  "profileSources": [],
+  "portfolio": [
+   {
+    "company": "Nanit (smart baby monitor)",
+    "domains": [
+     "consumer",
+     "dh"
+    ],
+    "stage": "seed",
+    "source": "https://techcrunch.com/2016/06/15/nanit-knows-more-about-how-your-baby-sleeps-than-you-do",
+    "homeDeal": {
+     "program": "Runway",
+     "round": "Seed",
+     "year": 2016
+    }
+   },
+   {
+    "company": "Avina (AI sales intelligence)",
+    "domains": [
+     "ai"
+    ],
+    "stage": "seed",
+    "source": "https://www.tech.cornell.edu/news/cornell-tech-alumni-close-3-2-million-seed-round-for-avina/",
+    "homeDeal": {
+     "program": "Studio",
+     "round": "Seed (co-lead)",
+     "year": 2024
+    }
+   }
+  ]
+ },
+ {
+  "id": "upfront-ventures",
+  "name": "Upfront Ventures",
+  "location": "Los Angeles",
+  "stages": [
+   "seed",
+   "A"
+  ],
+  "check": null,
+  "primary": [
+   "ai",
+   "consumer"
+  ],
+  "secondary": [
+   "dh",
+   "fin"
+  ],
+  "anySector": false,
+  "tags": [],
+  "note": "Led Nanit's seed round.",
+  "profileVerified": false,
+  "profileSources": [],
+  "portfolio": [
+   {
+    "company": "Nanit (smart baby monitor)",
+    "domains": [
+     "consumer",
+     "dh"
+    ],
+    "stage": "A",
+    "source": "https://techcrunch.com/2016/06/15/nanit-knows-more-about-how-your-baby-sleeps-than-you-do",
+    "homeDeal": {
+     "program": "Runway",
+     "round": "Seed (lead)",
+     "year": 2016
+    }
+   }
+  ]
+ },
+ {
+  "id": "645-ventures",
+  "name": "645 Ventures",
+  "location": "New York",
+  "stages": [
+   "seed",
+   "A"
+  ],
+  "check": null,
+  "primary": [
+   "ai"
+  ],
+  "secondary": [
+   "consumer",
+   "fin"
+  ],
+  "anySector": false,
+  "tags": [],
+  "note": "NYC early-stage fund; in Nanit's seed round.",
+  "profileVerified": false,
+  "profileSources": [],
+  "portfolio": [
+   {
+    "company": "Nanit (smart baby monitor)",
+    "domains": [
+     "consumer",
+     "dh"
+    ],
+    "stage": "seed",
+    "source": "https://techcrunch.com/2016/06/15/nanit-knows-more-about-how-your-baby-sleeps-than-you-do",
+    "homeDeal": {
+     "program": "Runway",
+     "round": "Seed",
+     "year": 2016
+    }
+   }
+  ]
+ },
+ {
+  "id": "story-ventures",
+  "name": "Story Ventures",
+  "location": "New York",
+  "stages": [
+   "pre-seed",
+   "seed"
+  ],
+  "check": null,
+  "primary": [
+   "ai"
+  ],
+  "secondary": [
+   "consumer",
+   "fin"
+  ],
+  "anySector": false,
+  "tags": [],
+  "note": "NYC seed fund; in Nanit's seed round.",
+  "profileVerified": false,
+  "profileSources": [],
+  "portfolio": [
+   {
+    "company": "Nanit (smart baby monitor)",
+    "domains": [
+     "consumer",
+     "dh"
+    ],
+    "stage": "seed",
+    "source": "https://www.marketingweek.com/disruptive-brands/nanit/",
+    "homeDeal": {
+     "program": "Runway",
+     "round": "Seed",
+     "year": 2016
+    }
+   }
+  ]
+ },
+ {
+  "id": "jerusalem-venture-partners-jvp",
+  "name": "Jerusalem Venture Partners (JVP)",
+  "location": "New York & Jerusalem",
+  "stages": [
+   "A",
+   "B"
+  ],
+  "check": null,
+  "primary": [
+   "ai",
+   "cyber"
+  ],
+  "secondary": [
+   "dh",
+   "consumer"
+  ],
+  "anySector": false,
+  "tags": [],
+  "note": "Led Nanit's Series B; later-stage than Runway companies today.",
+  "profileVerified": false,
+  "profileSources": [],
+  "portfolio": [
+   {
+    "company": "Nanit (smart baby monitor)",
+    "domains": [
+     "consumer",
+     "dh"
+    ],
+    "stage": "A",
+    "source": "https://news.crunchbase.com/startups/nanit-raises-14-million-to-help-babies-and-parents-sleep-better/",
+    "homeDeal": {
+     "program": "Runway",
+     "round": "Series B (lead)",
+     "year": 2018
+    }
+   }
+  ]
+ },
+ {
+  "id": "spark-capital",
+  "name": "Spark Capital",
+  "location": "New York & San Francisco",
+  "stages": [
+   "seed",
+   "A",
+   "B"
+  ],
+  "check": null,
+  "primary": [
+   "consumer",
+   "ai",
+   "fin"
+  ],
+  "secondary": [
+   "dh"
+  ],
+  "anySector": false,
+  "tags": [],
+  "note": "Led Tatch's seed; joined Wesper's Series A.",
+  "profileVerified": false,
+  "profileSources": [],
+  "portfolio": [
+   {
+    "company": "Wesper / Tatch (home sleep testing)",
+    "domains": [
+     "dh"
+    ],
+    "stage": "seed",
+    "source": "https://techcrunch.com/2020/06/23/tatch-is-building-a-sensor-that-can-help-diagnose-sleep-disorders/",
+    "homeDeal": {
+     "program": "Runway",
+     "round": "Seed (lead)",
+     "year": 2020
+    }
+   },
+   {
+    "company": "Wesper / Tatch (home sleep testing)",
+    "domains": [
+     "dh"
+    ],
+    "stage": "A",
+    "source": "https://hmenews.com/article/wesper-raises-9-6m",
+    "homeDeal": {
+     "program": "Runway",
+     "round": "Series A",
+     "year": 2022
+    }
+   }
+  ]
+ },
+ {
+  "id": "abstract-ventures",
+  "name": "Abstract Ventures",
+  "location": "San Francisco",
+  "stages": [
+   "pre-seed",
+   "seed"
+  ],
+  "check": null,
+  "primary": [
+   "ai",
+   "consumer"
+  ],
+  "secondary": [
+   "dh",
+   "fin"
+  ],
+  "anySector": false,
+  "tags": [],
+  "note": "In Tatch's seed round.",
+  "profileVerified": false,
+  "profileSources": [],
+  "portfolio": [
+   {
+    "company": "Wesper / Tatch (home sleep testing)",
+    "domains": [
+     "dh"
+    ],
+    "stage": "seed",
+    "source": "https://techcrunch.com/2020/06/23/tatch-is-building-a-sensor-that-can-help-diagnose-sleep-disorders/",
+    "homeDeal": {
+     "program": "Runway",
+     "round": "Seed",
+     "year": 2020
+    }
+   }
+  ]
+ },
+ {
+  "id": "correlation-ventures",
+  "name": "Correlation Ventures",
+  "location": "San Diego",
+  "stages": [
+   "seed",
+   "A",
+   "B"
+  ],
+  "check": null,
+  "primary": [],
+  "secondary": [],
+  "anySector": true,
+  "tags": [],
+  "note": "Data-driven co-investor across sectors; in Tatch's seed.",
+  "profileVerified": false,
+  "profileSources": [],
+  "portfolio": [
+   {
+    "company": "Wesper / Tatch (home sleep testing)",
+    "domains": [
+     "dh"
+    ],
+    "stage": "seed",
+    "source": "https://techcrunch.com/2020/06/23/tatch-is-building-a-sensor-that-can-help-diagnose-sleep-disorders/",
+    "homeDeal": {
+     "program": "Runway",
+     "round": "Seed",
+     "year": 2020
+    }
+   }
+  ]
+ },
+ {
+  "id": "brooklyn-bridge-ventures",
+  "name": "Brooklyn Bridge Ventures",
+  "location": "New York",
+  "stages": [
+   "pre-seed",
+   "seed"
+  ],
+  "check": null,
+  "primary": [],
+  "secondary": [],
+  "anySector": true,
+  "tags": [],
+  "note": "NYC pre-seed/seed generalist; Wesper investor.",
+  "profileVerified": false,
+  "profileSources": [],
+  "portfolio": [
+   {
+    "company": "Wesper / Tatch (home sleep testing)",
+    "domains": [
+     "dh"
+    ],
+    "stage": "seed",
+    "source": "https://zerogtalent.com/frontier-companies/wesper",
+    "homeDeal": {
+     "program": "Runway",
+     "round": "Seed",
+     "year": 2020
+    }
+   }
+  ]
+ },
+ {
+  "id": "new-york-ventures",
+  "name": "New York Ventures",
+  "location": "New York",
+  "stages": [
+   "pre-seed",
+   "seed"
+  ],
+  "check": null,
+  "primary": [],
+  "secondary": [],
+  "anySector": true,
+  "tags": [],
+  "note": "New York State's venture fund (Empire State Development); backs NY startups. In Wesper and Abstractive Health.",
+  "profileVerified": false,
+  "profileSources": [],
+  "portfolio": [
+   {
+    "company": "Wesper / Tatch (home sleep testing)",
+    "domains": [
+     "dh"
+    ],
+    "stage": "seed",
+    "source": "https://zerogtalent.com/frontier-companies/wesper",
+    "homeDeal": {
+     "program": "Runway",
+     "round": "Seed",
+     "year": 2020
+    }
+   },
+   {
+    "company": "Abstractive Health (clinical AI)",
+    "domains": [
+     "dh",
+     "ai"
+    ],
+    "stage": "seed",
+    "source": "https://pitchbook.com/profiles/company/500828-95",
+    "homeDeal": {
+     "program": "Cornell Tech portfolio",
+     "round": "Seed",
+     "year": 2024
+    }
+   }
+  ]
+ },
+ {
+  "id": "hatteras-venture-partners",
+  "name": "Hatteras Venture Partners",
+  "location": "Durham, NC",
+  "stages": [
+   "seed",
+   "A",
+   "B"
+  ],
+  "check": null,
+  "primary": [
+   "dh",
+   "bio"
+  ],
+  "secondary": [
+   "neuro"
+  ],
+  "anySector": false,
+  "tags": [],
+  "note": "Life-sciences VC; joined Wesper's 2026 Series B.",
+  "profileVerified": false,
+  "profileSources": [],
+  "portfolio": [
+   {
+    "company": "Wesper / Tatch (home sleep testing)",
+    "domains": [
+     "dh"
+    ],
+    "stage": "B",
+    "source": "https://pitchbook.com/profiles/company/222309-19",
+    "homeDeal": {
+     "program": "Runway",
+     "round": "Series B",
+     "year": 2026
+    }
+   }
+  ]
+ },
+ {
+  "id": "breyer-capital",
+  "name": "Breyer Capital",
+  "location": "Palo Alto & New York",
+  "stages": [
+   "seed",
+   "A",
+   "B"
+  ],
+  "check": null,
+  "primary": [
+   "ai",
+   "dh"
+  ],
+  "secondary": [],
+  "anySector": false,
+  "tags": [],
+  "note": "Joined Wesper's Series A.",
+  "profileVerified": false,
+  "profileSources": [],
+  "portfolio": [
+   {
+    "company": "Wesper / Tatch (home sleep testing)",
+    "domains": [
+     "dh"
+    ],
+    "stage": "A",
+    "source": "https://hmenews.com/article/wesper-raises-9-6m",
+    "homeDeal": {
+     "program": "Runway",
+     "round": "Series A",
+     "year": 2022
+    }
+   }
+  ]
+ },
+ {
+  "id": "dorm-room-fund",
+  "name": "Dorm Room Fund",
+  "location": "Cambridge, MA (national)",
+  "stages": [
+   "pre-seed"
+  ],
+  "check": {
+   "min": 0.02,
+   "max": 0.02
+  },
+  "primary": [],
+  "secondary": [],
+  "anySector": true,
+  "tags": [],
+  "note": "Student-run fund writing small pre-seed checks; best fit for Spinout teams of recent grads.",
+  "profileVerified": false,
+  "profileSources": [
+   "https://teaserclub.com/investors/dorm-room-fund"
+  ],
+  "portfolio": [
+   {
+    "company": "Hyro (healthcare voice AI)",
+    "domains": [
+     "dh",
+     "ai"
+    ],
+    "stage": "pre-seed",
+    "source": "https://employbl.com/companies/Hyro/funding-rounds",
+    "homeDeal": {
+     "program": "Studio",
+     "round": "Pre-seed",
+     "year": 2019
+    }
+   }
+  ]
+ },
+ {
+  "id": "entrepreneurs-roundtable-accelerator-era",
+  "name": "Entrepreneurs Roundtable Accelerator (ERA)",
+  "location": "New York",
+  "stages": [
+   "pre-seed",
+   "seed"
+  ],
+  "check": null,
+  "primary": [],
+  "secondary": [],
+  "anySector": true,
+  "tags": [],
+  "note": "NYC accelerator and seed fund; backed Hyro from pre-seed through Series A; led Adro's seed via Era Funds.",
+  "profileVerified": false,
+  "profileSources": [],
+  "portfolio": [
+   {
+    "company": "Hyro (healthcare voice AI)",
+    "domains": [
+     "dh",
+     "ai"
+    ],
+    "stage": "pre-seed",
+    "source": "https://employbl.com/companies/Hyro/funding-rounds",
+    "homeDeal": {
+     "program": "Studio",
+     "round": "Pre-seed",
+     "year": 2019
+    }
+   },
+   {
+    "company": "Hyro (healthcare voice AI)",
+    "domains": [
+     "dh",
+     "ai"
+    ],
+    "stage": "A",
+    "source": "https://www.vcaonline.com/news/2021052514/hyro-raises-10-5m-in-series-a-funding-to-replace-chatbots-and-ivr-systems-with-adaptive-communications/",
+    "homeDeal": {
+     "program": "Studio",
+     "round": "Series A",
+     "year": 2021
+    }
+   }
+  ]
+ },
+ {
+  "id": "hanaco-ventures",
+  "name": "Hanaco Ventures",
+  "location": "New York & Tel Aviv",
+  "stages": [
+   "seed",
+   "A",
+   "B"
+  ],
+  "check": null,
+  "primary": [
+   "ai",
+   "fin"
+  ],
+  "secondary": [
+   "dh"
+  ],
+  "anySector": false,
+  "tags": [],
+  "note": "Backed Hyro at seed, Series A and B.",
+  "profileVerified": false,
+  "profileSources": [],
+  "portfolio": [
+   {
+    "company": "Hyro (healthcare voice AI)",
+    "domains": [
+     "dh",
+     "ai"
+    ],
+    "stage": "seed",
+    "source": "https://employbl.com/companies/Hyro/funding-rounds",
+    "homeDeal": {
+     "program": "Studio",
+     "round": "Seed",
+     "year": 2019
+    }
+   },
+   {
+    "company": "Hyro (healthcare voice AI)",
+    "domains": [
+     "dh",
+     "ai"
+    ],
+    "stage": "A",
+    "source": "https://www.vcaonline.com/news/2021052514/hyro-raises-10-5m-in-series-a-funding-to-replace-chatbots-and-ivr-systems-with-adaptive-communications/",
+    "homeDeal": {
+     "program": "Studio",
+     "round": "Series A",
+     "year": 2021
+    }
+   }
+  ]
+ },
+ {
+  "id": "spider-capital",
+  "name": "Spider Capital",
+  "location": "New York",
+  "stages": [
+   "seed",
+   "A"
+  ],
+  "check": null,
+  "primary": [
+   "ai"
+  ],
+  "secondary": [],
+  "anySector": false,
+  "tags": [],
+  "note": "B2B software investor; Hyro seed and Series A.",
+  "profileVerified": false,
+  "profileSources": [],
+  "portfolio": [
+   {
+    "company": "Hyro (healthcare voice AI)",
+    "domains": [
+     "dh",
+     "ai"
+    ],
+    "stage": "seed",
+    "source": "https://employbl.com/companies/Hyro/funding-rounds",
+    "homeDeal": {
+     "program": "Studio",
+     "round": "Seed",
+     "year": 2019
+    }
+   }
+  ]
+ },
+ {
+  "id": "spero-ventures",
+  "name": "Spero Ventures",
+  "location": "San Francisco",
+  "stages": [
+   "seed",
+   "A"
+  ],
+  "check": null,
+  "primary": [
+   "dh",
+   "ai"
+  ],
+  "secondary": [
+   "consumer"
+  ],
+  "anySector": false,
+  "tags": [],
+  "note": "Led Hyro's Series A.",
+  "profileVerified": false,
+  "profileSources": [],
+  "portfolio": [
+   {
+    "company": "Hyro (healthcare voice AI)",
+    "domains": [
+     "dh",
+     "ai"
+    ],
+    "stage": "A",
+    "source": "https://www.vcaonline.com/news/2021052514/hyro-raises-10-5m-in-series-a-funding-to-replace-chatbots-and-ivr-systems-with-adaptive-communications/",
+    "homeDeal": {
+     "program": "Studio",
+     "round": "Series A (lead)",
+     "year": 2021
+    }
+   }
+  ]
+ },
+ {
+  "id": "mindset-ventures",
+  "name": "Mindset Ventures",
+  "location": "New York & Tel Aviv",
+  "stages": [
+   "seed",
+   "A"
+  ],
+  "check": null,
+  "primary": [
+   "ai"
+  ],
+  "secondary": [
+   "dh",
+   "fin"
+  ],
+  "anySector": false,
+  "tags": [],
+  "note": "Hyro Series A and B.",
+  "profileVerified": false,
+  "profileSources": [],
+  "portfolio": [
+   {
+    "company": "Hyro (healthcare voice AI)",
+    "domains": [
+     "dh",
+     "ai"
+    ],
+    "stage": "A",
+    "source": "https://www.vcaonline.com/news/2021052514/hyro-raises-10-5m-in-series-a-funding-to-replace-chatbots-and-ivr-systems-with-adaptive-communications/",
+    "homeDeal": {
+     "program": "Studio",
+     "round": "Series A",
+     "year": 2021
+    }
+   }
+  ]
+ },
+ {
+  "id": "black-opal-ventures",
+  "name": "Black Opal Ventures",
+  "location": "New York",
+  "stages": [
+   "A",
+   "B"
+  ],
+  "check": null,
+  "primary": [
+   "dh"
+  ],
+  "secondary": [
+   "ai"
+  ],
+  "anySector": false,
+  "tags": [],
+  "note": "Healthcare VC; Hyro Series B.",
+  "profileVerified": false,
+  "profileSources": [],
+  "portfolio": [
+   {
+    "company": "Hyro (healthcare voice AI)",
+    "domains": [
+     "dh",
+     "ai"
+    ],
+    "stage": "B",
+    "source": "https://founderlodge.com/latest-news/wp-json/wp/v2/posts/5798",
+    "homeDeal": {
+     "program": "Studio",
+     "round": "Series B",
+     "year": 2023
+    }
+   }
+  ]
+ },
+ {
+  "id": "healthier-capital",
+  "name": "Healthier Capital",
+  "location": "New York",
+  "stages": [
+   "seed",
+   "A",
+   "B"
+  ],
+  "check": null,
+  "primary": [
+   "dh"
+  ],
+  "secondary": [
+   "ai"
+  ],
+  "anySector": false,
+  "tags": [],
+  "note": "Health-tech investor; led Hyro's Series B2.",
+  "profileVerified": false,
+  "profileSources": [],
+  "portfolio": [
+   {
+    "company": "Hyro (healthcare voice AI)",
+    "domains": [
+     "dh",
+     "ai"
+    ],
+    "stage": "B",
+    "source": "https://exa.ai/websets/directory/hyro-funding",
+    "homeDeal": {
+     "program": "Studio",
+     "round": "Series B2 (lead)",
+     "year": 2024
+    }
+   }
+  ]
+ },
+ {
+  "id": "merck-global-health-innovation-fund",
+  "name": "Merck Global Health Innovation Fund",
+  "location": "Rahway, NJ",
+  "stages": [
+   "A",
+   "B"
+  ],
+  "check": null,
+  "primary": [
+   "dh",
+   "bio"
+  ],
+  "secondary": [],
+  "anySector": false,
+  "tags": [],
+  "note": "Corporate fund; led Ash's Series A and backed Imprint.",
+  "profileVerified": false,
+  "profileSources": [],
+  "portfolio": [
+   {
+    "company": "Ash (at-home diagnostics)",
+    "domains": [
+     "dh"
+    ],
+    "stage": "A",
+    "source": "https://yespress.io/david-stein",
+    "homeDeal": {
+     "program": "Cornell Tech portfolio",
+     "round": "Series A (lead)",
+     "year": 2024
+    }
+   },
+   {
+    "company": "Imprint Labs (immune memory)",
+    "domains": [
+     "bio"
+    ],
+    "stage": "seed",
+    "source": "https://dealroom.co/companies/imprint-labs/",
+    "homeDeal": {
+     "program": "Runway",
+     "round": "Philanthropic",
+     "year": 2025
+    }
+   }
+  ]
+ },
+ {
+  "id": "plug-and-play",
+  "name": "Plug and Play",
+  "location": "Sunnyvale, CA (global)",
+  "stages": [
+   "pre-seed",
+   "seed"
+  ],
+  "check": null,
+  "primary": [],
+  "secondary": [],
+  "anySector": true,
+  "tags": [],
+  "note": "Accelerator and pre-seed investor; backed Ash and Sharper Sense.",
+  "profileVerified": false,
+  "profileSources": [],
+  "portfolio": [
+   {
+    "company": "Ash (at-home diagnostics)",
+    "domains": [
+     "dh"
+    ],
+    "stage": "seed",
+    "source": "https://www.vcbacked.co/company/ash",
+    "homeDeal": {
+     "program": "Cornell Tech portfolio",
+     "round": "Seed",
+     "year": 2021
+    }
+   },
+   {
+    "company": "Sharper Sense (wearable neurotech)",
+    "domains": [
+     "neuro",
+     "dh"
+    ],
+    "stage": "seed",
+    "source": "https://www.vcbacked.co/company/sharper-sense",
+    "homeDeal": {
+     "program": "Cornell Tech portfolio",
+     "round": "Seed",
+     "year": 2025
+    }
+   }
+  ]
+ },
+ {
+  "id": "xrc-ventures",
+  "name": "XRC Ventures",
+  "location": "New York",
+  "stages": [
+   "pre-seed",
+   "seed",
+   "A"
+  ],
+  "check": null,
+  "primary": [
+   "consumer",
+   "dh"
+  ],
+  "secondary": [],
+  "anySector": false,
+  "tags": [],
+  "note": "NYC pre-seed to Series A in retail tech, consumer goods and consumer health tech.",
+  "profileVerified": false,
+  "profileSources": [
+   "https://teaserclub.com/investors/xrc-labs"
+  ],
+  "portfolio": [
+   {
+    "company": "Ash (at-home diagnostics)",
+    "domains": [
+     "dh"
+    ],
+    "stage": "seed",
+    "source": "https://www.vcbacked.co/company/ash",
+    "homeDeal": {
+     "program": "Cornell Tech portfolio",
+     "round": "Seed",
+     "year": 2021
+    }
+   }
+  ]
+ },
+ {
+  "id": "500-global",
+  "name": "500 Global",
+  "location": "San Francisco (global)",
+  "stages": [
+   "pre-seed",
+   "seed"
+  ],
+  "check": null,
+  "primary": [],
+  "secondary": [],
+  "anySector": true,
+  "tags": [],
+  "note": "Global accelerator and seed fund; Ash investor.",
+  "profileVerified": false,
+  "profileSources": [],
+  "portfolio": [
+   {
+    "company": "Ash (at-home diagnostics)",
+    "domains": [
+     "dh"
+    ],
+    "stage": "seed",
+    "source": "https://www.vcbacked.co/company/ash",
+    "homeDeal": {
+     "program": "Cornell Tech portfolio",
+     "round": "Seed",
+     "year": 2021
+    }
+   }
+  ]
+ },
+ {
+  "id": "pear-vc",
+  "name": "Pear VC",
+  "location": "Palo Alto & New York",
+  "stages": [
+   "pre-seed",
+   "seed"
+  ],
+  "check": null,
+  "primary": [
+   "ai",
+   "dh",
+   "fin"
+  ],
+  "secondary": [
+   "consumer"
+  ],
+  "anySector": false,
+  "tags": [],
+  "note": "Pre-seed/seed specialist with a healthcare practice; backs Abstractive Health.",
+  "profileVerified": false,
+  "profileSources": [
+   "https://pear.vc/how-we-invest/healthcare/"
+  ],
+  "portfolio": [
+   {
+    "company": "Abstractive Health (clinical AI)",
+    "domains": [
+     "dh",
+     "ai"
+    ],
+    "stage": "seed",
+    "source": "https://pear.vc/sector/healthcare/",
+    "homeDeal": {
+     "program": "Cornell Tech portfolio",
+     "round": "Seed",
+     "year": 2024
+    }
+   }
+  ]
+ },
+ {
+  "id": "rho-capital-partners",
+  "name": "Rho Capital Partners",
+  "location": "New York",
+  "stages": [
+   "seed",
+   "A"
+  ],
+  "check": null,
+  "primary": [],
+  "secondary": [],
+  "anySector": true,
+  "tags": [],
+  "note": "Abstractive Health investor.",
+  "profileVerified": false,
+  "profileSources": [],
+  "portfolio": [
+   {
+    "company": "Abstractive Health (clinical AI)",
+    "domains": [
+     "dh",
+     "ai"
+    ],
+    "stage": "seed",
+    "source": "https://www.vcbacked.co/company/abstractive-health",
+    "homeDeal": {
+     "program": "Cornell Tech portfolio",
+     "round": "Seed",
+     "year": 2024
+    }
+   }
+  ]
+ },
+ {
+  "id": "heron-rock",
+  "name": "Heron Rock",
+  "location": "New York",
+  "stages": [
+   "pre-seed",
+   "seed"
+  ],
+  "check": null,
+  "primary": [
+   "fin"
+  ],
+  "secondary": [],
+  "anySector": false,
+  "tags": [],
+  "note": "Led Guava's $2.4M pre-seed.",
+  "profileVerified": false,
+  "profileSources": [],
+  "portfolio": [
+   {
+    "company": "Guava (fintech for Black-owned businesses)",
+    "domains": [
+     "fin"
+    ],
+    "stage": "pre-seed",
+    "source": "https://techcrunch.com/2022/07/26/fintech-guava-raises-2-4m-to-provide-banking-services-to-black-small-business-owners/",
+    "homeDeal": {
+     "program": "Cornell Tech portfolio",
+     "round": "Pre-seed",
+     "year": 2022
+    }
+   }
+  ]
+ },
+ {
+  "id": "precursor-ventures",
+  "name": "Precursor Ventures",
+  "location": "San Francisco",
+  "stages": [
+   "pre-seed",
+   "seed"
+  ],
+  "check": null,
+  "primary": [],
+  "secondary": [],
+  "anySector": true,
+  "tags": [],
+  "note": "Pre-seed specialist across sectors; Guava investor.",
+  "profileVerified": false,
+  "profileSources": [
+   "https://www.cbinsights.com/investor/precursor-ventures"
+  ],
+  "portfolio": [
+   {
+    "company": "Guava (fintech for Black-owned businesses)",
+    "domains": [
+     "fin"
+    ],
+    "stage": "pre-seed",
+    "source": "https://www.finsmes.com/?p=234423",
+    "homeDeal": {
+     "program": "Cornell Tech portfolio",
+     "round": "Pre-seed",
+     "year": 2022
+    }
+   }
+  ]
+ },
+ {
+  "id": "backstage-capital",
+  "name": "Backstage Capital",
+  "location": "Los Angeles",
+  "stages": [
+   "pre-seed"
+  ],
+  "check": null,
+  "primary": [],
+  "secondary": [],
+  "anySector": true,
+  "tags": [],
+  "note": "Backs underrepresented founders at pre-seed; Guava investor.",
+  "profileVerified": false,
+  "profileSources": [],
+  "portfolio": [
+   {
+    "company": "Guava (fintech for Black-owned businesses)",
+    "domains": [
+     "fin"
+    ],
+    "stage": "pre-seed",
+    "source": "https://www.finsmes.com/?p=234423",
+    "homeDeal": {
+     "program": "Cornell Tech portfolio",
+     "round": "Pre-seed",
+     "year": 2022
+    }
+   }
+  ]
+ },
+ {
+  "id": "battery-ventures",
+  "name": "Battery Ventures",
+  "location": "Boston & San Francisco",
+  "stages": [
+   "A",
+   "B"
+  ],
+  "check": null,
+  "primary": [
+   "ai"
+  ],
+  "secondary": [
+   "dh",
+   "bio"
+  ],
+  "anySector": false,
+  "tags": [],
+  "note": "Led Code Ocean's Series A and co-led its B.",
+  "profileVerified": false,
+  "profileSources": [],
+  "portfolio": [
+   {
+    "company": "Code Ocean (research software)",
+    "domains": [
+     "bio",
+     "ai"
+    ],
+    "stage": "A",
+    "source": "https://codeocean.com/press-release/code-ocean-announces-21-million-in-funding-to-accelerate-in-biotech",
+    "homeDeal": {
+     "program": "Cornell Tech portfolio",
+     "round": "Series A (lead)",
+     "year": 2021
+    }
+   },
+   {
+    "company": "Code Ocean (research software)",
+    "domains": [
+     "bio",
+     "ai"
+    ],
+    "stage": "B",
+    "source": "https://codeocean.com/blog/announcing-our-series-b-funding-round",
+    "homeDeal": {
+     "program": "Cornell Tech portfolio",
+     "round": "Series B (co-lead)",
+     "year": 2022
+    }
+   }
+  ]
+ },
+ {
+  "id": "joyance-partners",
+  "name": "Joyance Partners",
+  "location": "San Francisco",
+  "stages": [
+   "pre-seed",
+   "seed"
+  ],
+  "check": null,
+  "primary": [
+   "neuro",
+   "consumer"
+  ],
+  "secondary": [
+   "dh"
+  ],
+  "anySector": false,
+  "tags": [],
+  "note": "Pre-seed fund for brain and wellbeing products; Sharper Sense investor.",
+  "profileVerified": false,
+  "profileSources": [],
+  "portfolio": [
+   {
+    "company": "Sharper Sense (wearable neurotech)",
+    "domains": [
+     "neuro",
+     "dh"
+    ],
+    "stage": "seed",
+    "source": "https://www.vcbacked.co/company/sharper-sense",
+    "homeDeal": {
+     "program": "Cornell Tech portfolio",
+     "round": "Seed",
+     "year": 2025
+    }
+   }
+  ]
+ },
+ {
+  "id": "band-of-angels",
+  "name": "Band of Angels",
+  "location": "Menlo Park, CA",
+  "stages": [
+   "seed"
+  ],
+  "check": null,
+  "primary": [],
+  "secondary": [],
+  "anySector": true,
+  "tags": [],
+  "note": "Angel group; Sharper Sense investor.",
+  "profileVerified": false,
+  "profileSources": [],
+  "portfolio": [
+   {
+    "company": "Sharper Sense (wearable neurotech)",
+    "domains": [
+     "neuro",
+     "dh"
+    ],
+    "stage": "seed",
+    "source": "https://www.cbinsights.com/company/sharper-sense",
+    "homeDeal": {
+     "program": "Cornell Tech portfolio",
+     "round": "Seed",
+     "year": 2025
+    }
+   }
+  ]
+ },
+ {
+  "id": "gaingels",
+  "name": "Gaingels",
+  "location": "Burlington, VT (national)",
+  "stages": [
+   "seed",
+   "A",
+   "B"
+  ],
+  "check": null,
+  "primary": [],
+  "secondary": [],
+  "anySector": true,
+  "tags": [],
+  "note": "LGBTQ+-led syndicate that joins rounds across sectors; Sharper Sense investor.",
+  "profileVerified": false,
+  "profileSources": [
+   "https://gaingels.com/"
+  ],
+  "portfolio": [
+   {
+    "company": "Sharper Sense (wearable neurotech)",
+    "domains": [
+     "neuro",
+     "dh"
+    ],
+    "stage": "seed",
+    "source": "https://www.vcbacked.co/directory/investors/gaingels?page=36",
+    "homeDeal": {
+     "program": "Cornell Tech portfolio",
+     "round": "Seed",
+     "year": 2025
+    }
+   }
+  ]
+ },
+ {
+  "id": "nvp-capital",
+  "name": "nvp capital",
+  "location": "Newark, NJ",
+  "stages": [
+   "seed",
+   "A"
+  ],
+  "check": null,
+  "primary": [
+   "ai",
+   "fin"
+  ],
+  "secondary": [],
+  "anySector": false,
+  "tags": [],
+  "note": "Co-led Avina's seed.",
+  "profileVerified": false,
+  "profileSources": [],
+  "portfolio": [
+   {
+    "company": "Avina (AI sales intelligence)",
+    "domains": [
+     "ai"
+    ],
+    "stage": "seed",
+    "source": "https://www.tech.cornell.edu/news/cornell-tech-alumni-close-3-2-million-seed-round-for-avina/",
+    "homeDeal": {
+     "program": "Studio",
+     "round": "Seed (co-lead)",
+     "year": 2024
+    }
+   }
+  ]
+ },
+ {
+  "id": "y-combinator",
+  "name": "Y Combinator",
+  "location": "San Francisco",
+  "stages": [
+   "pre-seed"
+  ],
+  "check": {
+   "min": 0.5,
+   "max": 0.5
+  },
+  "primary": [],
+  "secondary": [],
+  "anySector": true,
+  "tags": [],
+  "note": "Accelerator with standard pre-seed deal; Avina investor.",
+  "profileVerified": false,
+  "profileSources": [],
+  "portfolio": [
+   {
+    "company": "Avina (AI sales intelligence)",
+    "domains": [
+     "ai"
+    ],
+    "stage": "seed",
+    "source": "https://www.tech.cornell.edu/news/cornell-tech-alumni-close-3-2-million-seed-round-for-avina/",
+    "homeDeal": {
+     "program": "Studio",
+     "round": "Seed",
+     "year": 2024
+    }
+   }
+  ]
+ },
+ {
+  "id": "m13",
+  "name": "M13",
+  "location": "New York & Los Angeles",
+  "stages": [
+   "seed",
+   "A"
+  ],
+  "check": null,
+  "primary": [
+   "ai",
+   "consumer",
+   "fin"
+  ],
+  "secondary": [
+   "dh"
+  ],
+  "anySector": false,
+  "tags": [],
+  "note": "Led Makora's seed (Cornell Tech faculty startup).",
+  "profileVerified": false,
+  "profileSources": [],
+  "portfolio": [
+   {
+    "company": "Makora (GPU efficiency)",
+    "domains": [
+     "ai"
+    ],
+    "stage": "seed",
+    "source": "https://tech.cornell.edu/news/makora/",
+    "homeDeal": {
+     "program": "Faculty-led",
+     "round": "Seed (lead)",
+     "year": 2025
+    }
+   }
+  ]
+ },
+ {
+  "id": "flybridge",
+  "name": "Flybridge",
+  "location": "New York & Boston",
+  "stages": [
+   "pre-seed",
+   "seed"
+  ],
+  "check": null,
+  "primary": [
+   "ai"
+  ],
+  "secondary": [],
+  "anySector": false,
+  "tags": [],
+  "note": "In Makora's seed (Cornell Tech faculty startup).",
+  "profileVerified": false,
+  "profileSources": [],
+  "portfolio": [
+   {
+    "company": "Makora (GPU efficiency)",
+    "domains": [
+     "ai"
+    ],
+    "stage": "seed",
+    "source": "https://tech.cornell.edu/news/makora/",
+    "homeDeal": {
+     "program": "Faculty-led",
+     "round": "Seed",
+     "year": 2025
+    }
+   }
+  ]
+ },
+ {
+  "id": "falcon-iii-ventures",
+  "name": "Falcon III Ventures",
+  "location": "New York",
+  "stages": [
+   "seed"
+  ],
+  "check": null,
+  "primary": [
+   "dh"
+  ],
+  "secondary": [],
+  "anySector": false,
+  "tags": [],
+  "note": "Led Biotia's seed.",
+  "profileVerified": false,
+  "profileSources": [],
+  "portfolio": [
+   {
+    "company": "Biotia (pathogen genomics)",
+    "domains": [
+     "bio",
+     "dh"
+    ],
+    "stage": "seed",
+    "source": "https://tech.cornell.edu/news/biotia-raises-2-5m-seed-round/",
+    "homeDeal": {
+     "program": "Runway",
+     "round": "Seed (lead)",
+     "year": 2019
+    }
+   }
+  ]
+ }
+]

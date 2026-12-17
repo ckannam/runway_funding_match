@@ -1,0 +1,44 @@
+# Cornell Tech Runway — school config. Everything school-specific lives here or in data/.
+id: cornell-runway
+name: Runway Funder Match
+logo: RF
+institution: Cornell Tech Runway
+siteUrl: https://ckannam.github.io/runway_funding_match/cornell-runway/
+rubric: v2
+
+theme:
+  primary: "#B31B1B"        # Cornell red: masthead, headings, primary actions
+  primaryHover: "#8F1515"
+  accent: "#222222"         # charcoal: rules and badges
+  accentBg: "#F3F3F3"
+  accentBorder: "#D0D0D0"
+
+copy:
+  metaDescription: >-
+    A funder-matching tool for the startups in Cornell Tech's Runway program. Browse startups by sector,
+    open a funding profile to see ranked investors and grant programs with fit scores and reasons, or open
+    an investor to see which startups it fits; download startup one-pagers.
+  heroLabel: "CORNELL TECH RUNWAY · 2025 & 2026 COHORTS"
+  heroTitle: "Which Runway startups fit your investor?"
+  heroSub: "Search a startup or a firm to see ranked investors and grant programs, the reasons behind each match, and a one-pager to share."
+  catalogTitle: "Browse the cohorts by sector"
+  allTitle: "All Runway startups"
+  stageNote: "every Runway company is pre-seed"
+  anySectorReason: "backs Cornell founders in any sector"
+  footer: >-
+    Prepared by Cole Kannam, Duke '27, from public announcements and investor databases (see How it works).
+    Independent project, not affiliated with or endorsed by Cornell Tech or any firm listed. Fit scores are
+    model outputs (0–1), not probabilities. Confirm details before contacting anyone.
+
+badges:
+  homeDeal: "Backed a Cornell Tech startup"
+  tags:
+    cornell: "Cornell-affiliated investors"
+
+popular:
+  - { label: "MedComm Health", go: "#/startup/medcomm-health" }
+  - { label: "RRE Ventures", go: "#/vc/rre-ventures" }
+  - { label: "Neurotech", go: "#/domain/neuro" }
+
+features:
+  pitchbookUpload: true

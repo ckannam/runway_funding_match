@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{name}}</title>
+  <meta name="description" content="{{copy.metaDescription}}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,600;0,700;1,600&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>{{{themeCss}}}</style>
+  <script src="data.js" defer></script>
+  <script src="score.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+
+<nav class="top-nav">
+  <div class="nav-inner">
+    <div class="nav-brand">
+      <div class="nav-logo">{{logo}}</div>
+      <span class="nav-name">{{name}}</span>
+    </div>
+    <div class="nav-links">
+      <button class="nav-link" data-go="#/">Catalog</button>
+      <button class="nav-link" data-go="#/investors">Investors</button>
+      <button class="nav-link" data-go="#/grants">Grant programs</button>
+      <button class="nav-link" data-go="#/method">How it works</button>
+    </div>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="hero-inner">
+    <p class="hero-label">{{copy.heroLabel}}</p>
+    <h1 class="hero-title">{{copy.heroTitle}}</h1>
+    <p class="hero-sub">{{copy.heroSub}}</p>
+    <div class="hero-search">
+      <div class="search-row">
+        <svg class="search-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M15 15l-3-3"/></svg>
+        <input type="text" id="q" placeholder="Search startups, firms, or sectors" autocomplete="off" aria-autocomplete="list">
+        <button class="btn btn-dark" id="qBtn">Search</button>
+      </div>
+      <div class="search-suggest" id="suggest" role="listbox" style="display:none"></div>
+      <div class="popular-row">
+        <span class="popular-label">Popular:</span>
+        {{{popularChips}}}
+      </div>
+      <div class="upload-row" id="up"{{{uploadHidden}}}>
+        <label>Upload PitchBook investor export (CSV)<input type="file" id="file" accept=".csv,text/csv"></label>
+        <span id="upmsg">Re-scores every startup in this browser only. Nothing is saved or sent.</span>
+        <button id="reset" hidden>Back to public data</button>
+      </div>
+    </div>
+    <p class="statline" id="statLine"></p>
+  </div>
+</section>
+
+<section class="page-body" id="view"></section>
+
+<footer class="site-foot">{{copy.footer}}</footer>
+
+<div id="previewModal">
+  <div id="previewBox">
+    <div id="previewHeader">
+      <span id="previewTitle"></span>
+      <div id="previewHeaderActions">
+        <button class="btn btn-secondary btn-sm" id="previewDl">Download</button>
+        <button id="previewClose" title="Close">&#x2715;</button>
+      </div>
+    </div>
+    <div id="previewBody">
+      <iframe id="previewFrame" src="" title="One-pager preview"></iframe>
+      <div id="previewFallback">
+        <p>Word documents can only be previewed on the live GitHub Pages site.</p>
+        <button class="btn btn-primary btn-sm" id="previewDl2">Download to view</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
