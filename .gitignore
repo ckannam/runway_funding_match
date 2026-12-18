@@ -6,5 +6,6 @@ schools/*/data/private/
 research/*_confirmed_deals.json
 dist/
 node_modules/
+server/node_modules/
 schools/*/onepager-src/out/
 .DS_Store

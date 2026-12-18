@@ -1,0 +1,16 @@
+{
+  "name": "funder-match-research",
+  "private": true,
+  "description": "Live firm-research backend for the funder-match sites. One shared service for all schools.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.104.2",
+    "express": "^4.19.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
