@@ -1,0 +1,114 @@
+[
+ {
+  "name": "Josh Wolfe",
+  "firm": "Lux Capital",
+  "connection": "Cornell alum",
+  "role": "Co-Founder & Managing Partner",
+  "entityType": "VC \u2013 Deep tech",
+  "source": "https://luxcapital.com/team/josh-wolfe"
+ },
+ {
+  "name": "Zack Schildhorn",
+  "firm": "Lux Capital",
+  "connection": "BS Engineering + MBA, Cornell University (self-designed materials science & entrepreneurship curriculum)",
+  "role": "Venture Partner",
+  "entityType": "VC \u2013 Deep tech",
+  "source": "https://www.luxcapital.com/advisors/zack-schildhorn"
+ },
+ {
+  "name": "Aaron Holiday",
+  "firm": "645 Ventures",
+  "connection": "MBA, Cornell Johnson; first Managing Entrepreneurial Officer at Cornell Tech (helped build Cornell Tech Studio); member of Cornell Tech governing board",
+  "role": "Co-Founder & Managing Partner",
+  "entityType": "VC \u2013 Early stage",
+  "source": "https://645ventures.com/team/aaron-holiday"
+ },
+ {
+  "name": "George Ruizcalderon",
+  "firm": "Flybridge",
+  "connection": "Studied at Cornell School of Hotel Administration",
+  "role": "See Flybridge bio",
+  "entityType": "VC \u2013 Early stage",
+  "source": "https://www.flybridge.com/george-ruizcalderon/"
+ },
+ {
+  "name": "David Baiada",
+  "firm": "Primary Venture Partners",
+  "connection": "BA Economics, Cornell University",
+  "role": "Healthcare Advisory Board member",
+  "entityType": "VC \u2013 Seed",
+  "source": "https://www.primary.vc/firstedition/posts/primary-s-newest-healthcare-advisory-board/"
+ },
+ {
+  "name": "Neeraj Agrawal",
+  "firm": "Battery Ventures",
+  "connection": "BS Computer Science, Cornell",
+  "role": "General Partner",
+  "entityType": "VC \u2013 Multi-stage",
+  "source": "https://www.battery.com/people/neeraj-agrawal/"
+ },
+ {
+  "name": "Alan Hirzel",
+  "firm": "Battery Ventures",
+  "connection": "BS Plant Molecular Biology, MS Bioprocessing & Food Science, and MBA, Cornell University",
+  "role": "See Battery bio",
+  "entityType": "VC \u2013 Multi-stage",
+  "source": "https://www.battery.com/people/alan-hirzel/"
+ },
+ {
+  "name": "Jacques Sisteron",
+  "firm": "Upfront Ventures",
+  "connection": "BS Applied Economics & Management and MEng Materials Science & Engineering, Cornell",
+  "role": "See Upfront bio",
+  "entityType": "VC \u2013 Early stage",
+  "source": "https://upfront.com/people/jacques-sisteron"
+ },
+ {
+  "name": "Mia Farnham",
+  "firm": "Precursor Ventures",
+  "connection": "Cornell University alumna (per Precursor site profile data)",
+  "role": "Principal",
+  "entityType": "VC \u2013 Pre-seed",
+  "source": "https://precursorvc.com/portfolio"
+ },
+ {
+  "name": "Katie Li",
+  "firm": "Pear VC",
+  "connection": "Cornell graduate, Operations Research & Information Engineering and Computer Science (joined Pear ~2023; confirm still there)",
+  "role": "Data Analyst",
+  "entityType": "VC \u2013 Pre-seed / Seed",
+  "source": "https://pear.vc/welcoming-katie-li-to-pear-as-our-data-analyst/"
+ },
+ {
+  "name": "Sam Sezak",
+  "firm": "Red Bear Angels / Red Bear Ventures",
+  "connection": "Cornell '98; founded Red Bear Angels, the Cornell alumni angel network (1,000+ Cornell entrepreneurs, ~100 active investors)",
+  "role": "Founder",
+  "entityType": "Angel group \u2013 Cornell alumni",
+  "source": "https://alumni.cornell.edu/article/red-bear-angels-investing-in-innovation"
+ },
+ {
+  "name": "Harvey Kinzelberg",
+  "firm": "Red Bear Angels / Red Bear Ventures",
+  "connection": "Cornell '67",
+  "role": "Co-Founder",
+  "entityType": "Angel group \u2013 Cornell alumni",
+  "source": "https://alumni.cornell.edu/article/red-bear-angels-investing-in-innovation"
+ },
+ {
+  "name": "John Alexander",
+  "firm": "Red Bear Angels / Red Bear Ventures",
+  "connection": "Cornell '74, MBA",
+  "role": "Co-Founder",
+  "entityType": "Angel group \u2013 Cornell alumni",
+  "source": "https://alumni.cornell.edu/category/career-support"
+ },
+ {
+  "name": "Meghan Cross",
+  "firm": "Red Bear Angels / Red Bear Ventures",
+  "connection": "Cornell '08; first managing director of Red Bear Angels Management",
+  "role": "Member; former Managing Director",
+  "entityType": "Angel group \u2013 Cornell alumni",
+  "source": "https://alumni.cornell.edu/article/red-bear-angels-investing-in-innovation"
+ }
+]

@@ -1,0 +1,26 @@
+[
+ {
+  "name": "Zak Doric, PhD",
+  "firm": "Andreessen Horowitz (a16z Bio + Health)",
+  "connection": "PhD Neuroscience, UCSF (Hillblom Graduate Fellow)",
+  "role": "Investing Partner, Bio + Health",
+  "entityType": "VC \u2013 Multi-stage",
+  "source": "https://a16z.com/author/zak-doric/"
+ },
+ {
+  "name": "Bryan Faust, PhD",
+  "firm": "Andreessen Horowitz (a16z Bio + Health)",
+  "connection": "PhD Biophysics, UCSF",
+  "role": "Investing Partner, Bio + Health",
+  "entityType": "VC \u2013 Multi-stage",
+  "source": "https://a16z.com/author/bryan-faust/"
+ },
+ {
+  "name": "Matthew Callahan",
+  "firm": "The Column Group",
+  "connection": "PhD, UCSF Chemistry & Chemical Biology program (2023, Gestwicki lab)",
+  "role": "Associate",
+  "entityType": "VC \u2013 Biotech",
+  "source": "https://ccb.ucsf.edu/node/58636"
+ }
+]

@@ -437,7 +437,7 @@
   {
     "id": "floating-point",
     "name": "Floating Point",
-    "location": "San Francisco, CA",
+    "location": "",
     "stages": [
       "A"
     ],
@@ -583,6 +583,78 @@
     ]
   },
   {
+    "id": "global-impact-fund-ii",
+    "name": "Global Impact Fund II",
+    "location": "",
+    "stages": [
+      "seed"
+    ],
+    "check": null,
+    "primary": [
+      "ai"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Sunthetics.",
+    "profileVerified": false,
+    "profileSources": [
+      "https://finsmes.com/2024/11/sunthetics-raises-4m-in-seed-funding.html"
+    ],
+    "portfolio": [
+      {
+        "company": "Sunthetics",
+        "domains": [
+          "ai"
+        ],
+        "stage": "seed",
+        "source": "https://finsmes.com/2024/11/sunthetics-raises-4m-in-seed-funding.html",
+        "homeDeal": {
+          "program": "NYU Tandon spinout",
+          "round": "Seed $4M",
+          "year": 2024
+        }
+      }
+    ]
+  },
+  {
+    "id": "graphene-ventures",
+    "name": "Graphene Ventures",
+    "location": "",
+    "stages": [
+      "seed"
+    ],
+    "check": null,
+    "primary": [
+      "ai",
+      "dh"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed MICSI.",
+    "profileVerified": false,
+    "profileSources": [
+      "https://graphenevc.com/micsi"
+    ],
+    "portfolio": [
+      {
+        "company": "MICSI",
+        "domains": [
+          "dh",
+          "ai"
+        ],
+        "stage": "seed",
+        "source": "https://graphenevc.com/micsi",
+        "homeDeal": {
+          "program": "NYU Langone spinout",
+          "round": "Seed",
+          "year": 2023
+        }
+      }
+    ]
+  },
+  {
     "id": "haventure",
     "name": "Haventure",
     "location": "",
@@ -615,6 +687,41 @@
           "program": "NYU TOV portfolio",
           "round": "Seed $5M",
           "year": 2022
+        }
+      }
+    ]
+  },
+  {
+    "id": "hearst-level-up-ventures",
+    "name": "Hearst Level Up Ventures",
+    "location": "",
+    "stages": [
+      "seed"
+    ],
+    "check": null,
+    "primary": [
+      "ai"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Sunthetics.",
+    "profileVerified": false,
+    "profileSources": [
+      "https://finsmes.com/2024/11/sunthetics-raises-4m-in-seed-funding.html"
+    ],
+    "portfolio": [
+      {
+        "company": "Sunthetics",
+        "domains": [
+          "ai"
+        ],
+        "stage": "seed",
+        "source": "https://finsmes.com/2024/11/sunthetics-raises-4m-in-seed-funding.html",
+        "homeDeal": {
+          "program": "NYU Tandon spinout",
+          "round": "Seed $4M",
+          "year": 2024
         }
       }
     ]
@@ -691,6 +798,41 @@
     ]
   },
   {
+    "id": "l-attitude-ventures",
+    "name": "L'ATTITUDE Ventures",
+    "location": "",
+    "stages": [
+      "seed"
+    ],
+    "check": null,
+    "primary": [
+      "ai"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Sunthetics.",
+    "profileVerified": false,
+    "profileSources": [
+      "https://finsmes.com/2024/11/sunthetics-raises-4m-in-seed-funding.html"
+    ],
+    "portfolio": [
+      {
+        "company": "Sunthetics",
+        "domains": [
+          "ai"
+        ],
+        "stage": "seed",
+        "source": "https://finsmes.com/2024/11/sunthetics-raises-4m-in-seed-funding.html",
+        "homeDeal": {
+          "program": "NYU Tandon spinout",
+          "round": "Seed $4M (lead)",
+          "year": 2024
+        }
+      }
+    ]
+  },
+  {
     "id": "mayo-clinic-ventures",
     "name": "Mayo Clinic Ventures",
     "location": "Rochester, MN",
@@ -722,6 +864,80 @@
         "homeDeal": {
           "program": "NYU-backed (Weizmann spinout; NYU is an investor)",
           "round": "Series B2 $24M",
+          "year": 2026
+        }
+      }
+    ]
+  },
+  {
+    "id": "metavallon-vc",
+    "name": "Metavallon VC",
+    "location": "",
+    "stages": [
+      "seed"
+    ],
+    "check": null,
+    "primary": [
+      "ai",
+      "dh"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Imagenomix.",
+    "profileVerified": false,
+    "profileSources": [
+      "https://www.genomeweb.com/node/652936"
+    ],
+    "portfolio": [
+      {
+        "company": "Imagenomix",
+        "domains": [
+          "dh",
+          "ai"
+        ],
+        "stage": "seed",
+        "source": "https://www.genomeweb.com/node/652936",
+        "homeDeal": {
+          "program": "NYU TOV FY24 cohort",
+          "round": "Seed $3.2M",
+          "year": 2026
+        }
+      }
+    ]
+  },
+  {
+    "id": "modi-ventures",
+    "name": "Modi Ventures",
+    "location": "Houston, TX",
+    "stages": [
+      "seed"
+    ],
+    "check": null,
+    "primary": [
+      "ai",
+      "dh"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Imagenomix.",
+    "profileVerified": false,
+    "profileSources": [
+      "https://www.genomeweb.com/node/652936"
+    ],
+    "portfolio": [
+      {
+        "company": "Imagenomix",
+        "domains": [
+          "dh",
+          "ai"
+        ],
+        "stage": "seed",
+        "source": "https://www.genomeweb.com/node/652936",
+        "homeDeal": {
+          "program": "NYU TOV FY24 cohort",
+          "round": "Seed $3.2M (lead)",
           "year": 2026
         }
       }
@@ -760,6 +976,74 @@
           "program": "NYU TOV portfolio",
           "round": "Seed $5M",
           "year": 2022
+        }
+      }
+    ]
+  },
+  {
+    "id": "nyu-innovation-venture-fund",
+    "name": "NYU Innovation Venture Fund",
+    "location": "New York, NY",
+    "stages": [
+      "seed"
+    ],
+    "check": null,
+    "primary": [],
+    "secondary": [],
+    "anySector": true,
+    "tags": [],
+    "note": "Backed Imagenomix.",
+    "profileVerified": false,
+    "profileSources": [
+      "https://www.genomeweb.com/node/652936"
+    ],
+    "portfolio": [
+      {
+        "company": "Imagenomix",
+        "domains": [
+          "dh",
+          "ai"
+        ],
+        "stage": "seed",
+        "source": "https://www.genomeweb.com/node/652936",
+        "homeDeal": {
+          "program": "NYU TOV FY24 cohort",
+          "round": "Seed $3.2M",
+          "year": 2026
+        }
+      }
+    ]
+  },
+  {
+    "id": "nyu-langone-venture-fund",
+    "name": "NYU Langone Venture Fund",
+    "location": "New York, NY",
+    "stages": [
+      "seed"
+    ],
+    "check": null,
+    "primary": [],
+    "secondary": [],
+    "anySector": true,
+    "tags": [],
+    "note": "Backed Imagenomix.",
+    "profileVerified": false,
+    "profileSources": [
+      "https://www.genomeweb.com/node/652936"
+    ],
+    "portfolio": [
+      {
+        "company": "Imagenomix",
+        "domains": [
+          "dh",
+          "ai"
+        ],
+        "stage": "seed",
+        "source": "https://www.genomeweb.com/node/652936",
+        "homeDeal": {
+          "program": "NYU TOV FY24 cohort",
+          "round": "Seed $3.2M",
+          "year": 2026
         }
       }
     ]
@@ -834,6 +1118,41 @@
           "program": "NYU TOV portfolio",
           "round": "Series B $41M",
           "year": 2023
+        }
+      }
+    ]
+  },
+  {
+    "id": "s3-ventures",
+    "name": "S3 Ventures",
+    "location": "Austin, TX",
+    "stages": [
+      "seed"
+    ],
+    "check": null,
+    "primary": [
+      "ai"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Sunthetics.",
+    "profileVerified": false,
+    "profileSources": [
+      "https://finsmes.com/2024/11/sunthetics-raises-4m-in-seed-funding.html"
+    ],
+    "portfolio": [
+      {
+        "company": "Sunthetics",
+        "domains": [
+          "ai"
+        ],
+        "stage": "seed",
+        "source": "https://finsmes.com/2024/11/sunthetics-raises-4m-in-seed-funding.html",
+        "homeDeal": {
+          "program": "NYU Tandon spinout",
+          "round": "Seed $4M",
+          "year": 2024
         }
       }
     ]
@@ -992,6 +1311,78 @@
           "program": "NYU TOV portfolio",
           "round": "Series A $20.4M",
           "year": 2025
+        }
+      }
+    ]
+  },
+  {
+    "id": "verge-healthtech-fund",
+    "name": "Verge HealthTech Fund",
+    "location": "Singapore",
+    "stages": [
+      "seed"
+    ],
+    "check": null,
+    "primary": [
+      "ai",
+      "dh"
+    ],
+    "secondary": [],
+    "anySector": false,
+    "tags": [],
+    "note": "Backed Imagenomix.",
+    "profileVerified": false,
+    "profileSources": [
+      "https://www.genomeweb.com/node/652936"
+    ],
+    "portfolio": [
+      {
+        "company": "Imagenomix",
+        "domains": [
+          "dh",
+          "ai"
+        ],
+        "stage": "seed",
+        "source": "https://www.genomeweb.com/node/652936",
+        "homeDeal": {
+          "program": "NYU TOV FY24 cohort",
+          "round": "Seed $3.2M",
+          "year": 2026
+        }
+      }
+    ]
+  },
+  {
+    "id": "y-combinator",
+    "name": "Y Combinator",
+    "location": "San Francisco",
+    "stages": [
+      "pre-seed"
+    ],
+    "check": {
+      "min": 0.5,
+      "max": 0.5
+    },
+    "primary": [],
+    "secondary": [],
+    "anySector": true,
+    "tags": [],
+    "note": "Backed MICSI.",
+    "profileVerified": false,
+    "profileSources": [],
+    "portfolio": [
+      {
+        "company": "MICSI",
+        "domains": [
+          "dh",
+          "ai"
+        ],
+        "stage": "pre-seed",
+        "source": "https://www.ycombinator.com/companies/micsi",
+        "homeDeal": {
+          "program": "NYU Langone spinout",
+          "round": "YC Summer 2023",
+          "year": 2023
         }
       }
     ]

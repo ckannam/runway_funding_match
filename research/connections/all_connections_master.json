@@ -1,0 +1,425 @@
+[
+ {
+  "school": "ucsf",
+  "name": "Zak Doric, PhD",
+  "firm": "Andreessen Horowitz (a16z Bio + Health)",
+  "connection": "PhD Neuroscience, UCSF (Hillblom Graduate Fellow)",
+  "role": "Investing Partner, Bio + Health",
+  "entityType": "VC \u2013 Multi-stage",
+  "source": "https://a16z.com/author/zak-doric/"
+ },
+ {
+  "school": "ucsf",
+  "name": "Bryan Faust, PhD",
+  "firm": "Andreessen Horowitz (a16z Bio + Health)",
+  "connection": "PhD Biophysics, UCSF",
+  "role": "Investing Partner, Bio + Health",
+  "entityType": "VC \u2013 Multi-stage",
+  "source": "https://a16z.com/author/bryan-faust/"
+ },
+ {
+  "school": "ucsf",
+  "name": "Matthew Callahan",
+  "firm": "The Column Group",
+  "connection": "PhD, UCSF Chemistry & Chemical Biology program (2023, Gestwicki lab)",
+  "role": "Associate",
+  "entityType": "VC \u2013 Biotech",
+  "source": "https://ccb.ucsf.edu/node/58636"
+ },
+ {
+  "school": "columbia",
+  "name": "Cooper Bates",
+  "firm": "Clean Energy Ventures",
+  "connection": "BS Industrial Engineering & Operations Research, Columbia University",
+  "role": "Analyst",
+  "entityType": "VC \u2013 Climate",
+  "source": "https://cleanenergyventures.com/team-members/cooper-bates"
+ },
+ {
+  "school": "cornell",
+  "name": "Dan Goldman",
+  "firm": "Clean Energy Ventures",
+  "connection": "BS, Cornell University; former chair, External Advisory Board of Cornell's Atkinson Center for a Sustainable Future",
+  "role": "Co-Founder & Managing Partner",
+  "entityType": "VC \u2013 Climate",
+  "source": "https://cleanenergyventures.com/team-members/dan-goldman"
+ },
+ {
+  "school": "columbia",
+  "name": "Maya Bhat, PhD",
+  "firm": "Clean Energy Ventures",
+  "connection": "Bachelor's degree, Columbia University (dual degree with Claremont McKenna)",
+  "role": "Investor",
+  "entityType": "VC \u2013 Climate",
+  "source": "https://cleanenergyventures.com/team-members/maya-bhat-phd"
+ },
+ {
+  "school": "cornell",
+  "name": "Elyse Winer",
+  "firm": "Material Impact",
+  "connection": "BS Industrial & Labor Relations, Cornell University",
+  "role": "Partner",
+  "entityType": "VC \u2013 Deep tech / materials",
+  "source": "https://www.materialimpact.com/the-team/elyse-winer/"
+ },
+ {
+  "school": "columbia",
+  "name": "Adam Sharkawy, PhD",
+  "firm": "Material Impact",
+  "connection": "Executive in Residence, Columbia University (affiliation, not alumnus)",
+  "role": "Co-Founder & Managing Partner",
+  "entityType": "VC \u2013 Deep tech / materials",
+  "source": "https://www.materialimpact.com/the-team/adam-sharkawy-phd/"
+ },
+ {
+  "school": "columbia",
+  "name": "Melissa Fensterstock",
+  "firm": "Material Impact",
+  "connection": "Executive in Residence, Columbia University; spun out therapeutics companies from Columbia (affiliation)",
+  "role": "Company Building Advisor",
+  "entityType": "VC \u2013 Deep tech / materials",
+  "source": "https://www.materialimpact.com/the-team/melissa-fensterstock/"
+ },
+ {
+  "school": "northwestern",
+  "name": "Henry Heitzer, PhD",
+  "firm": "Earth Foundry (fka Energy Foundry)",
+  "connection": "PhD Chemistry, Northwestern University",
+  "role": "Director",
+  "entityType": "VC \u2013 Climate",
+  "source": "https://www.earthfoundry.com/team/henry-heitzer"
+ },
+ {
+  "school": "cornell",
+  "name": "Josh Wolfe",
+  "firm": "Lux Capital",
+  "connection": "Cornell alum",
+  "role": "Co-Founder & Managing Partner",
+  "entityType": "VC \u2013 Deep tech",
+  "source": "https://luxcapital.com/team/josh-wolfe"
+ },
+ {
+  "school": "cornell",
+  "name": "Zack Schildhorn",
+  "firm": "Lux Capital",
+  "connection": "BS Engineering + MBA, Cornell University (self-designed materials science & entrepreneurship curriculum)",
+  "role": "Venture Partner",
+  "entityType": "VC \u2013 Deep tech",
+  "source": "https://www.luxcapital.com/advisors/zack-schildhorn"
+ },
+ {
+  "school": "northwestern",
+  "name": "Emily Lee",
+  "firm": "Lux Capital",
+  "connection": "JD, Northwestern Pritzker School of Law",
+  "role": "Team member (see Lux bio)",
+  "entityType": "VC \u2013 Deep tech",
+  "source": "https://www.luxcapital.com/people/emily-lee"
+ },
+ {
+  "school": "nyu",
+  "name": "Deborah Zajac",
+  "firm": "SOSV (SOSV NY / IndieBio NY / HAX)",
+  "connection": "MBA Finance & Entrepreneurship, NYU Stern",
+  "role": "General Partner, SOSV NY",
+  "entityType": "VC \u2013 Deep tech / Accelerator",
+  "source": "https://sosv.com/team/deborah-zajac/"
+ },
+ {
+  "school": "columbia",
+  "name": "Deborah Zajac",
+  "firm": "SOSV (SOSV NY / IndieBio NY / HAX)",
+  "connection": "Former Executive-in-Residence, Columbia Technology Ventures; worked with Columbia researchers on commercialization (affiliation)",
+  "role": "General Partner, SOSV NY",
+  "entityType": "VC \u2013 Deep tech / Accelerator",
+  "source": "https://sosv.com/team/deborah-zajac/"
+ },
+ {
+  "school": "nyu",
+  "name": "Parsa Amiri",
+  "firm": "SOSV (SOSV NY / IndieBio NY / HAX)",
+  "connection": "Led Life Sciences track at Endless Frontier Labs (NYU Stern); previously at NYU's tech transfer office (affiliation)",
+  "role": "Investment Analyst, SOSV NY",
+  "entityType": "VC \u2013 Deep tech / Accelerator",
+  "source": "https://sosv.com/team/parsa-amiri/"
+ },
+ {
+  "school": "nyu",
+  "name": "Toshi Akashige, PhD",
+  "firm": "SOSV (SOSV NY / IndieBio NY / HAX)",
+  "connection": "PhD Chemical Engineering, NYU",
+  "role": "Chemical Lab Manager, HAX",
+  "entityType": "VC \u2013 Deep tech / Accelerator",
+  "source": "https://sosv.com/prototyping-to-production-how-hax-helps-founders-build-hard-tech/"
+ },
+ {
+  "school": "cornell",
+  "name": "Luis Bacalao",
+  "firm": "DCVC (DCVC Bio)",
+  "connection": "Bachelor's degree, Cornell University",
+  "role": "Chief Legal Officer & General Counsel",
+  "entityType": "VC \u2013 Deep tech",
+  "source": "https://www.dcvc.com/news-insights/welcoming-chief-legal-officer-and-general-counsel-luis-bacalao-to-dcvc/"
+ },
+ {
+  "school": "columbia",
+  "name": "Luis Bacalao",
+  "firm": "DCVC (DCVC Bio)",
+  "connection": "JD, Columbia Law School",
+  "role": "Chief Legal Officer & General Counsel",
+  "entityType": "VC \u2013 Deep tech",
+  "source": "https://www.dcvc.com/news-insights/welcoming-chief-legal-officer-and-general-counsel-luis-bacalao-to-dcvc/"
+ },
+ {
+  "school": "columbia",
+  "name": "Dr. Emily Park",
+  "firm": "DCVC (DCVC Bio)",
+  "connection": "BA English Literature, Columbia University",
+  "role": "Principal, DCVC Bio",
+  "entityType": "VC \u2013 Deep tech",
+  "source": "https://www.dcvc.com/team/dr-emily-park/"
+ },
+ {
+  "school": "nyu",
+  "name": "Alan Cohen",
+  "firm": "DCVC (DCVC Bio)",
+  "connection": "MBA, New York University; mentor at NYU-backed Endless Frontier Labs",
+  "role": "Partner (per DCVC team page)",
+  "entityType": "VC \u2013 Deep tech",
+  "source": "https://www.dcvc.com/team/alan-cohen/"
+ },
+ {
+  "school": "columbia",
+  "name": "Charles Zuker, PhD",
+  "firm": "The Column Group",
+  "connection": "Professor of Biochemistry & Molecular Biophysics and Neuroscience, Columbia University Irving Medical Center; HHMI Investigator (faculty, not alumnus); Nilo Therapeutics is built on his Columbia lab's research",
+  "role": "Science Partner",
+  "entityType": "VC \u2013 Biotech",
+  "source": "https://www.thecolumngroup.com/tcg-team/"
+ },
+ {
+  "school": "nyu",
+  "name": "Matias Van Thienen",
+  "firm": "Founders Fund",
+  "connection": "BS Finance & Information Systems, NYU Stern",
+  "role": "Team member (see Founders Fund bio)",
+  "entityType": "VC \u2013 Multi-stage",
+  "source": "https://foundersfund.com/team/matias-van-thienen/"
+ },
+ {
+  "school": "nyu",
+  "name": "Matt Scott",
+  "firm": "Alumni Ventures",
+  "connection": "MBA, NYU Stern",
+  "role": "Managing Partner (Seed Fund)",
+  "entityType": "VC \u2013 Alumni network funds",
+  "source": "https://www.av.vc/blog/a-conversation-with-our-seed-fund-team"
+ },
+ {
+  "school": "nyu",
+  "name": "Charles Patrick",
+  "firm": "Alumni Ventures",
+  "connection": "MBA Finance & Entrepreneurship, NYU Stern",
+  "role": "Team member (see AV bio)",
+  "entityType": "VC \u2013 Alumni network funds",
+  "source": "https://www.av.vc/people/charles-patrick"
+ },
+ {
+  "school": "nyu",
+  "name": "Rob Adams",
+  "firm": "Alumni Ventures",
+  "connection": "NYU alumnus; Managing Partner of Bleecker Street Ventures, AV's fund for NYU alumni",
+  "role": "Managing Partner, Bleecker Street Ventures",
+  "entityType": "VC \u2013 Alumni network funds",
+  "source": "https://www.av.vc/funds/bleeckerstreet"
+ },
+ {
+  "school": "nyu",
+  "name": "Ludwig Schulze",
+  "firm": "Alumni Ventures",
+  "connection": "NYU alumnus; Managing Partner of Bleecker Street Ventures, AV's fund for NYU alumni",
+  "role": "Managing Partner, Bleecker Street Ventures",
+  "entityType": "VC \u2013 Alumni network funds",
+  "source": "https://www.av.vc/funds/bleeckerstreet"
+ },
+ {
+  "school": "nyu",
+  "name": "Taylor Horty",
+  "firm": "B Capital Group",
+  "connection": "MBA, NYU Stern",
+  "role": "Team member, New York (see B Capital bio)",
+  "entityType": "VC \u2013 Multi-stage",
+  "source": "https://b.capital/team/taylor-horty/"
+ },
+ {
+  "school": "columbia",
+  "name": "Amol Sarva, PhD",
+  "firm": "LifeX Ventures",
+  "connection": "BA, Columbia University; teaches at Columbia",
+  "role": "Founding Partner",
+  "entityType": "VC \u2013 Health / AI",
+  "source": "https://lifex.vc/team/veeral-mehta"
+ },
+ {
+  "school": "columbia",
+  "name": "Veeral Mehta, MD",
+  "firm": "LifeX Ventures",
+  "connection": "MBA, Columbia (per LifeX team page)",
+  "role": "Senior Associate",
+  "entityType": "VC \u2013 Health / AI",
+  "source": "https://www.lifex.vc/team"
+ },
+ {
+  "school": "columbia",
+  "name": "Angelina Fung",
+  "firm": "LifeX Ventures",
+  "connection": "MS Sustainable Finance & Social Innovation, Columbia University",
+  "role": "Investment Team",
+  "entityType": "VC \u2013 Health / AI",
+  "source": "https://www.lifex.vc/team/angelina-fung"
+ },
+ {
+  "school": "columbia",
+  "name": "Inaki Berenguer, PhD",
+  "firm": "LifeX Ventures",
+  "connection": "Two-year Fulbright Scholar at Columbia University (visiting, not a degree)",
+  "role": "Partner (see LifeX bio)",
+  "entityType": "VC \u2013 Health / AI",
+  "source": "https://www.lifex.vc/team"
+ },
+ {
+  "school": "cornell",
+  "name": "Aaron Holiday",
+  "firm": "645 Ventures",
+  "connection": "MBA, Cornell Johnson; first Managing Entrepreneurial Officer at Cornell Tech (helped build Cornell Tech Studio); member of Cornell Tech governing board",
+  "role": "Co-Founder & Managing Partner",
+  "entityType": "VC \u2013 Early stage",
+  "source": "https://645ventures.com/team/aaron-holiday"
+ },
+ {
+  "school": "cornell",
+  "name": "George Ruizcalderon",
+  "firm": "Flybridge",
+  "connection": "Studied at Cornell School of Hotel Administration",
+  "role": "See Flybridge bio",
+  "entityType": "VC \u2013 Early stage",
+  "source": "https://www.flybridge.com/george-ruizcalderon/"
+ },
+ {
+  "school": "cornell",
+  "name": "David Baiada",
+  "firm": "Primary Venture Partners",
+  "connection": "BA Economics, Cornell University",
+  "role": "Healthcare Advisory Board member",
+  "entityType": "VC \u2013 Seed",
+  "source": "https://www.primary.vc/firstedition/posts/primary-s-newest-healthcare-advisory-board/"
+ },
+ {
+  "school": "cornell",
+  "name": "Neeraj Agrawal",
+  "firm": "Battery Ventures",
+  "connection": "BS Computer Science, Cornell",
+  "role": "General Partner",
+  "entityType": "VC \u2013 Multi-stage",
+  "source": "https://www.battery.com/people/neeraj-agrawal/"
+ },
+ {
+  "school": "cornell",
+  "name": "Alan Hirzel",
+  "firm": "Battery Ventures",
+  "connection": "BS Plant Molecular Biology, MS Bioprocessing & Food Science, and MBA, Cornell University",
+  "role": "See Battery bio",
+  "entityType": "VC \u2013 Multi-stage",
+  "source": "https://www.battery.com/people/alan-hirzel/"
+ },
+ {
+  "school": "northwestern",
+  "name": "Chelsea Stoner",
+  "firm": "Battery Ventures",
+  "connection": "BS Chemical Engineering, Northwestern University; sits on Northwestern Engineering School Board",
+  "role": "General Partner",
+  "entityType": "VC \u2013 Multi-stage",
+  "source": "https://www.battery.com/people/chelsea-stoner/"
+ },
+ {
+  "school": "cornell",
+  "name": "Jacques Sisteron",
+  "firm": "Upfront Ventures",
+  "connection": "BS Applied Economics & Management and MEng Materials Science & Engineering, Cornell",
+  "role": "See Upfront bio",
+  "entityType": "VC \u2013 Early stage",
+  "source": "https://upfront.com/people/jacques-sisteron"
+ },
+ {
+  "school": "cornell",
+  "name": "Mia Farnham",
+  "firm": "Precursor Ventures",
+  "connection": "Cornell University alumna (per Precursor site profile data)",
+  "role": "Principal",
+  "entityType": "VC \u2013 Pre-seed",
+  "source": "https://precursorvc.com/portfolio"
+ },
+ {
+  "school": "cornell",
+  "name": "Katie Li",
+  "firm": "Pear VC",
+  "connection": "Cornell graduate, Operations Research & Information Engineering and Computer Science (joined Pear ~2023; confirm still there)",
+  "role": "Data Analyst",
+  "entityType": "VC \u2013 Pre-seed / Seed",
+  "source": "https://pear.vc/welcoming-katie-li-to-pear-as-our-data-analyst/"
+ },
+ {
+  "school": "columbia",
+  "name": "Joshua Posamentier",
+  "firm": "Congruent Ventures",
+  "connection": "MBA, Columbia Business School (also MBA Berkeley Haas)",
+  "role": "See Congruent bio (co-founder)",
+  "entityType": "VC \u2013 Climate",
+  "source": "https://www.congruentvc.com/team/joshua-posamentier"
+ },
+ {
+  "school": "cornell",
+  "name": "Sam Sezak",
+  "firm": "Red Bear Angels / Red Bear Ventures",
+  "connection": "Cornell '98; founded Red Bear Angels, the Cornell alumni angel network (1,000+ Cornell entrepreneurs, ~100 active investors)",
+  "role": "Founder",
+  "entityType": "Angel group \u2013 Cornell alumni",
+  "source": "https://alumni.cornell.edu/article/red-bear-angels-investing-in-innovation"
+ },
+ {
+  "school": "cornell",
+  "name": "Harvey Kinzelberg",
+  "firm": "Red Bear Angels / Red Bear Ventures",
+  "connection": "Cornell '67",
+  "role": "Co-Founder",
+  "entityType": "Angel group \u2013 Cornell alumni",
+  "source": "https://alumni.cornell.edu/article/red-bear-angels-investing-in-innovation"
+ },
+ {
+  "school": "cornell",
+  "name": "John Alexander",
+  "firm": "Red Bear Angels / Red Bear Ventures",
+  "connection": "Cornell '74, MBA",
+  "role": "Co-Founder",
+  "entityType": "Angel group \u2013 Cornell alumni",
+  "source": "https://alumni.cornell.edu/category/career-support"
+ },
+ {
+  "school": "cornell",
+  "name": "Meghan Cross",
+  "firm": "Red Bear Angels / Red Bear Ventures",
+  "connection": "Cornell '08; first managing director of Red Bear Angels Management",
+  "role": "Member; former Managing Director",
+  "entityType": "Angel group \u2013 Cornell alumni",
+  "source": "https://alumni.cornell.edu/article/red-bear-angels-investing-in-innovation"
+ },
+ {
+  "school": "cornell",
+  "name": "Stan Reiss",
+  "firm": "Matrix Partners",
+  "connection": "Electrical engineering degree, Cornell (also MIT; MBA Harvard) \u2014 per third-party profile, confirm on matrix.vc",
+  "role": "General Partner",
+  "entityType": "VC \u2013 Early stage",
+  "source": "https://www.rho.co/blog/angel-investors-for-hardware"
+ }
+]
