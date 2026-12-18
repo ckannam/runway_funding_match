@@ -84,7 +84,8 @@ async function researchFirm(firm, taxonomy) {
       model: 'claude-opus-4-8',
       max_tokens: 3000,
       thinking: { type: 'adaptive' },
-      tools: [{ type: 'web_search_20260209', name: 'web_search' }],
+      output_config: { effort: 'medium' }, // faster than the default high; fine for extract
+      tools: [{ type: 'web_search_20260209', name: 'web_search', max_uses: 5 }], // bound search rounds (latency)
       messages,
     });
     if (resp.stop_reason === 'pause_turn') {

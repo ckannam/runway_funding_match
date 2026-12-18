@@ -6,6 +6,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const CO = SITE.startups, GR = SITE.grants, SRC = SITE.sources, OV = SITE.overrides || {};
   const BASE = SITE.investors; let VC = BASE.slice();
   const GPROF = SITE.grantProfiles || {}, GCFG = CFG.grants || {}, GCTX = { university: GCFG.university || '' };
+  const RESEARCH_API = (CFG.researchApi || '').replace(/\/$/, '');
   const CONN = SITE.connections || [], CONNLABEL = (CFG.connections && CFG.connections.label) || 'School connections';
   let CONN_BY_VC = {}, CONN_PEOPLE = [];
   function indexConnections() {
@@ -284,6 +285,48 @@ document.addEventListener('DOMContentLoaded', () => {
       <div class="grant-form-actions"><button class="btn btn-secondary btn-sm" id="gClear">Clear answers</button></div>
       ${body}</div>`;
   }
+  // ── live firm research (backend: server/) ──
+  function researchView(firm) {
+    document.body.classList.add('compact-hero');
+    setTimeout(() => runResearch(firm), 20);
+    return `<div class="catalog-section"><div class="catalog-header"><h2>Researching ${esc(firm)}…</h2>${back}</div>
+      <div id="researchBody"><p class="tech-profile-desc">Searching public sources and scoring against the ${CO.length} startups here. This runs live and can take a minute or two.</p>
+      <div class="research-loading"><span class="research-dot"></span><span class="research-dot"></span><span class="research-dot"></span></div></div></div>`;
+  }
+  async function runResearch(firm) {
+    if (!RESEARCH_API) return;
+    const sleep = ms => new Promise(r => setTimeout(r, ms));
+    const fail = msg => { const b = $('researchBody'); if (b) b.innerHTML = `<p class="grant-disclaimer">Couldn’t research “${esc(firm)}”. ${esc(msg)} The research service also spins down when idle — if this is the first request in a while, give it a minute and try again.</p>`; };
+    try {
+      const start = await fetch(RESEARCH_API + '/api/research-firm', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ firm, school: CFG.id }) }).then(r => r.json());
+      if (!start.jobId) throw new Error(start.error || 'could not start research');
+      let res = null;
+      for (let i = 0; i < 60; i++) {
+        if (!$('researchBody')) return; // navigated away
+        await sleep(4000);
+        const j = await fetch(RESEARCH_API + '/api/job/' + start.jobId).then(r => r.json());
+        if (j.status === 'done') { res = j.result; break; }
+        if (j.status === 'error') throw new Error(j.error || 'research failed');
+      }
+      if (!res) throw new Error('Timed out.');
+      const b = $('researchBody'); if (b) b.innerHTML = renderResearchBody(res);
+    } catch (e) { fail((e && e.message) || 'error'); }
+  }
+  function renderResearchBody(res) {
+    const f = res.firm || {}, m = res.matches || [];
+    const sectors = (f.anySector ? [] : [...(f.primary || []), ...(f.secondary || [])]).map(pill).join('')
+      + (f.stages || []).map(s => plain(stageLabel(s))).join('') + (f.anySector ? plain('Any sector') : '');
+    const port = (f.portfolio || []).length ? `<details class="recent-activity" open><summary>Public portfolio (${f.portfolio.length})</summary>
+      <ul class="src-list">${f.portfolio.map(p => `<li>${esc(p.company)}${p.source ? ` — <a href="${esc(p.source)}" target="_blank" rel="noopener">source</a>` : ''}</li>`).join('')}</ul></details>` : '';
+    const rows = m.length ? m.map(x => { const t = scorer.tier(x.score); return `<a class="research-match" href="#/startup/${esc(x.id)}"><span class="rm-name">${esc(x.name)}</span><span class="pill fit-tier-${t.cls}">${t.label} · ${x.score.toFixed(2)}</span><span class="rm-doms">${(x.domains || []).map(d => esc(DOM[d])).join(', ')}</span></a>`; }).join('') : '<p class="jhu-no-connections">No fit found among the startups here.</p>';
+    return `<div class="vc-meta">${sectors}</div>
+      <div class="rel-line"><span class="pill research-pill">Researched live · unverified</span></div>
+      ${f.note ? `<p class="tech-profile-desc" style="margin:8px 0 0">${esc(f.note)}${f.location ? ' ' + esc(f.location) + '.' : ''}</p>` : ''}
+      ${port}
+      <p class="section-label">How ${esc(f.name)} fits these startups — ${m.length}</p>
+      <div class="research-matches">${rows}</div>
+      <p class="grant-disclaimer">Researched live from public sources; sectors, stages and fit are model estimates, not verified. Confirm before acting.</p>`;
+  }
   function methodView() {
     document.body.classList.add('compact-hero');
     const W = RB.weights, cr = RB.portfolio.creditByStageDistance, T = RB.tiers;
@@ -315,6 +358,7 @@ document.addEventListener('DOMContentLoaded', () => {
     else if (h === '#/all') html = listView(COPY.allTitle, CO);
     else if (h === '#/investors') html = investorsView();
     else if (h.startsWith('#/grants')) html = grantsView();
+    else if ((m = h.match(/^#\/research\/(.+)/))) html = researchView(m[1]);
     else if (h === '#/method') html = methodView();
     else html = catalog();
     $('view').innerHTML = html;
@@ -332,6 +376,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   document.addEventListener('click', e => {
     const g = e.target.closest('[data-go]'); if (g) { e.stopPropagation(); location.hash = g.dataset.go; $('suggest').style.display = 'none'; return; }
+    const rr = e.target.closest('[data-research]'); if (rr) { e.stopPropagation(); $('suggest').style.display = 'none'; location.hash = '#/research/' + encodeURIComponent(rr.dataset.research); return; }
     const p = e.target.closest('[data-prev]'); if (p) return preview(p.dataset.prev);
     const d = e.target.closest('[data-dl]'); if (d) return download(d.dataset.dl);
     if (e.target.id === 'gClear') { location.hash = '#/grants'; return; }
@@ -353,11 +398,13 @@ document.addEventListener('DOMContentLoaded', () => {
     return out.slice(0, 8);
   }
   $('q').addEventListener('input', () => {
-    const h = hits($('q').value), box = $('suggest');
-    box.innerHTML = h.map(x => `<div class="suggest-row" data-go="${x.go}"><span class="suggest-type suggest-type-${x.type}">${x.type === 'technology' ? 'startup' : x.type === 'domain' ? 'sector' : x.type === 'person' ? 'connection' : 'firm'}</span><span class="suggest-label">${esc(x.label)}</span><span class="suggest-sub">${esc(x.sub)}</span></div>`).join('');
-    box.style.display = h.length ? '' : 'none';
+    const q = $('q').value, h = hits(q), box = $('suggest');
+    const research = (RESEARCH_API && q.trim() && !h.some(x => x.type === 'firm'))
+      ? `<div class="suggest-row suggest-research" data-research="${esc(q.trim())}"><span class="suggest-type suggest-type-firm">research</span><span class="suggest-label">Research “${esc(q.trim())}” live</span><span class="suggest-sub">not in the list — search the web</span></div>` : '';
+    box.innerHTML = h.map(x => `<div class="suggest-row" data-go="${x.go}"><span class="suggest-type suggest-type-${x.type}">${x.type === 'technology' ? 'startup' : x.type === 'domain' ? 'sector' : x.type === 'person' ? 'connection' : 'firm'}</span><span class="suggest-label">${esc(x.label)}</span><span class="suggest-sub">${esc(x.sub)}</span></div>`).join('') + research;
+    box.style.display = (h.length || research) ? '' : 'none';
   });
-  const go = () => { const h = hits($('q').value); if (h[0]) { location.hash = h[0].go; $('suggest').style.display = 'none'; } };
+  const go = () => { const q = $('q').value.trim(), h = hits(q); if (h[0]) { location.hash = h[0].go; $('suggest').style.display = 'none'; } else if (RESEARCH_API && q) { $('suggest').style.display = 'none'; location.hash = '#/research/' + encodeURIComponent(q); } };
   $('qBtn').addEventListener('click', go);
   $('q').addEventListener('keydown', e => { if (e.key === 'Enter') go(); });
 

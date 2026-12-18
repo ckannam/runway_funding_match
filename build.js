@@ -6,6 +6,7 @@
 const fs = require('fs'), path = require('path'), yaml = require('js-yaml');
 
 const ROOT = __dirname, DIST = path.join(ROOT, 'dist'), ENGINE = path.join(ROOT, 'engine');
+const RESEARCH_API = 'https://runway-funding-match.onrender.com'; // live-research backend (server/)
 const readJSON = f => JSON.parse(fs.readFileSync(f, 'utf8'));
 const esc = s => String(s ?? '').replace(/[&<>"']/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
 const get = (o, k) => k.split('.').reduce((a, p) => (a == null ? a : a[p]), o);
@@ -88,6 +89,7 @@ function buildSchool(id, taxonomy, template) {
   for (const s of d.startups) if (s.onePager && !fs.existsSync(path.join(opDir, s.onePager))) throw new Error(`${id}: missing one-pager ${s.onePager}`);
 
   const out = path.join(DIST, id); fs.mkdirSync(out, { recursive: true });
+  cfg.researchApi = cfg.researchApi || RESEARCH_API;
   const site = { config: cfg, rubric, taxonomy, ...d };
   fs.writeFileSync(path.join(out, 'data.js'), `window.SITE=${JSON.stringify(site)};\n`);
   for (const f of ['score.js', 'grants.js', 'connections.js', 'app.js', 'style.css']) fs.copyFileSync(path.join(ENGINE, f), path.join(out, f));
