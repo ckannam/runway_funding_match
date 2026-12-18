@@ -28,9 +28,7 @@ copy:
   anySectorReason: "invests across sectors"
   footer: >-
     Prepared by Cole Kannam, Duke '27, from UCSF's public Catalyst awardee list and public funding
-    announcements (see How it works). Independent project, not affiliated with or endorsed by UCSF
-    or any firm listed. Fit scores are model outputs (0–1), not probabilities. Confirm details before
-    contacting anyone.
+    announcements. An independent project, not affiliated with or endorsed by UCSF or any firm listed.
 
 badges:
   homeDeal: "Backed a UCSF startup"
@@ -42,7 +40,7 @@ popular:
   - { label: "GlioSense", go: "#/startup/gliosense" }
 
 features:
-  pitchbookUpload: true
+  pitchbookUpload: false
 
 grants:
   state: CA

@@ -26,9 +26,8 @@ copy:
   stageNote: "every Runway company is pre-seed"
   anySectorReason: "backs Cornell founders in any sector"
   footer: >-
-    Prepared by Cole Kannam, Duke '27, from public announcements and investor databases (see How it works).
-    Independent project, not affiliated with or endorsed by Cornell Tech or any firm listed. Fit scores are
-    model outputs (0–1), not probabilities. Confirm details before contacting anyone.
+    Prepared by Cole Kannam, Duke '27, from public funding announcements and investor databases.
+    An independent project, not affiliated with or endorsed by Cornell Tech or any firm listed.
 
 badges:
   homeDeal: "Backed a Cornell Tech startup"
@@ -41,7 +40,7 @@ popular:
   - { label: "Neurotech", go: "#/domain/neuro" }
 
 features:
-  pitchbookUpload: true
+  pitchbookUpload: false
 
 grants:
   state: NY

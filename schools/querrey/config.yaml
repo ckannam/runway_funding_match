@@ -28,9 +28,8 @@ copy:
   anySectorReason: "invests across sectors"
   footer: >-
     Prepared by Cole Kannam, Duke '27, from the Querrey InQbation Lab's public startup list and public
-    funding announcements (see How it works). Independent project, not affiliated with or endorsed by
-    Northwestern University or any firm listed. Fit scores are model outputs (0–1), not probabilities.
-    Confirm details before contacting anyone.
+    funding announcements. An independent project, not affiliated with or endorsed by
+    Northwestern University or any firm listed.
 
 badges:
   homeDeal: "Backed a Northwestern startup"
@@ -44,7 +43,7 @@ popular:
   - { label: "Clean energy", go: "#/domain/energy" }
 
 features:
-  pitchbookUpload: true
+  pitchbookUpload: false
 
 grants:
   state: IL

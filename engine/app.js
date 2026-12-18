@@ -36,9 +36,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function stats() {
     R = Object.fromEntries(CO.map(s => [s.id, scorer.rankInvestors(VC, s, OV)]));
-    const good = CO.filter(s => R[s.id][0] && R[s.id][0].score >= .6).length;
     const backers = VC.filter(v => (v.portfolio || []).some(p => p.homeDeal)).length;
-    $('statLine').textContent = `${CO.length} STARTUPS · ${VC.length} INVESTORS${VC.length > BASE.length ? ' (INCL. YOUR UPLOAD)' : ''} · ${backers} PAST BACKERS · ${GR.length} GRANT PROGRAMS · ${good} STARTUPS WITH A GOOD FIT`;
+    const upl = VC.length > BASE.length ? ' (INCL. YOUR UPLOAD)' : '';
+    $('statLine').textContent = `${CO.length} STARTUPS · ${VC.length} INVESTORS${upl} · ${backers} PAST BACKERS · ${GR.length} GRANT PROGRAMS`;
   }
 
   // ── catalog ──
@@ -229,7 +229,7 @@ document.addEventListener('DOMContentLoaded', () => {
         <div class="rel-line">${homeBadge(v)}${tagBadges(v)}${v.profileVerified === false ? '<span class="pill fit-prelim">profile unverified</span>' : ''}</div>
         <p class="tech-profile-desc" style="margin:10px 0 0">${esc(v.note)} ${esc(v.location)}.</p></div></div>
       ${port}
-      <p class="section-label">${matches.length} matched startup${matches.length === 1 ? '' : 's'} <span class="score-note">— fit scores are model outputs (0–1), not probabilities</span></p>
+      <p class="section-label">${matches.length} matched startup${matches.length === 1 ? '' : 's'} <span class="score-note">— fit scores are 0–1 estimates, not probabilities</span></p>
       <div class="tech-grid">${matches.map(o => startupCard(o.s, reasonParts(o.x, o.s).join('; '), o.x.score)).join('')}</div></div>`;
   }
   function investorsView() {
