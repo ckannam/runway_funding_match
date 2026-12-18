@@ -1046,3 +1046,16 @@ body.compact-hero .popular-row { display: none; }
 .gr-verified { font-size: .7rem; color: var(--muted); margin-left: auto; }
 .gr-count { font-size: .78rem; color: var(--muted); }
 .inline-link { background: none; border: none; padding: 0; color: var(--blue); font: inherit; text-decoration: underline; cursor: pointer; }
+
+/* ── school connections ── */
+.conn-pill { background: #EFF3F6; border-color: #C9D6E0; color: #2B4257; }
+.conn-section { margin-top: 18px; }
+.conn-list { list-style: none; margin: 8px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 10px; }
+.conn-row { border: 1px solid var(--border); border-left: 3px solid #2B4257; border-radius: 8px; padding: 10px 12px; background: #fff; }
+.conn-row.conn-firm { border-left-color: var(--gold-bd); }
+.conn-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+.conn-name { font-weight: 700; font-size: .9rem; color: var(--text); }
+.conn-role { font-size: .74rem; color: var(--muted); text-align: right; }
+.conn-detail { font-size: .8rem; color: var(--muted); margin-top: 3px; line-height: 1.4; }
+.conn-src { font-size: .72rem; color: var(--blue); text-decoration: none; white-space: nowrap; }
+.conn-src:hover { text-decoration: underline; }

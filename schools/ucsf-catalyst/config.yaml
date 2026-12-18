@@ -48,3 +48,6 @@ grants:
   city: San Francisco
   university: UCSF
   ttoName: UCSF Innovation Ventures
+
+connections:
+  label: UCSF connections

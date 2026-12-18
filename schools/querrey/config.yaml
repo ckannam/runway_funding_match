@@ -51,3 +51,6 @@ grants:
   city: Chicago
   university: Northwestern
   ttoName: Northwestern INVO
+
+connections:
+  label: Northwestern connections

@@ -6,6 +6,33 @@ document.addEventListener('DOMContentLoaded', () => {
   const CO = SITE.startups, GR = SITE.grants, SRC = SITE.sources, OV = SITE.overrides || {};
   const BASE = SITE.investors; let VC = BASE.slice();
   const GPROF = SITE.grantProfiles || {}, GCFG = CFG.grants || {}, GCTX = { university: GCFG.university || '' };
+  const CONN = SITE.connections || [], CONNLABEL = (CFG.connections && CFG.connections.label) || 'School connections';
+  let CONN_BY_VC = {}, CONN_PEOPLE = [];
+  function indexConnections() {
+    CONN_BY_VC = {}; CONN_PEOPLE = [];
+    if (!CONN.length || typeof Connections === 'undefined') return;
+    for (const v of VC) {
+      const m = Connections.findConnections(v, CONN);
+      if (!m.length) continue;
+      CONN_BY_VC[v.id] = m;
+      for (const c of m) if (c.name) CONN_PEOPLE.push({ name: c.name, role: c.role, vcId: v.id, firm: v.name });
+    }
+  }
+  const connCount = v => { const m = CONN_BY_VC[v.id]; return m ? (m.filter(c => c.name).length || m.length) : 0; };
+  function connPillHTML(v) {
+    const n = connCount(v); if (!n) return '';
+    return `<span class="pill conn-pill" title="Alumni and affiliates at this firm, from public bios">${esc(CONNLABEL)} · ${n}</span>`;
+  }
+  function connListHTML(v) {
+    const m = CONN_BY_VC[v.id]; if (!m || !m.length) return '';
+    const rows = m.map(c => {
+      const src = c.source ? ` <a href="${esc(c.source)}" target="_blank" rel="noopener" class="conn-src">source</a>` : '';
+      return c.name
+        ? `<li class="conn-row"><div class="conn-head"><span class="conn-name">${esc(c.name)}</span>${c.role ? `<span class="conn-role">${esc(c.role)}</span>` : ''}</div><div class="conn-detail">${esc(c.connection)}${src}</div></li>`
+        : `<li class="conn-row conn-firm"><div class="conn-detail">${esc(c.connection)}${src}</div></li>`;
+    }).join('');
+    return `<div class="conn-section"><p class="section-label">${esc(CONNLABEL)} — ${connCount(v)}</p><ul class="conn-list">${rows}</ul></div>`;
+  }
   const DOM = Object.fromEntries(Object.entries(TAX.domains).map(([k, d]) => [k, d.label]));
   const COLOR = Object.fromEntries(Object.entries(TAX.domains).map(([k, d]) => [k, d.color]));
   const $ = id => document.getElementById(id);
@@ -35,6 +62,7 @@ document.addEventListener('DOMContentLoaded', () => {
   let R = {};
 
   function stats() {
+    indexConnections();
     R = Object.fromEntries(CO.map(s => [s.id, scorer.rankInvestors(VC, s, OV)]));
     const backers = VC.filter(v => (v.portfolio || []).some(p => p.homeDeal)).length;
     const upl = VC.length > BASE.length ? ' (INCL. YOUR UPLOAD)' : '';
@@ -226,9 +254,10 @@ document.addEventListener('DOMContentLoaded', () => {
     const matches = scorer.rankStartups(CO, v);
     return `<div class="catalog-section">
       <div class="vc-header"><div><h2>${esc(v.name)}</h2><div class="vc-meta">${pills}</div>
-        <div class="rel-line">${homeBadge(v)}${tagBadges(v)}${v.profileVerified === false ? '<span class="pill fit-prelim">profile unverified</span>' : ''}</div>
+        <div class="rel-line">${homeBadge(v)}${tagBadges(v)}${connPillHTML(v)}${v.profileVerified === false ? '<span class="pill fit-prelim">profile unverified</span>' : ''}</div>
         <p class="tech-profile-desc" style="margin:10px 0 0">${esc(v.note)} ${esc(v.location)}.</p></div></div>
       ${port}
+      ${connListHTML(v)}
       <p class="section-label">${matches.length} matched startup${matches.length === 1 ? '' : 's'} <span class="score-note">— fit scores are 0–1 estimates, not probabilities</span></p>
       <div class="tech-grid">${matches.map(o => startupCard(o.s, reasonParts(o.x, o.s).join('; '), o.x.score)).join('')}</div></div>`;
   }
@@ -238,7 +267,7 @@ document.addEventListener('DOMContentLoaded', () => {
     return `<div class="catalog-section"><div class="catalog-header"><h2>Investors</h2>${back}</div>
       <div class="vc-brief-grid">${list.map(v => `<div class="vc-brief-card"><div class="vc-brief-name">${esc(v.name)}</div>
       <div class="vc-brief-focus">${esc(v.location)} · ${v.anySector ? 'Any sector' : [...(v.primary || []), ...(v.secondary || [])].map(d => DOM[d]).join(', ') || 'Any sector'}</div>
-      <div class="rel-line">${homeBadge(v)}</div>
+      <div class="rel-line">${homeBadge(v)}${connPillHTML(v)}</div>
       <div class="vc-brief-actions"><button class="btn btn-secondary btn-sm" data-go="#/vc/${esc(v.id)}">Matched startups</button></div></div>`).join('')}</div></div>`;
   }
   function grantsView() {
@@ -320,11 +349,12 @@ document.addEventListener('DOMContentLoaded', () => {
     CO.forEach(c => { if (c.name.toLowerCase().includes(q) || c.description.toLowerCase().includes(q)) out.push({ type: 'technology', label: c.name, sub: DOM[c.domains[0]], go: '#/startup/' + c.id }); });
     VC.forEach(v => { if (v.name.toLowerCase().includes(q)) out.push({ type: 'firm', label: v.name, sub: v.location, go: '#/vc/' + v.id }); });
     Object.entries(DOM).forEach(([k, n]) => { if (n.toLowerCase().includes(q)) out.push({ type: 'domain', label: n, sub: 'Sector', go: '#/domain/' + k }); });
+    CONN_PEOPLE.forEach(p => { if (p.name.toLowerCase().includes(q)) out.push({ type: 'person', label: p.name, sub: p.role ? `${p.role} · ${p.firm}` : p.firm, go: '#/vc/' + p.vcId }); });
     return out.slice(0, 8);
   }
   $('q').addEventListener('input', () => {
     const h = hits($('q').value), box = $('suggest');
-    box.innerHTML = h.map(x => `<div class="suggest-row" data-go="${x.go}"><span class="suggest-type suggest-type-${x.type}">${x.type === 'technology' ? 'startup' : x.type === 'domain' ? 'sector' : 'firm'}</span><span class="suggest-label">${esc(x.label)}</span><span class="suggest-sub">${esc(x.sub)}</span></div>`).join('');
+    box.innerHTML = h.map(x => `<div class="suggest-row" data-go="${x.go}"><span class="suggest-type suggest-type-${x.type}">${x.type === 'technology' ? 'startup' : x.type === 'domain' ? 'sector' : x.type === 'person' ? 'connection' : 'firm'}</span><span class="suggest-label">${esc(x.label)}</span><span class="suggest-sub">${esc(x.sub)}</span></div>`).join('');
     box.style.display = h.length ? '' : 'none';
   });
   const go = () => { const h = hits($('q').value); if (h[0]) { location.hash = h[0].go; $('suggest').style.display = 'none'; } };

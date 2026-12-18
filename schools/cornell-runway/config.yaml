@@ -48,3 +48,6 @@ grants:
   city: New York City
   university: Cornell
   ttoName: Cornell Center for Technology Licensing
+
+connections:
+  label: Cornell connections

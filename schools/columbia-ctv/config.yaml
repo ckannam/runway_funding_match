@@ -50,3 +50,6 @@ grants:
   city: New York City
   university: Columbia
   ttoName: Columbia Technology Ventures
+
+connections:
+  label: Columbia connections

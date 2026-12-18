@@ -79,7 +79,8 @@ function buildSchool(id, taxonomy, template) {
   const d = {
     startups: data('startups.json'), investors: data('investors.json'), grants: data('grants.json'),
     overrides: data('overrides.json'), sources: fs.existsSync(path.join(dir, 'data', 'sources.json')) ? data('sources.json') : {},
-    grantProfiles: fs.existsSync(path.join(dir, 'data', 'grant_profiles.json')) ? data('grant_profiles.json') : {}
+    grantProfiles: fs.existsSync(path.join(dir, 'data', 'grant_profiles.json')) ? data('grant_profiles.json') : {},
+    connections: fs.existsSync(path.join(dir, 'data', 'connections.json')) ? data('connections.json') : []
   };
   validate(id, d, taxonomy);
   const rubric = readJSON(path.join(ROOT, 'rubrics', `${cfg.rubric}.json`));
@@ -89,7 +90,7 @@ function buildSchool(id, taxonomy, template) {
   const out = path.join(DIST, id); fs.mkdirSync(out, { recursive: true });
   const site = { config: cfg, rubric, taxonomy, ...d };
   fs.writeFileSync(path.join(out, 'data.js'), `window.SITE=${JSON.stringify(site)};\n`);
-  for (const f of ['score.js', 'grants.js', 'app.js', 'style.css']) fs.copyFileSync(path.join(ENGINE, f), path.join(out, f));
+  for (const f of ['score.js', 'grants.js', 'connections.js', 'app.js', 'style.css']) fs.copyFileSync(path.join(ENGINE, f), path.join(out, f));
   const chips = (cfg.popular || []).map(p => `<button class="chip" data-go="${esc(p.go)}">${esc(p.label)}</button>`).join('\n        ');
   fs.writeFileSync(path.join(out, 'index.html'), render(template, {
     ...cfg, themeCss: themeCss(cfg.theme), popularChips: chips, uploadHidden: cfg.features && cfg.features.pitchbookUpload ? '' : ' hidden'

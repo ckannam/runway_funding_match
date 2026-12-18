@@ -1,0 +1,74 @@
+[
+  {
+    "name": "Deborah Zajac",
+    "firm": "SOSV (SOSV NY / IndieBio NY / HAX)",
+    "connection": "MBA Finance & Entrepreneurship, NYU Stern",
+    "role": "General Partner, SOSV NY",
+    "entityType": "VC – Deep tech / Accelerator",
+    "source": "https://sosv.com/team/deborah-zajac/"
+  },
+  {
+    "name": "Parsa Amiri",
+    "firm": "SOSV (SOSV NY / IndieBio NY / HAX)",
+    "connection": "Led Life Sciences track at Endless Frontier Labs (NYU Stern); previously at NYU's tech transfer office (affiliation)",
+    "role": "Investment Analyst, SOSV NY",
+    "entityType": "VC – Deep tech / Accelerator",
+    "source": "https://sosv.com/team/parsa-amiri/"
+  },
+  {
+    "name": "Toshi Akashige, PhD",
+    "firm": "SOSV (SOSV NY / IndieBio NY / HAX)",
+    "connection": "PhD Chemical Engineering, NYU",
+    "role": "Chemical Lab Manager, HAX",
+    "entityType": "VC – Deep tech / Accelerator",
+    "source": "https://sosv.com/prototyping-to-production-how-hax-helps-founders-build-hard-tech/"
+  },
+  {
+    "name": "Matias Van Thienen",
+    "firm": "Founders Fund",
+    "connection": "BS Finance & Information Systems, NYU Stern",
+    "role": "Team member (see Founders Fund bio)",
+    "entityType": "VC – Multi-stage",
+    "source": "https://foundersfund.com/team/matias-van-thienen/"
+  },
+  {
+    "name": "Matt Scott",
+    "firm": "Alumni Ventures",
+    "connection": "MBA, NYU Stern",
+    "role": "Managing Partner (Seed Fund)",
+    "entityType": "VC – Alumni network funds",
+    "source": "https://www.av.vc/blog/a-conversation-with-our-seed-fund-team"
+  },
+  {
+    "name": "Charles Patrick",
+    "firm": "Alumni Ventures",
+    "connection": "MBA Finance & Entrepreneurship, NYU Stern",
+    "role": "Team member (see AV bio)",
+    "entityType": "VC – Alumni network funds",
+    "source": "https://www.av.vc/people/charles-patrick"
+  },
+  {
+    "name": "Rob Adams",
+    "firm": "Alumni Ventures",
+    "connection": "NYU alumnus; Managing Partner of Bleecker Street Ventures, AV's fund for NYU alumni",
+    "role": "Managing Partner, Bleecker Street Ventures",
+    "entityType": "VC – Alumni network funds",
+    "source": "https://www.av.vc/funds/bleeckerstreet"
+  },
+  {
+    "name": "Ludwig Schulze",
+    "firm": "Alumni Ventures",
+    "connection": "NYU alumnus; Managing Partner of Bleecker Street Ventures, AV's fund for NYU alumni",
+    "role": "Managing Partner, Bleecker Street Ventures",
+    "entityType": "VC – Alumni network funds",
+    "source": "https://www.av.vc/funds/bleeckerstreet"
+  },
+  {
+    "name": "Taylor Horty",
+    "firm": "B Capital Group",
+    "connection": "MBA, NYU Stern",
+    "role": "Team member, New York (see B Capital bio)",
+    "entityType": "VC – Multi-stage",
+    "source": "https://b.capital/team/taylor-horty/"
+  }
+]
